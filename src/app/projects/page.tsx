@@ -39,13 +39,13 @@ export default function ProjectsPage() {
                 className="group surface-panel border border-foreground/5 rounded-sm overflow-hidden card-hover"
               >
                 {project.image && (
-                  <div className="relative w-full aspect-[16/9] bg-foreground/5">
+                  <div className={`relative w-full aspect-[16/9] ${project.imageFit === "contain" ? "bg-[#f3f0e8]" : "bg-foreground/5"}`}>
                     <Image
                       src={project.image}
                       alt={project.name}
                       fill
                       sizes="(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw"
-                      className="object-cover"
+                      className={project.imageFit === "contain" ? "object-contain p-3" : "object-cover"}
                     />
                   </div>
                 )}

@@ -37,6 +37,10 @@ export const metadata: Metadata = {
 };
 
 export default function InternshipsPage() {
+  const peopleTrained = 5;
+  const visionTarget = 2030;
+  const progressPercentage = (peopleTrained / visionTarget) * 100;
+
   return (
     <>
       <div className="mt-10 mb-14">
@@ -113,6 +117,75 @@ export default function InternshipsPage() {
           </div>
         ))}
       </div>
+
+      <section className="relative mb-14 overflow-hidden rounded-sm border border-amber/20 bg-amber/6 p-7 sm:p-10">
+        <div className="pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-full bg-amber/10 blur-3xl" />
+        <div className="relative">
+          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+            <div className="max-w-3xl">
+              <p className="font-body text-xs font-semibold uppercase tracking-[0.4em] text-amber">
+                Vision 2030
+              </p>
+              <h2 className="mt-4 font-display text-3xl font-extrabold leading-tight text-foreground sm:text-5xl">
+                Training 2,030 Africans by 2030
+              </h2>
+              <p className="mt-5 font-body text-base leading-8 text-foreground/60">
+                We are building practical pathways into research, data, machine learning, and software engineering through the DaintyMindz Research Associate Programme and our internships. Every participant trained moves this shared vision forward.
+              </p>
+            </div>
+            <div className="shrink-0 lg:text-right">
+              <p className="font-display text-5xl font-extrabold text-amber sm:text-6xl">
+                {peopleTrained.toLocaleString()}
+                <span className="text-2xl text-foreground/35"> / {visionTarget.toLocaleString()}</span>
+              </p>
+              <p className="mt-2 font-body text-xs font-semibold uppercase tracking-[0.25em] text-foreground/45">
+                Africans trained so far
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-10">
+            <div
+              className="relative h-4 overflow-hidden rounded-full border border-foreground/10 bg-foreground/5"
+              role="progressbar"
+              aria-label="Vision 2030 training progress"
+              aria-valuemin={0}
+              aria-valuemax={visionTarget}
+              aria-valuenow={peopleTrained}
+            >
+              <div
+                className="h-full min-w-3 rounded-full bg-gradient-to-r from-amber-dark via-amber to-amber-light shadow-[0_0_24px_rgba(213,156,16,0.45)]"
+                style={{ width: `${progressPercentage}%` }}
+              />
+            </div>
+            <div className="mt-4 flex items-start justify-between gap-5 font-body text-xs text-foreground/45">
+              <div>
+                <span className="block font-semibold uppercase tracking-[0.2em] text-amber">2026</span>
+                <span className="mt-1 block">The first 5</span>
+              </div>
+              <div className="text-right">
+                <span className="block font-semibold uppercase tracking-[0.2em] text-amber">2030</span>
+                <span className="mt-1 block">2,030 Africans trained</span>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-8 grid gap-4 sm:grid-cols-2">
+            <div className="rounded-sm border border-foreground/8 bg-background/35 p-5">
+              <p className="font-display text-lg font-bold text-foreground">Research Associate Programme</p>
+              <p className="mt-2 font-body text-sm leading-6 text-foreground/55">
+                Discipline-led research experience with mentorship, collaborative projects, and pathways to publishable work.
+              </p>
+            </div>
+            <div className="rounded-sm border border-foreground/8 bg-background/35 p-5">
+              <p className="font-display text-lg font-bold text-foreground">Internship Programme</p>
+              <p className="mt-2 font-body text-sm leading-6 text-foreground/55">
+                Structured early-career training that turns classroom knowledge into practical research and technology experience.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Track cards */}
       <h2 className="font-display font-extrabold text-3xl text-foreground mb-8">

@@ -132,12 +132,12 @@ export const milestones: Milestone[] = [
     summary:
       "The DaintyMindz 2026 Summer Research Associate Programme came to life, and what a welcome it was! We were thrilled to receive four talented professionals across Machine Learning, Data Operations, Data Analytics, and Software Engineering. Their arrival strengthened our ability to turn rigorous ideas into practical, real-world impact.",
     people: [
-      { name: "Kings Opara", role: "Machine Learning Research Associate", slug: "kings" },
-      { name: "Victory Ikpeyi", role: "Data Operations Research Associate", slug: "victory" },
-      { name: "Tobi Allison", role: "Data Analytics Research Associate", slug: "tobi" },
+      { name: "Kings Opara", role: "Summer Research Associate, Machine Learning", slug: "kings" },
+      { name: "Victory Ikpeyi", role: "Summer Research Associate, Data Operations", slug: "victory" },
+      { name: "Tobi Allison", role: "Summer Research Associate, Data Analytics", slug: "tobi" },
       {
         name: "Collins Ugwu",
-        role: "Software Engineering Research Associate",
+        role: "Summer Research Associate, Software Engineering",
         slug: "collins",
       },
     ],
@@ -176,6 +176,31 @@ export const milestones: Milestone[] = [
       "Today, we celebrate a new leadership chapter as Cynthia Osewemen becomes Managing Director and Chief Operating Officer of DaintyMindz Laboratory. After joining us in February as Lead, Data Analytics, Cynthia brought clarity, discipline, and generous mentorship to our work. We are delighted to see her lead the company's operations into its next season of growth.",
     people: [
       { name: "Cynthia Osewemen", role: "Managing Director & Chief Operating Officer", slug: "cynthia" },
+    ],
+  },
+  {
+    date: "2 December 2026",
+    title: "FreshLab-Okro is published and live",
+    category: "Open Research Dataset",
+    image: "/images/projects/freshlab-okro-pipeline.png",
+    imageAlt: "FreshLab-Okro longitudinal okra deterioration dataset pipeline",
+    summary:
+      "FreshLab-Okro: A Longitudinal Dataset of Okra Deterioration is now live on IEEE DataPort and Zenodo. Led by Victory Ikpeyi, this open release follows 40 okra pods across five storage conditions from Day 0 through Day 20, bringing together 7,317 photographs and 2,440 scored observation records. We are proud to share a carefully documented resource for postharvest research, food-quality assessment, and computer vision. Another DaintyMindz idea has grown into open research for real-world impact.",
+    links: [
+      {
+        label: "View on IEEE DataPort",
+        url: "https://ieee-dataport.org/documents/freshlab-okro-longitudinal-dataset-okra-deterioration",
+      },
+      {
+        label: "View on Zenodo",
+        url: "https://zenodo.org/records/24733514",
+      },
+    ],
+    people: [
+      { name: "Victory Ikpeyi", role: "Lead Author", slug: "victory" },
+      { name: "Anthony Eneh", role: "Co-author", slug: "anthony" },
+      { name: "Cynthia Osewemen", role: "Co-author", slug: "cynthia" },
+      { name: "Judith Vowels", role: "Co-author", slug: "judith" },
     ],
   },
 ];
