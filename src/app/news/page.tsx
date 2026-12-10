@@ -12,6 +12,8 @@ export const metadata: Metadata = {
 };
 
 export default function NewsPage() {
+  const newestMilestones = [...milestones].reverse();
+
   return (
     <main className="gradient-mesh min-h-screen">
       <section className="relative overflow-hidden pb-24 pt-32 lg:pb-36 lg:pt-40">
@@ -37,7 +39,7 @@ export default function NewsPage() {
             <div className="absolute bottom-0 left-[7px] top-0 w-px bg-linear-to-b from-amber/70 via-amber/20 to-transparent md:left-1/2" />
 
             <div className="space-y-12 lg:space-y-16">
-              {milestones.map((milestone, index) => (
+              {newestMilestones.map((milestone, index) => (
                 <article
                   key={`${milestone.date}-${milestone.title}`}
                   className={`relative pl-10 md:grid md:grid-cols-2 md:gap-16 md:pl-0 ${
