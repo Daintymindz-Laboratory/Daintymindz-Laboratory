@@ -10,11 +10,7 @@ export default function Team() {
   const ref = useRef<HTMLElement>(null);
   const inView = useInView(ref, 0.1);
   const featuredTeam = team
-    .filter(
-      (member) =>
-        member.membershipType === MembershipType.Leadership ||
-        member.membershipType === MembershipType.ResearchAssociate
-    )
+    .filter((member) => member.membershipType === MembershipType.Leadership)
     .slice(0, 3);
 
   return (
