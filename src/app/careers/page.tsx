@@ -94,12 +94,20 @@ export default function CareersPage() {
                 <p className="mt-4 font-body text-base leading-8 text-foreground/60">
                   At the end of each cohort, standout Associates may be retained as Junior Research Associates and continue growing with the laboratory. Details for the 2027 programme will be announced on this page when recruitment opens.
                 </p>
-                <a
-                  href="mailto:careers@daintymindz.com?subject=2027%20Summer%20Research%20Associate%20Programme"
-                  className="mt-7 inline-flex items-center gap-2 font-display text-sm font-bold uppercase tracking-wider text-amber hover:text-amber-light"
-                >
-                  Ask about the 2027 cohort <span aria-hidden="true">↗</span>
-                </a>
+                <div className="mt-7 flex flex-wrap gap-5">
+                  <Link
+                    href="/summer-research-associate-programme"
+                    className="inline-flex items-center gap-2 font-display text-sm font-bold uppercase tracking-wider text-amber hover:text-amber-light"
+                  >
+                    Explore the programme <span aria-hidden="true">→</span>
+                  </Link>
+                  <a
+                    href="mailto:careers@daintymindz.com?subject=2027%20Summer%20Research%20Associate%20Programme"
+                    className="inline-flex items-center gap-2 font-display text-sm font-bold uppercase tracking-wider text-foreground/50 hover:text-amber"
+                  >
+                    Ask about 2027 <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
               </div>
 
               <div className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-6">
@@ -161,31 +169,63 @@ export default function CareersPage() {
                 Research career ladder
               </p>
               <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground sm:text-4xl">
-                A pathway for long-term growth
+                How to grow at DaintyMindz
               </h2>
               <p className="mt-4 font-body text-sm leading-7 text-foreground/60">
                 Progression is based on demonstrated research quality, technical contribution, reliability, mentorship, and the needs of the laboratory. Completing one level does not guarantee automatic promotion, but each stage builds evidence for the next.
               </p>
             </div>
 
-            <div className="relative mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-              {careerLadder.map((step, index) => (
-                <article key={step.level} className="relative surface-panel rounded-sm border border-foreground/5 p-6">
-                  <div className="flex items-center justify-between gap-4">
-                    <span className="font-display text-sm font-bold text-amber">{step.level}</span>
-                    {index < careerLadder.length - 1 && (
-                      <span className="font-body text-lg text-amber/45" aria-hidden="true">→</span>
-                    )}
-                  </div>
-                  <h3 className="mt-4 font-display text-xl font-bold text-foreground">{step.title}</h3>
-                  <p className="mt-3 font-body text-sm leading-7 text-foreground/55">{step.description}</p>
-                  {index === careerLadder.length - 1 && (
-                    <span className="mt-5 inline-flex rounded-full border border-amber/25 px-3 py-1 font-body text-[10px] font-semibold uppercase tracking-wider text-amber">
-                      Highest research grade
-                    </span>
-                  )}
-                </article>
-              ))}
+            <div className="relative mx-auto mt-12 max-w-5xl pb-4 pt-12">
+              <div className="absolute left-0 top-0 w-24 text-center md:left-1/2 md:w-40 md:-translate-x-1/2" aria-hidden="true">
+                <span className="font-display text-3xl text-amber">↑</span>
+                <p className="font-body text-[9px] font-bold uppercase tracking-[0.3em] text-amber/70">Grow upward</p>
+              </div>
+
+              <div className="absolute bottom-0 left-8 top-12 w-3 rounded-full border border-amber/35 bg-amber/15 shadow-[0_0_30px_rgba(213,156,16,0.12)] md:left-[calc(50%-4rem)]" aria-hidden="true" />
+              <div className="absolute bottom-0 left-20 top-12 w-3 rounded-full border border-amber/35 bg-amber/15 shadow-[0_0_30px_rgba(213,156,16,0.12)] md:left-auto md:right-[calc(50%-4rem)]" aria-hidden="true" />
+
+              <div className="relative space-y-5">
+                {[...careerLadder].reverse().map((step, index) => {
+                  const isHighest = index === 0;
+                  const isStartingPoint = index === careerLadder.length - 1;
+                  const placeLeft = index % 2 === 0;
+
+                  return (
+                    <article key={step.level} className="relative flex min-h-32 items-center">
+                      <span
+                        className="absolute left-8 top-1/2 z-10 h-3 w-15 -translate-y-1/2 rounded-full border border-amber/40 bg-amber shadow-[0_0_18px_rgba(213,156,16,0.35)] md:left-1/2 md:w-32 md:-translate-x-1/2"
+                        aria-hidden="true"
+                      />
+                      <div
+                        className={`ml-28 w-[calc(100%-7rem)] rounded-sm border p-5 shadow-xl shadow-black/5 backdrop-blur-sm md:ml-0 md:w-[calc(50%-6rem)] md:p-6 ${
+                          placeLeft ? "md:mr-auto md:text-right" : "md:ml-auto"
+                        } ${
+                          isHighest
+                            ? "border-amber/40 bg-amber/10"
+                            : "border-foreground/8 bg-background/45"
+                        }`}
+                      >
+                        <div className={`flex items-center gap-3 ${placeLeft ? "md:justify-end" : ""}`}>
+                          <span className="font-display text-xs font-bold text-amber">{step.level}</span>
+                          {isHighest && (
+                            <span className="rounded-full border border-amber/30 px-2.5 py-1 font-body text-[9px] font-bold uppercase tracking-wider text-amber">
+                              Highest grade
+                            </span>
+                          )}
+                          {isStartingPoint && (
+                            <span className="rounded-full border border-foreground/15 px-2.5 py-1 font-body text-[9px] font-bold uppercase tracking-wider text-foreground/50">
+                              Start here
+                            </span>
+                          )}
+                        </div>
+                        <h3 className="mt-3 font-display text-xl font-bold text-foreground sm:text-2xl">{step.title}</h3>
+                        <p className="mt-2 font-body text-sm leading-7 text-foreground/55">{step.description}</p>
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
             </div>
 
             <aside className="mt-6 flex flex-col gap-5 rounded-sm border border-sky-400/15 bg-sky-500/5 p-7 sm:flex-row sm:items-center sm:justify-between">
