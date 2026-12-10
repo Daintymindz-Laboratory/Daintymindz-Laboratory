@@ -16,9 +16,15 @@ export default function TeamPage() {
       members: team.filter((member) => member.membershipType === MembershipType.Leadership),
     },
     {
-      title: "Research Associates",
+      title: "Junior Research Associate",
       members: team.filter(
-        (member) => member.membershipType === MembershipType.ResearchAssociate
+        (member) => member.membershipType === MembershipType.JuniorResearchAssociate
+      ),
+    },
+    {
+      title: "DaintyMindz 2026 Summer Research Associate Programme",
+      members: team.filter(
+        (member) => member.membershipType === MembershipType.SummerResearchAssociate2026
       ),
     },
     {
