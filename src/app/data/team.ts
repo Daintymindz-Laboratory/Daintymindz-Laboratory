@@ -42,7 +42,8 @@ export type TeamMember = {
 
 export enum MembershipType {
   Leadership = "Leadership",
-  ResearchAssociate = "Research Associate",
+  JuniorResearchAssociate = "Junior Research Associate",
+  SummerResearchAssociate2026 = "DaintyMindz 2026 Summer Research Associate Programme",
   Intern = "Intern",
 }
 
@@ -56,15 +57,15 @@ export const team: TeamMember[] = [
   {
     slug: "judith",
     name: "Dr. Judith Vowels",
-    role: "Leading Team Member & Consultant",
+    role: "Founder & Chief Executive Officer",
     membershipType: MembershipType.Leadership,
     location: "USA",
     photo: "/images/team/judith_pic.png",
-    bio: `Dr. Judith Vowels is a leading team member and consultant at Daintymindz Laboratory. She holds a Ph.D. in IT Convergence Engineering and an M.Sc. in Electronics Engineering from Kumoh National Institute of Technology, and currently serves as a Distinguished Postdoctoral Fellow at the University of Wyoming. She contributes specialist guidance in Digital Twins, Deep Learning, Autonomous Systems, and research strategy.
+    bio: `Dr. Judith Vowels is the Founder and Chief Executive Officer of DaintyMindz Laboratory. She holds a Ph.D. in IT Convergence Engineering and an M.Sc. in Electronics Engineering from Kumoh National Institute of Technology, and currently serves as a Distinguished Postdoctoral Fellow at the University of Wyoming. She leads the laboratory's vision and contributes specialist guidance in Digital Twins, Deep Learning, Autonomous Systems, and research strategy.
 
     Her research integrates digital twins, trustworthy and explainable AI, computer vision, and simulation to make complex physical systems, from batteries and bridges to city infrastructure, more observable, predictable, and trustworthy. Her doctoral work, BatteryMetrix, is a user-centered digital twin for predictive, explainable, and secure battery management in electric vehicles. She has also led research on adverse-weather image restoration for autonomous perception (OmniRestore, presented at CVPR 2026), predictive digital twins for smart parking (PANDA), and multi-bridge structural health monitoring in South Korea (BridgeSync). Her work has been widely cited and published in venues including IEEE Access, the IEEE Internet of Things Journal, and IEEE/CVF CVPR Workshops.
 
-    Based in the United States, Judith bridges the critical gap between complex academic theory and the deployment of high-impact software systems. As a consultant and technical advisor, she supports the Machine Learning team with research direction, model development, and scientific review. Her contribution helps ensure that DaintyMindz projects remain rigorous, trustworthy, and focused on real-world impact.`,
+    Based in the United States, Judith bridges the critical gap between complex academic theory and the deployment of high-impact software systems. As Founder and CEO, she provides strategic and scientific direction, supports the Machine Learning team with model development and review, and ensures that DaintyMindz projects remain rigorous, trustworthy, and focused on real-world impact.`,
     education: [
       "PhD, IT Convergence Engineering, Kumoh National Institute of Technology, 2025",
       "MSc, Electronics Engineering, Kumoh National Institute of Technology, 2021",
@@ -79,6 +80,7 @@ export const team: TeamMember[] = [
       "Machine Learning",
     ],
     experience: [
+      { title: "Founder & Chief Executive Officer", org: "DaintyMindz Laboratory", period: "2019 – Present" },
       { title: "Distinguished Postdoctoral Fellow", org: "Secure Sensing and Learning Research Lab & Center for Rural Community Resilience and Innovation, University of Wyoming", period: "2025 – Present" },
       { title: "Visiting Research Scholar", org: "Climate Smart Decision Support Systems Laboratory, Michigan State University", period: "2024" },
       { title: "Research Specialist and Supervisor", org: "Climate Smart Decision Support Systems Laboratory (CLIMDES), Kyungpook National University & Michigan State University", period: "Aug 2022 – Jul 2024" },
@@ -121,13 +123,13 @@ export const team: TeamMember[] = [
   {
     slug: "cynthia",
     name: "Mrs. Cynthia Osewemen",
-    role: "Managing Director",
+    role: "Managing Director & Chief Operating Officer",
     membershipType: MembershipType.Leadership,
     location: "Canada",
     photo: "/images/team/cynthia2.jpeg",
     bio: `Representing our Canadian hub as a strategic DaintyMind, Cynthia Chidinma Osewemen is a data analytics and operations leader with more than 10 years of banking experience, complemented by work in analytics consulting, project management, workflow automation, and financial advisory. She has led or supervised more than 30 staff and delivered over 20 data analytics and automation projects, building a career around turning complex operational data into clear, actionable decisions.
 
-    Cynthia joined DaintyMindz Laboratory on 1 February 2026 as Lead, Data Analytics, overseeing analytical projects, mentoring team members and interns, reviewing deliverables, establishing documentation standards, and applying AI-driven automation to improve data processing, reporting, and operational workflows. On 1 October 2026, she became Managing Director, taking responsibility for the laboratory's day-to-day operations, team coordination, programme delivery, and organisational development. She also works as a Data Analytics Consultant at Amdari, developing Power BI dashboards, KPI reports, and analytical products that support business priorities and operational decision-making. Since 2022, she has worked independently as a Top Rated Project Manager, Data Analyst, and CRM Administrator, delivering workflow and process improvements across platforms including Airtable, Asana, Trello, Jira, Monday.com, Make.com, and n8n.
+    Cynthia joined DaintyMindz Laboratory on 1 February 2026 as Lead, Data Analytics, overseeing analytical projects, mentoring team members and interns, reviewing deliverables, establishing documentation standards, and applying AI-driven automation to improve data processing, reporting, and operational workflows. On 1 October 2026, she became Managing Director and Chief Operating Officer, taking responsibility for the laboratory's day-to-day operations, team coordination, programme delivery, and organisational development. She also works as a Data Analytics Consultant at Amdari, developing Power BI dashboards, KPI reports, and analytical products that support business priorities and operational decision-making. Since 2022, she has worked independently as a Top Rated Project Manager, Data Analyst, and CRM Administrator, delivering workflow and process improvements across platforms including Airtable, Asana, Trello, Jira, Monday.com, Make.com, and n8n.
 
     Before moving fully into analytics, Cynthia built more than 10 years of experience in Nigerian banking. She progressed through customer service, funds transfer, service operations, branch management, and Head of Operations roles at Keystone Bank and TAJBank. Her work included leading the operational launch of a new TAJBank branch, onboarding and training more than 15 staff, strengthening compliance and reconciliation processes, and delivering service improvements that increased customer satisfaction while reducing transaction errors.
 
@@ -161,7 +163,7 @@ export const team: TeamMember[] = [
     ],
     experience: [
       { title: "Data Analytics Consultant", org: "Amdari, Calgary (Remote)", period: "Apr 2026 – Present" },
-      { title: "Managing Director", org: "DaintyMindz Laboratory (Remote)", period: "Oct 2026 – Present" },
+      { title: "Managing Director & Chief Operating Officer", org: "DaintyMindz Laboratory (Remote)", period: "Oct 2026 – Present" },
       { title: "Lead, Data Analytics", org: "DaintyMindz Laboratory (Remote)", period: "Feb 2026 – Sep 2026" },
       { title: "Project Manager, Data Analyst & CRM Administrator", org: "Upwork (Freelance, Top Rated)", period: "Oct 2022 – Present" },
       { title: "Data Analyst Consultant", org: "Amdor Analytics (Remote)", period: "Aug 2025 – Jan 2026" },
@@ -188,11 +190,11 @@ export const team: TeamMember[] = [
   {
     slug: "anthony",
     name: "Mr. Anthony Eneh",
-    role: "Head of Software Engineering",
+    role: "Chief Technology Officer & Head of Software Engineering",
     membershipType: MembershipType.Leadership,
     location: "South Korea",
     photo: "/images/team/anthony.png",
-    bio: `Operating as a senior DaintyMind from South Korea, he is a Senior Full-Stack Engineer with over nine years of experience designing and building scalable web, mobile, and distributed systems across fintech, e-commerce, blockchain, and AI. He leads the Software Engineering division at DaintyMindz Laboratory, where he is responsible for driving the architecture and delivery of robust, production-grade platforms that support the lab's research, AI, and data-driven initiatives.
+    bio: `Operating as a senior DaintyMind from South Korea, Anthony is DaintyMindz Laboratory's Chief Technology Officer and Head of Software Engineering. He is a Senior Full-Stack Engineer with over nine years of experience designing and building scalable web, mobile, and distributed systems across fintech, e-commerce, blockchain, and AI. He leads the laboratory's technology strategy and Software Engineering division, driving the architecture and delivery of robust, production-grade platforms that support its research, AI, and data-driven initiatives.
 
     He is currently pursuing a PhD in IT Convergence Engineering at Kumoh National Institute of Technology in South Korea, researching verifiable AI decision infrastructure for regulated, high-stakes operations. He also founded and leads Joypinness Technologies, a web development agency that has delivered 15 or more products to clients across Nigeria and beyond.
 
@@ -217,6 +219,7 @@ export const team: TeamMember[] = [
       "AWS S3",
     ],
     experience: [
+      { title: "Chief Technology Officer & Head of Software Engineering", org: "DaintyMindz Laboratory", period: "2026 – Present" },
       { title: "Founder & CEO", org: "Joypinness Technologies", period: "Present" },
     ],
     metrics: [
@@ -234,8 +237,8 @@ export const team: TeamMember[] = [
   {
     slug: "gloria",
     name: "Ms. Gloria Njoku",
-    role: "Data Operations & Machine Learning Research Associate",
-    membershipType: MembershipType.ResearchAssociate,
+    role: "Junior Research Associate, Data Operations & Machine Learning",
+    membershipType: MembershipType.JuniorResearchAssociate,
     location: "Nigeria",
     photo: "/images/team/gloria.jpg",
     bio: `Based in Nigeria, DaintyMind Gloria  is a Food Technologist and research-driven innovator focused on transforming agricultural and food systems through data and intelligent technologies. At DaintyMindz Laboratory, she leads Ground Truth initiatives, designing and managing bio-agricultural data pipelines that enable the development of inclusive, real-world AI models.
@@ -249,7 +252,7 @@ export const team: TeamMember[] = [
     slug: "kings",
     name: "Mr. Kings Opara",
     role: "Machine Learning Research Associate",
-    membershipType: MembershipType.ResearchAssociate,
+    membershipType: MembershipType.SummerResearchAssociate2026,
     location: "Nigeria",
     photo: "/images/team/kings.jpeg",
     bio: `Based in Nigeria, DaintyMind Kings is a mechanical engineer and researcher whose academic work has focused on renewable-energy systems and applied engineering design. His undergraduate thesis at the Federal University of Technology Owerri, "Design and Fabrication of an Eddy Current Braking System," examined how current flow through an electromagnet enhances brake torque, with applications in high-speed locomotives and electric vehicles. He has also co-authored a peer-reviewed study on optimal photovoltaic tilt angles across Nigeria's six geopolitical zones.
@@ -276,7 +279,7 @@ export const team: TeamMember[] = [
     slug: "victory",
     name: "Ms. Victory Ikpeyi",
     role: "Data Operations Research Associate",
-    membershipType: MembershipType.ResearchAssociate,
+    membershipType: MembershipType.SummerResearchAssociate2026,
     location: "Nigeria",
     photo: "/images/team/victory.jpeg",
     bio: `Based in Nigeria, DaintyMind Victory is a data management and operations professional with a background in data quality assurance and large-scale field data collection. She has worked with Nigeria's National Population Commission across several roles, progressing from Enumerator to Supervisor to Data Quality Manager, reviewing and validating population records, resolving data inconsistencies, and supervising field teams to ensure accuracy and compliance with quality standards.
@@ -298,7 +301,7 @@ export const team: TeamMember[] = [
     slug: "tobi",
     name: "Mr. Tobi Allison",
     role: "Data Analytics Research Associate",
-    membershipType: MembershipType.ResearchAssociate,
+    membershipType: MembershipType.SummerResearchAssociate2026,
     location: "Nigeria",
     photo: "/images/team/tobi.jpg",
     bio: `Based in Nigeria, DaintyMind Tobi is a data analyst with a background in marine engineering and experience spanning supply chain systems, logistics operations, and agricultural intelligence platforms. As a Data & Backend Analyst at ARVA, an agricultural intelligence platform, he has designed scalable PostgreSQL database structures, built offline-first data synchronization for low-connectivity environments, and analyzed farmer interaction data to support product decisions.
@@ -318,7 +321,7 @@ export const team: TeamMember[] = [
     slug: "collins",
     name: "Mr. Collins Ugwu",
     role: "Software Engineering Research Associate",
-    membershipType: MembershipType.ResearchAssociate,
+    membershipType: MembershipType.SummerResearchAssociate2026,
     location: "Nigeria",
     photo: "/images/team/collins.jpg",
     bio: `Based in Nigeria, DaintyMind Collins is a frontend developer with a focus on building intuitive, high-performing web applications. His technical toolkit spans React, Next.js, and Tailwind CSS on the frontend, and Node.js, Express, and MongoDB on the backend. At Daintymindz Laboratory, he brings this full-stack development background to the Software Engineering track.`,
