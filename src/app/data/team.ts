@@ -118,7 +118,7 @@ export const team: TeamMember[] = [
       },
     ],
     publicationsUrl: "https://judithnjoku.me/publications/",
-    projects: ["freshlab-tomato", "bitter-gourd-freshness-detection"],
+    projects: ["freshlab-okro", "freshlab-tomato", "bitter-gourd-freshness-detection"],
   },
   {
     slug: "cynthia",
@@ -185,7 +185,7 @@ export const team: TeamMember[] = [
       { label: "LinkedIn", url: "https://www.linkedin.com/in/cynthia-osewemen" },
       { label: "GitHub", url: "https://github.com/CynthiaOsewemen" },
     ],
-    projects: ["freshlab-tomato", "bitter-gourd-freshness-detection"],
+    projects: ["freshlab-okro", "freshlab-tomato", "bitter-gourd-freshness-detection"],
   },
   {
     slug: "anthony",
@@ -232,7 +232,7 @@ export const team: TeamMember[] = [
       { label: "GitHub", url: "https://github.com/tony-eneh" },
       { label: "LinkedIn", url: "https://linkedin.com/in/anthony-eneh" },
     ],
-    projects: ["freshlab-tomato", "bitter-gourd-freshness-detection"],
+    projects: ["freshlab-okro", "freshlab-tomato", "bitter-gourd-freshness-detection"],
   },
   {
     slug: "gloria",
@@ -298,6 +298,7 @@ export const team: TeamMember[] = [
       { title: "Enumerator (Adhoc)", org: "National Population Commission, Yenagoa, Bayelsa", period: "Mar 2022 – Apr 2023" },
     ],
     links: [{ label: "LinkedIn", url: "https://www.linkedin.com/in/ikpeyi-victory" }],
+    projects: ["freshlab-okro"],
   },
   {
     slug: "tobi",
