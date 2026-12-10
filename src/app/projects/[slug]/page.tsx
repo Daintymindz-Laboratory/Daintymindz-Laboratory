@@ -91,7 +91,7 @@ export default async function ProjectDetailPage({
               {project.name}
             </h1>
 
-            {(project.paperUrl || project.posterUrl || project.doiUrl || project.zenodoUrl) && (
+            {(project.paperUrl || project.posterUrl || project.doiUrl || project.zenodoUrl || project.ieeeUrl) && (
               <div className="mt-6 flex flex-wrap gap-4">
                 {project.doiUrl && (
                   <a
@@ -111,6 +111,16 @@ export default async function ProjectDetailPage({
                     className="inline-flex items-center gap-2 px-6 py-3 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-wider rounded-sm hover:border-amber/50 hover:text-amber transition-colors"
                   >
                     View on Zenodo →
+                  </a>
+                )}
+                {project.ieeeUrl && (
+                  <a
+                    href={project.ieeeUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-6 py-3 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-wider rounded-sm hover:border-amber/50 hover:text-amber transition-colors"
+                  >
+                    View on IEEE DataPort →
                   </a>
                 )}
                 {project.paperUrl && (
@@ -138,14 +148,14 @@ export default async function ProjectDetailPage({
           </div>
 
           {project.image && (
-            <div className="mb-10 surface-panel border border-foreground/5 rounded-sm overflow-hidden">
+            <div className={`mb-10 surface-panel border border-foreground/5 rounded-sm overflow-hidden ${project.imageFit === "contain" ? "bg-[#f3f0e8]" : ""}`}>
               <Image
                 src={project.image}
                 alt={project.name}
                 width={1200}
                 height={675}
                 sizes="(min-width: 1024px) 768px, 100vw"
-                className="w-full h-auto"
+                className={`w-full h-auto ${project.imageFit === "contain" ? "object-contain" : ""}`}
                 priority
               />
             </div>
@@ -164,7 +174,7 @@ export default async function ProjectDetailPage({
                     ["Publication date", project.publicationDate],
                     ["Version", project.version],
                     ["Licence", project.license],
-                  ].map(([label, value]) => (
+                  ].filter(([, value]) => value).map(([label, value]) => (
                     <div key={label} className={label === "Licence" ? "sm:col-span-2" : ""}>
                       <dt className="font-body text-xs uppercase tracking-wider text-foreground/40 mb-1">
                         {label}
@@ -193,7 +203,7 @@ export default async function ProjectDetailPage({
                         rel="noopener noreferrer"
                         className="font-body text-sm text-amber hover:text-amber-light transition-colors break-all"
                       >
-                        10.21227/wvqh-5c80
+                        {project.doi}
                       </a>
                     </dd>
                   </div>

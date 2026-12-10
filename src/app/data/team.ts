@@ -251,7 +251,7 @@ export const team: TeamMember[] = [
   {
     slug: "kings",
     name: "Mr. Kings Opara",
-    role: "Machine Learning Research Associate",
+    role: "Summer Research Associate, Machine Learning",
     membershipType: MembershipType.SummerResearchAssociate2026,
     location: "Nigeria",
     photo: "/images/team/kings.jpeg",
@@ -263,6 +263,7 @@ export const team: TeamMember[] = [
     ],
     skills: ["Python", "MATLAB", "Data Analysis", "Research & Analytical Skills", "Autodesk Fusion 360", "SolidWorks"],
     experience: [
+      { title: "Summer Research Associate, Machine Learning", org: "DaintyMindz 2026 Summer Research Associate Programme", period: "Aug 2026 – Jan 2027" },
       { title: "Equipment Installation Site Engineer", org: "ZTE Corporation, Nigeria (MTN Microwave Antenna Installation Project)", period: "Present" },
       { title: "Chemistry Teacher", org: "Day Secondary School, Kuta, Niger State", period: "2024 – 2025" },
       { title: "Mechanical Engineering Intern", org: "Egbin Thermal Power Plant, Ikorodu, Lagos", period: "Jan 2022 – Jun 2022" },
@@ -278,7 +279,7 @@ export const team: TeamMember[] = [
   {
     slug: "victory",
     name: "Ms. Victory Ikpeyi",
-    role: "Data Operations Research Associate",
+    role: "Summer Research Associate, Data Operations",
     membershipType: MembershipType.SummerResearchAssociate2026,
     location: "Nigeria",
     photo: "/images/team/victory.jpeg",
@@ -291,6 +292,7 @@ export const team: TeamMember[] = [
     ],
     skills: ["Data Entry & Validation", "Records Management", "Documentation Review", "Report Preparation", "Microsoft Excel", "Google Workspace"],
     experience: [
+      { title: "Summer Research Associate, Data Operations", org: "DaintyMindz 2026 Summer Research Associate Programme", period: "Aug 2026 – Jan 2027" },
       { title: "Data Quality Manager (Adhoc)", org: "National Population Commission, Yenagoa, Bayelsa", period: "Jan 2024 – Feb 2024" },
       { title: "Supervisor (Adhoc)", org: "National Population Commission, Yenagoa, Bayelsa", period: "Jun 2023 – Jul 2023" },
       { title: "Enumerator (Adhoc)", org: "National Population Commission, Yenagoa, Bayelsa", period: "Mar 2022 – Apr 2023" },
@@ -300,7 +302,7 @@ export const team: TeamMember[] = [
   {
     slug: "tobi",
     name: "Mr. Tobi Allison",
-    role: "Data Analytics Research Associate",
+    role: "Summer Research Associate, Data Analytics",
     membershipType: MembershipType.SummerResearchAssociate2026,
     location: "Nigeria",
     photo: "/images/team/tobi.jpg",
@@ -312,6 +314,7 @@ export const team: TeamMember[] = [
     ],
     skills: ["SQL", "Python (Pandas, NumPy)", "Power BI (DAX)", "Excel (Power Query, PivotTables)", "PostgreSQL", "Data Visualization & Storytelling"],
     experience: [
+      { title: "Summer Research Associate, Data Analytics", org: "DaintyMindz 2026 Summer Research Associate Programme", period: "Aug 2026 – Jan 2027" },
       { title: "Data & Backend Analyst", org: "ARVA (Agricultural Intelligence Platform)", period: "May 2025 – Present" },
       { title: "Data Analyst, Supply Chain & Operations", org: "A.E Chrismerchant Ltd (Nestlé Distributor)", period: "Dec 2024 – Dec 2025" },
       { title: "Field Data Analyst", org: "National Youth Service Corps", period: "Nov 2024 – Jan 2025" },
@@ -320,7 +323,7 @@ export const team: TeamMember[] = [
   {
     slug: "collins",
     name: "Mr. Collins Ugwu",
-    role: "Software Engineering Research Associate",
+    role: "Summer Research Associate, Software Engineering",
     membershipType: MembershipType.SummerResearchAssociate2026,
     location: "Nigeria",
     photo: "/images/team/collins.jpg",
@@ -329,6 +332,9 @@ export const team: TeamMember[] = [
       "BMLS (in progress), Kingsley Ozumba Mbadiwe University, Ideato, Imo State, 2023 – Present",
     ],
     skills: ["HTML", "CSS", "JavaScript", "React", "Tailwind CSS", "Next.js", "Node.js", "Express.js", "MongoDB"],
+    experience: [
+      { title: "Summer Research Associate, Software Engineering", org: "DaintyMindz 2026 Summer Research Associate Programme", period: "Aug 2026 – Oct 2026" },
+    ],
     links: [{ label: "Portfolio", url: "https://new-portfolio-seven-mu-61.vercel.app/" }],
   },
 ].sort(

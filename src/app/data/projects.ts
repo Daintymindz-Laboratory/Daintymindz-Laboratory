@@ -4,6 +4,7 @@ export type Project = {
   status: string;
   category: string;
   image: string | null;
+  imageFit?: "cover" | "contain";
   problem: string;
   solution: string;
   tags: string[];
@@ -15,8 +16,10 @@ export type Project = {
   publicationDate?: string;
   version?: string;
   authors?: string[];
+  doi?: string;
   doiUrl?: string;
   zenodoUrl?: string;
+  ieeeUrl?: string;
   license?: string;
   citation?: string;
 };
@@ -50,11 +53,49 @@ export const projects: Project[] = [
       "Cynthia Chidinma Osewemen",
       "Judith Nkechinyere Njoku-Vowels",
     ],
+    doi: "10.21227/wvqh-5c80",
     doiUrl: "https://doi.org/10.21227/wvqh-5c80",
     zenodoUrl: "https://zenodo.org/records/22239910",
     license: "Creative Commons Attribution 4.0 International",
     citation:
       "Njoku, G. I., Eneh, A. U., Osewemen, C. C., and Njoku-Vowels, J. N. (2026). FreshLab-Tomato: A Longitudinal Shelf-Life Dataset (Version 1.0). IEEE DataPort. https://doi.org/10.21227/wvqh-5c80",
+  },
+  {
+    slug: "freshlab-okro",
+    name: "FreshLab-Okro: A Longitudinal Dataset of Okra Deterioration",
+    status: "Published",
+    category: "Open Research Dataset",
+    image: "/images/projects/freshlab-okro-pipeline.png",
+    imageFit: "contain",
+    problem:
+      "Longitudinal, sample-level evidence is needed to understand how visible okra deterioration develops under different storage conditions and to support reproducible image-based quality assessment.",
+    solution:
+      "FreshLab-Okro follows 40 okra pods across five storage conditions from a Day 0 baseline through Day 20. The open dataset contains 7,317 photographs and 2,440 scored observation records covering colour change, shrivelling, visible mould, rot, temperature, relative humidity, handling information, and observation notes. Persistent identifiers connect each pod across time, assessment periods, and three photographic views.",
+    tags: [
+      "Open Data",
+      "Agricultural Research",
+      "Computer Vision",
+      "Postharvest Monitoring",
+      "Food Quality",
+    ],
+    venue: "December 2026",
+    organization: "DaintyMindz Laboratory",
+    publicationType: "Open research dataset",
+    publicationDate: "2 December 2026",
+    authors: [
+      "Victory Ikpeyi",
+      "Anthony Eneh",
+      "Cynthia Osewemen",
+      "Judith Nkechinyere Njoku-Vowels",
+    ],
+    doi: "10.21227/3pay-jb41",
+    doiUrl: "https://doi.org/10.21227/3pay-jb41",
+    zenodoUrl: "https://zenodo.org/records/24733514",
+    ieeeUrl:
+      "https://ieee-dataport.org/documents/freshlab-okro-longitudinal-dataset-okra-deterioration",
+    license: "Creative Commons Attribution 4.0 International",
+    citation:
+      "Ikpeyi, V., Eneh, A., Osewemen, C., and Njoku-Vowels, J. N. (2026). FreshLab-Okro: A Longitudinal Dataset of Okra Deterioration. IEEE DataPort. https://doi.org/10.21227/3pay-jb41",
   },
   {
     slug: "bitter-gourd-freshness-detection",

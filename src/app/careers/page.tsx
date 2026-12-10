@@ -2,6 +2,39 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { applicationSteps, researchAssociatePaths } from "../data/careers";
 
+const careerLadder = [
+  {
+    level: "01",
+    title: "Intern",
+    description: "Build foundational experience through a structured, mentored placement.",
+  },
+  {
+    level: "02",
+    title: "Summer Research Associate",
+    description: "Complete the six-month graduate research training programme.",
+  },
+  {
+    level: "03",
+    title: "Junior Research Associate",
+    description: "Contribute consistently to supervised research and technical delivery.",
+  },
+  {
+    level: "04",
+    title: "Research Associate",
+    description: "Own defined workstreams and help deliver rigorous research outputs.",
+  },
+  {
+    level: "05",
+    title: "Senior Research Associate",
+    description: "Lead complex workstreams, mentor others, and strengthen research quality.",
+  },
+  {
+    level: "06",
+    title: "Principal Researcher",
+    description: "Set research direction, lead major programmes, and represent the laboratory's scholarship.",
+  },
+] as const;
+
 export const metadata: Metadata = {
   title: "Careers | DAINTYMINDZ LAB",
   description:
@@ -40,6 +73,56 @@ export default function CareersPage() {
             </a>
           </div>
 
+          <section className="relative mt-20 overflow-hidden rounded-sm border border-amber/20 bg-amber/6 p-8 sm:p-10 lg:p-12">
+            <div className="pointer-events-none absolute -right-16 -top-20 h-72 w-72 rounded-full bg-amber/10 blur-3xl" />
+            <div className="relative grid gap-10 lg:grid-cols-[1.25fr_0.75fr] lg:items-center">
+              <div>
+                <div className="flex flex-wrap items-center gap-3">
+                  <p className="font-body text-xs font-semibold uppercase tracking-[0.35em] text-amber">
+                    Summer Research Associate Programme
+                  </p>
+                  <span className="rounded-full border border-amber/25 px-3 py-1 font-body text-[10px] font-semibold uppercase tracking-wider text-amber">
+                    2027 cohort ahead
+                  </span>
+                </div>
+                <h2 className="mt-5 font-display text-3xl font-extrabold leading-tight text-foreground sm:text-5xl">
+                  Six months to grow from graduate to researcher
+                </h2>
+                <p className="mt-5 font-body text-base leading-8 text-foreground/60">
+                  The DaintyMindz Summer Research Associate Programme is a six-month training pathway for young African graduates who want to build practical research experience in machine learning, data analytics, data operations, or software engineering. Associates learn through mentorship, collaborative projects, documentation, and real research delivery.
+                </p>
+                <p className="mt-4 font-body text-base leading-8 text-foreground/60">
+                  At the end of each cohort, standout Associates may be retained as Junior Research Associates and continue growing with the laboratory. Details for the 2027 programme will be announced on this page when recruitment opens.
+                </p>
+                <a
+                  href="mailto:careers@daintymindz.com?subject=2027%20Summer%20Research%20Associate%20Programme"
+                  className="mt-7 inline-flex items-center gap-2 font-display text-sm font-bold uppercase tracking-wider text-amber hover:text-amber-light"
+                >
+                  Ask about the 2027 cohort <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+
+              <div className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-6">
+                {[
+                  ["01", "Join", "Enter through a competitive cohort application."],
+                  ["02", "Train", "Build research practice through six months of guided work."],
+                  ["03", "Deliver", "Contribute to collaborative projects and documented outputs."],
+                  ["04", "Progress", "Top performers may continue as Junior Research Associates."],
+                ].map(([number, title, description]) => (
+                  <div key={number} className="contents">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full border border-amber/30 font-display text-xs font-bold text-amber">
+                      {number}
+                    </span>
+                    <div className="border-b border-foreground/8 pb-5 last:border-0">
+                      <h3 className="font-display text-lg font-bold text-foreground">{title}</h3>
+                      <p className="mt-1 font-body text-sm leading-6 text-foreground/50">{description}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+
           <section className="mt-20">
             <div className="max-w-3xl">
               <p className="font-body text-xs font-semibold uppercase tracking-[0.3em] text-amber">
@@ -70,6 +153,55 @@ export default function CareersPage() {
                 </article>
               ))}
             </div>
+          </section>
+
+          <section className="mt-20">
+            <div className="max-w-3xl">
+              <p className="font-body text-xs font-semibold uppercase tracking-[0.3em] text-amber">
+                Research career ladder
+              </p>
+              <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground sm:text-4xl">
+                A pathway for long-term growth
+              </h2>
+              <p className="mt-4 font-body text-sm leading-7 text-foreground/60">
+                Progression is based on demonstrated research quality, technical contribution, reliability, mentorship, and the needs of the laboratory. Completing one level does not guarantee automatic promotion, but each stage builds evidence for the next.
+              </p>
+            </div>
+
+            <div className="relative mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+              {careerLadder.map((step, index) => (
+                <article key={step.level} className="relative surface-panel rounded-sm border border-foreground/5 p-6">
+                  <div className="flex items-center justify-between gap-4">
+                    <span className="font-display text-sm font-bold text-amber">{step.level}</span>
+                    {index < careerLadder.length - 1 && (
+                      <span className="font-body text-lg text-amber/45" aria-hidden="true">→</span>
+                    )}
+                  </div>
+                  <h3 className="mt-4 font-display text-xl font-bold text-foreground">{step.title}</h3>
+                  <p className="mt-3 font-body text-sm leading-7 text-foreground/55">{step.description}</p>
+                  {index === careerLadder.length - 1 && (
+                    <span className="mt-5 inline-flex rounded-full border border-amber/25 px-3 py-1 font-body text-[10px] font-semibold uppercase tracking-wider text-amber">
+                      Highest research grade
+                    </span>
+                  )}
+                </article>
+              ))}
+            </div>
+
+            <aside className="mt-6 flex flex-col gap-5 rounded-sm border border-sky-400/15 bg-sky-500/5 p-7 sm:flex-row sm:items-center sm:justify-between">
+              <div className="max-w-3xl">
+                <p className="font-body text-xs font-semibold uppercase tracking-[0.3em] text-sky-300">
+                  External pathway
+                </p>
+                <h3 className="mt-2 font-display text-2xl font-bold text-foreground">Research Collaborator</h3>
+                <p className="mt-2 font-body text-sm leading-7 text-foreground/55">
+                  Researchers, institutions, and domain specialists can collaborate on a defined project without joining the internal career ladder.
+                </p>
+              </div>
+              <Link href="/contact" className="shrink-0 font-display text-sm font-bold uppercase tracking-wider text-amber hover:text-amber-light">
+                Propose a collaboration <span aria-hidden="true">→</span>
+              </Link>
+            </aside>
           </section>
 
           <section className="mt-20 grid gap-6 lg:grid-cols-2">

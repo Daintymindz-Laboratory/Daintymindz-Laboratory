@@ -52,7 +52,7 @@ export default function NewsPage() {
                     {milestone.image && (
                       <div
                         className={`relative aspect-[16/10] w-full overflow-hidden border-b border-foreground/5 ${
-                          milestone.image.includes("logo")
+                          milestone.image.includes("logo") || milestone.image.includes("okro-pipeline")
                             ? "bg-[#f3f0e8]"
                             : "bg-black"
                         }`}
@@ -63,7 +63,7 @@ export default function NewsPage() {
                           fill
                           sizes="(min-width: 768px) 45vw, 100vw"
                           className={
-                            milestone.image.includes("logo")
+                            milestone.image.includes("logo") || milestone.image.includes("okro-pipeline")
                               ? "object-contain p-8 sm:p-12"
                               : "object-contain p-8"
                           }
