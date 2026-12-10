@@ -16,17 +16,17 @@ const careerLadder = [
   {
     level: "03",
     title: "Junior Research Associate",
-    description: "Contribute consistently to supervised research and technical delivery.",
+    description: "Contribute to supervised delivery and begin coached mentorship practice, learning how to guide others.",
   },
   {
     level: "04",
     title: "Research Associate",
-    description: "Own defined workstreams and help deliver rigorous research outputs.",
+    description: "Own defined workstreams, deliver rigorous research outputs, and learn to coach Junior Research Associates.",
   },
   {
     level: "05",
     title: "Senior Research Associate",
-    description: "Lead complex workstreams, mentor others, and strengthen research quality.",
+    description: "Lead complex workstreams, mentor and coach growing researchers, and strengthen research quality.",
   },
   {
     level: "06",

@@ -140,14 +140,11 @@ export default function SummerResearchAssociateProgrammePage() {
           </section>
 
           <section className="mt-20">
-            <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
               <div>
                 <p className="font-body text-xs font-semibold uppercase tracking-[0.3em] text-amber">Meet the current cohort</p>
                 <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground sm:text-4xl">August 2026 cohort</h2>
               </div>
-              <p className="max-w-xl font-body text-sm leading-7 text-foreground/55">
-                Three Associates continue through January 2027. Collins Ugwu participated from August to October 2026.
-              </p>
             </div>
 
             <div className="mt-9 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
