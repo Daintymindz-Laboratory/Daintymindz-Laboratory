@@ -24,6 +24,9 @@ export const milestones: Milestone[] = [
     imageAlt: "The original DaintyMindz logo",
     summary:
       "DaintyMindz began as a creative and software services business, offering graphic and logo design alongside web and software development. Writing soon became part of the work as we helped clients shape ideas into thoughtful, compelling content. With our original hand-lettered identity and an ambitious spirit, we started building the foundation that would grow into a multidisciplinary research and technology company.",
+    people: [
+      { name: "Judith Vowels", role: "Founder & Chief Executive Officer", slug: "judith" },
+    ],
   },
   {
     date: "2020–2021",
@@ -52,14 +55,14 @@ export const milestones: Milestone[] = [
   },
   {
     date: "January 2026",
-    title: "Gloria Njoku becomes a Research Associate",
+    title: "Gloria Njoku becomes a Junior Research Associate",
     category: "People",
     summary:
-      "From joining our writing journey in 2020 to growing into a lead writer, Gloria's story has always reflected curiosity, commitment, and progress. In January 2026, we were delighted to welcome her into a new chapter as a Research Associate in Data Operations and Machine Learning.",
+      "From joining our writing journey in 2020 to growing into a lead writer, Gloria's story has always reflected curiosity, commitment, and progress. In January 2026, we were delighted to welcome her into a new chapter as a Junior Research Associate in Data Operations and Machine Learning.",
     people: [
       {
         name: "Gloria Njoku",
-        role: "Data Operations & Machine Learning Research Associate",
+        role: "Junior Research Associate, Data Operations & Machine Learning",
         slug: "gloria",
       },
     ],
@@ -124,10 +127,10 @@ export const milestones: Milestone[] = [
   },
   {
     date: "August 2026",
-    title: "Four new Research Associates join DaintyMindz",
-    category: "Research Associate Programme",
+    title: "Four Research Associates join the 2026 Summer Programme",
+    category: "2026 Summer Research Associate Programme",
     summary:
-      "Our Research Associate Programme came to life, and what a welcome it was! We were thrilled to receive four talented professionals across Machine Learning, Data Operations, Data Analytics, and Software Engineering. Their arrival strengthened our ability to turn rigorous ideas into practical, real-world impact.",
+      "The DaintyMindz 2026 Summer Research Associate Programme came to life, and what a welcome it was! We were thrilled to receive four talented professionals across Machine Learning, Data Operations, Data Analytics, and Software Engineering. Their arrival strengthened our ability to turn rigorous ideas into practical, real-world impact.",
     people: [
       { name: "Kings Opara", role: "Machine Learning Research Associate", slug: "kings" },
       { name: "Victory Ikpeyi", role: "Data Operations Research Associate", slug: "victory" },
@@ -167,12 +170,12 @@ export const milestones: Milestone[] = [
   },
   {
     date: "1 October 2026",
-    title: "Cynthia Osewemen becomes Head of Data Analytics",
+    title: "Cynthia Osewemen becomes Managing Director and COO",
     category: "Leadership",
     summary:
-      "Today, we celebrate a new leadership chapter as Cynthia Osewemen becomes Head of Data Analytics of DaintyMindz Laboratory. After joining us in February as Head of Data Analytics, Cynthia brought clarity, discipline, and generous mentorship to our work. We are delighted to see her lead the company into its next season of growth.",
+      "Today, we celebrate a new leadership chapter as Cynthia Osewemen becomes Managing Director and Chief Operating Officer of DaintyMindz Laboratory. After joining us in February as Lead, Data Analytics, Cynthia brought clarity, discipline, and generous mentorship to our work. We are delighted to see her lead the company's operations into its next season of growth.",
     people: [
-      { name: "Cynthia Osewemen", role: "Head of Data Analytics", slug: "cynthia" },
+      { name: "Cynthia Osewemen", role: "Managing Director & Chief Operating Officer", slug: "cynthia" },
     ],
   },
 ];
