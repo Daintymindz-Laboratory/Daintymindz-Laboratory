@@ -47,16 +47,9 @@ export default async function ResearchDetailPage({
   const thrust = thrusts.find((t) => t.slug === slug);
   if (!thrust) notFound();
 
-  // Find projects related to this thrust by matching tags
-  const relatedProjects = projects.filter((p) =>
-    p.tags.some((tag) =>
-      thrust.tags.some(
-        (tt) =>
-          tt.toLowerCase().includes(tag.toLowerCase()) ||
-          tag.toLowerCase().includes(tt.toLowerCase()),
-      ),
-    ),
-  );
+  const relatedProjects = thrust.relatedProjectSlugs
+    .map((projectSlug) => projects.find((project) => project.slug === projectSlug))
+    .filter((project): project is NonNullable<typeof project> => Boolean(project));
 
   return (
     <main className="gradient-mesh min-h-screen">
@@ -94,12 +87,24 @@ export default async function ResearchDetailPage({
 
           <div className="space-y-6">
             <div className="surface-panel border border-foreground/5 rounded-sm p-8">
-              <h2 className="font-display font-bold text-2xl text-foreground mb-4">
-                Overview
-              </h2>
+              <p className="font-body text-xs font-semibold tracking-[0.3em] text-amber uppercase mb-3">Our mission</p>
+              <h2 className="font-display font-bold text-2xl text-foreground mb-4">What this thrust exists to do</h2>
               <p className="font-body text-base leading-relaxed text-foreground/60">
-                {thrust.description}
+                {thrust.mission}
               </p>
+            </div>
+
+            <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+              <p className="font-body text-xs font-semibold tracking-[0.3em] text-amber uppercase mb-3">Research agenda</p>
+              <h2 className="font-display font-bold text-2xl text-foreground mb-6">Questions we investigate</h2>
+              <div className="grid gap-4 sm:grid-cols-2">
+                {thrust.researchQuestions.map((question, index) => (
+                  <article key={question} className="rounded-sm border border-foreground/10 p-5">
+                    <span className="font-display text-xs font-bold text-amber/70">0{index + 1}</span>
+                    <p className="mt-3 font-body text-sm leading-7 text-foreground/65">{question}</p>
+                  </article>
+                ))}
+              </div>
             </div>
 
             <div className="surface-panel border border-foreground/5 rounded-sm p-8">
@@ -135,17 +140,41 @@ export default async function ResearchDetailPage({
 
             <div className="surface-panel border border-foreground/5 rounded-sm p-8">
               <h2 className="font-display font-bold text-2xl text-foreground mb-4">
-                Focus Areas
+                How we work
               </h2>
-              <div className="flex flex-wrap gap-3">
-                {thrust.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="px-4 py-2 text-sm font-body font-semibold tracking-wider uppercase border border-amber/15 text-amber/70 rounded-sm"
-                  >
-                    {tag}
-                  </span>
+              <p className="font-body text-sm leading-7 text-foreground/55 mb-6">
+                We combine scientific rigour with practical delivery. Methods are selected for the research question, the operating environment, and the people expected to use the result.
+              </p>
+              <div className="grid gap-3 sm:grid-cols-2">
+                {thrust.methods.map((method) => (
+                  <div key={method} className="flex items-start gap-3 rounded-sm border border-foreground/8 p-4">
+                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-amber" aria-hidden="true" />
+                    <span className="font-body text-sm leading-6 text-foreground/65">{method}</span>
+                  </div>
                 ))}
+              </div>
+            </div>
+
+            <div className="grid gap-6 md:grid-cols-2">
+              <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+                <h2 className="font-display font-bold text-2xl text-foreground mb-5">Where we apply it</h2>
+                <ul className="space-y-3">
+                  {thrust.applicationAreas.map((area) => (
+                    <li key={area} className="flex gap-3 font-body text-sm leading-6 text-foreground/60">
+                      <span className="text-amber" aria-hidden="true">→</span>{area}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+                <h2 className="font-display font-bold text-2xl text-foreground mb-5">What we produce</h2>
+                <ul className="space-y-3">
+                  {thrust.intendedOutputs.map((output) => (
+                    <li key={output} className="flex gap-3 font-body text-sm leading-6 text-foreground/60">
+                      <span className="text-amber" aria-hidden="true">→</span>{output}
+                    </li>
+                  ))}
+                </ul>
               </div>
             </div>
 
@@ -196,6 +225,20 @@ export default async function ResearchDetailPage({
                 </div>
               </div>
             )}
+
+            <div className="rounded-sm border border-amber/25 bg-amber/[0.04] p-8 sm:p-10">
+              <p className="font-body text-xs font-semibold tracking-[0.3em] text-amber uppercase mb-3">Work with this thrust</p>
+              <h2 className="font-display font-bold text-2xl text-foreground mb-4">Collaborate with DaintyMindz</h2>
+              <p className="font-body text-base leading-7 text-foreground/60 max-w-2xl">{thrust.collaboration}</p>
+              <div className="mt-7 flex flex-wrap gap-4">
+                <Link href="/contact" className="inline-flex items-center gap-2 rounded-sm bg-amber px-6 py-3 font-display text-xs font-bold tracking-widest text-graphite-deep transition-colors hover:bg-amber-light">
+                  DISCUSS A COLLABORATION →
+                </Link>
+                <Link href="/careers" className="inline-flex items-center gap-2 rounded-sm border border-foreground/15 px-6 py-3 font-display text-xs font-bold tracking-widest text-foreground/70 transition-colors hover:border-amber/40 hover:text-amber">
+                  EXPLORE CAREER PATHS
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>

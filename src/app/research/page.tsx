@@ -44,7 +44,7 @@ export default function ResearchPage() {
                   {thrust.title}
                 </h2>
                 <p className="font-body text-sm leading-relaxed text-foreground/55 mb-5">
-                  {thrust.description}
+                  {thrust.mission}
                 </p>
                 <div className="flex flex-wrap gap-2">
                   {thrust.tags.map((tag) => (
@@ -55,6 +55,14 @@ export default function ResearchPage() {
                       {tag}
                     </span>
                   ))}
+                </div>
+                <div className="mt-7 flex items-center justify-between border-t border-foreground/8 pt-5">
+                  <p className="font-body text-[10px] font-semibold uppercase tracking-wider text-foreground/35">
+                    {thrust.researchQuestions.length} research questions · {thrust.methods.length} methods
+                  </p>
+                  <span className="font-display text-xs font-bold uppercase tracking-wider text-amber transition-transform group-hover:translate-x-1">
+                    Explore →
+                  </span>
                 </div>
               </Link>
             ))}
