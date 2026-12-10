@@ -53,7 +53,7 @@ export default function Hero() {
 
       <div className="relative z-10 max-w-6xl mx-auto pt-24 px-4 sm:px-6 lg:px-12 text-center">
         <Link
-          href="/internships"
+          href="/vision-2030"
           className="animate-fade-up opacity-0 group mx-auto mb-7 flex max-w-3xl flex-col gap-4 rounded-sm border border-amber/25 bg-background/45 px-5 py-4 text-left shadow-2xl shadow-black/10 backdrop-blur-md transition-colors hover:border-amber/50 sm:flex-row sm:items-center sm:justify-between sm:px-6"
           aria-label="Explore Vision 2030: training 2,030 Africans by 2030"
         >
