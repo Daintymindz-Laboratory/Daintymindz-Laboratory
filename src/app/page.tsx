@@ -11,9 +11,9 @@ import Contact from "./components/Contact";
 export default function Home() {
   return (
     <main className="gradient-mesh">
-      <Hero />
-      <div className="amber-line" />
       <ResearchVideo />
+      <div className="amber-line" />
+      <Hero />
       <div className="amber-line" />
       <MissionVision />
       <div className="amber-line" />

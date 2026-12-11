@@ -24,7 +24,7 @@ export default function Hero() {
 
   return (
     <section
-      id="home"
+      id="brand"
       ref={sectionRef}
       className="relative min-h-screen flex items-center justify-center overflow-hidden"
       style={{ "--mouse-x": "50%", "--mouse-y": "50%" } as React.CSSProperties}
