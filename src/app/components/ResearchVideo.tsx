@@ -26,7 +26,7 @@ export default function ResearchVideo() {
   }, []);
 
   return (
-    <section className="relative isolate min-h-[72vh] overflow-hidden bg-graphite-deep sm:min-h-[78vh]" aria-labelledby="research-video-title">
+    <section id="home" className="relative isolate min-h-[72vh] overflow-hidden bg-graphite-deep sm:min-h-[78vh]" aria-labelledby="research-video-title">
       <video
         ref={videoRef}
         className="absolute inset-0 h-full w-full object-cover"
