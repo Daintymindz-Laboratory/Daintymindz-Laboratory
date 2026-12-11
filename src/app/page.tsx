@@ -1,4 +1,5 @@
 import Hero from "./components/Hero";
+import ResearchVideo from "./components/ResearchVideo";
 import About from "./components/About";
 import MissionVision from "./components/MissionVision";
 import Services from "./components/Services";
@@ -11,6 +12,8 @@ export default function Home() {
   return (
     <main className="gradient-mesh">
       <Hero />
+      <div className="amber-line" />
+      <ResearchVideo />
       <div className="amber-line" />
       <MissionVision />
       <div className="amber-line" />
