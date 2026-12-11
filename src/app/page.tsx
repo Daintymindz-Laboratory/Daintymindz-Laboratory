@@ -12,9 +12,9 @@ export default function Home() {
     <main className="gradient-mesh">
       <Hero />
       <div className="amber-line" />
-      <About />
-      <div className="amber-line" />
       <MissionVision />
+      <div className="amber-line" />
+      <About />
       <div className="amber-line" />
       <Services />
       <div className="amber-line" />
