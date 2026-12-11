@@ -22,7 +22,7 @@ export default function MissionVision() {
         >
           <div className="geo-diamond" />
           <span className="font-body text-xs font-semibold tracking-[0.4em] uppercase text-amber">
-            Mission & Vision
+            What guides DaintyMindz
           </span>
           <div className="flex-1 h-px bg-gradient-to-r from-amber/30 to-transparent" />
         </div>
@@ -45,7 +45,7 @@ export default function MissionVision() {
                 </svg>
               </div>
               <h3 className="font-display font-extrabold text-sm tracking-[0.3em] uppercase text-foreground/40">
-                Our Mission
+                Mission Statement
               </h3>
             </div>
 
@@ -79,7 +79,7 @@ export default function MissionVision() {
                 </svg>
               </div>
               <h3 className="font-display font-extrabold text-sm tracking-[0.3em] uppercase text-foreground/40">
-                Our Vision
+                Vision Statement
               </h3>
             </div>
 
@@ -89,9 +89,9 @@ export default function MissionVision() {
 
             <p className="font-body text-base leading-relaxed text-foreground/60">
               We envision a future where technology is a foundation for
-              sustainable transformation. DMZ Lab aspires to be a global beacon
+              sustainable transformation. DaintyMindz Laboratory aspires to be a global beacon
               of leadership, pioneering breakthroughs that redefine industries
-              and inspire the next generation of &quot;Daintyminds.&quot;
+              and inspire the next generation of DaintyMinds.
             </p>
           </div>
         </div>
