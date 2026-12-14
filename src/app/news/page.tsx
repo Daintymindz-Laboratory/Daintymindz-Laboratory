@@ -24,7 +24,7 @@ export default function NewsPage() {
             <p className="font-body text-xs font-semibold uppercase tracking-[0.4em] text-amber">
               News & Milestones
             </p>
-            <h1 className="mt-5 font-display text-4xl font-extrabold leading-tight text-foreground sm:text-5xl lg:text-7xl">
+            <h1 className="mt-5 font-display text-4xl font-extrabold leading-tight text-foreground sm:text-5xl lg:text-5xl">
               Every chapter brought us <span className="text-amber-gradient">closer</span>
             </h1>
             <p className="mx-auto mt-7 max-w-3xl font-body text-base leading-8 text-foreground/60 sm:text-lg">

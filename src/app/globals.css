@@ -74,6 +74,36 @@ body {
   font-family: var(--font-plus-jakarta), 'Segoe UI', system-ui, sans-serif;
   overflow-x: hidden;
   transition: background-color 0.35s ease, color 0.35s ease;
+  font-size: 0.975rem;
+  line-height: 1.7;
+}
+
+/* Restrained editorial typography */
+.font-display {
+  letter-spacing: -0.025em;
+}
+
+.font-display.font-extrabold {
+  font-weight: 650;
+}
+
+.font-display.font-bold {
+  font-weight: 600;
+}
+
+h1.font-display,
+h2.font-display {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 0.95rem;
+  }
 }
 
 /* Custom selection color */

@@ -46,7 +46,7 @@ export default function Values() {
               </span>
             </div>
 
-            <h2 className="font-display font-extrabold text-2xl sm:text-4xl lg:text-6xl leading-[1.05] text-foreground">
+            <h2 className="font-display font-extrabold text-2xl sm:text-4xl lg:text-5xl leading-[1.05] text-foreground">
               Who is a <span className="text-amber-gradient">Daintymind?</span>
             </h2>
 

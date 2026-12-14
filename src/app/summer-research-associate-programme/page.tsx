@@ -68,7 +68,7 @@ export default function SummerResearchAssociateProgrammePage() {
                 2026 cohort in progress
               </span>
             </div>
-            <h1 className="mt-5 font-display text-4xl font-extrabold leading-tight text-foreground sm:text-5xl lg:text-7xl">
+            <h1 className="mt-5 font-display text-4xl font-extrabold leading-tight text-foreground sm:text-5xl lg:text-5xl">
               Six months to grow from <span className="text-amber-gradient">graduate to researcher</span>
             </h1>
             <p className="mt-7 max-w-4xl font-body text-base leading-8 text-foreground/60 sm:text-lg">

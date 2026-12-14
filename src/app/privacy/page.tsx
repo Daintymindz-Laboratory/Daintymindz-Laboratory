@@ -50,7 +50,7 @@ export default function PrivacyPage() {
             <p className="font-body text-xs font-semibold tracking-[0.4em] uppercase text-amber mb-4">
               Privacy Policy
             </p>
-            <h1 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-6xl text-foreground leading-tight">
+            <h1 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-foreground leading-tight">
               <span className="text-amber-gradient">DAINTYMINDZ LTD</span> Privacy Policy
             </h1>
             <div className="mt-6 space-y-1 font-body text-sm text-foreground/50">

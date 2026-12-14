@@ -80,7 +80,7 @@ export default function Hero() {
           </div>
         </Link>
 
-        <h1 className="animate-fade-up opacity-0 font-display font-extrabold leading-[0.92] tracking-tight text-foreground text-[1.85rem] sm:text-6xl md:text-7xl lg:text-9xl">
+        <h1 className="animate-fade-up opacity-0 font-display font-extrabold leading-[1.02] tracking-tight text-foreground text-[1.85rem] sm:text-5xl md:text-6xl lg:text-6xl">
           Engineering
           <br />
           <span className="text-amber-gradient">Intelligent Futures.</span>
