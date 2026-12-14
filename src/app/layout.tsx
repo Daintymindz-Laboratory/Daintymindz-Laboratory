@@ -98,7 +98,7 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className="noise-overlay min-h-full flex flex-col">
+      <body className="noise-overlay min-h-full flex flex-col pb-20 sm:pb-0">
         <Navbar />
         <div className="flex-1">{children}</div>
         <Footer />

@@ -112,17 +112,17 @@ export default function Navbar() {
       </nav>
 
       <div
-        className={`mobile-overlay fixed inset-0 z-40 backdrop-blur-xl transition-opacity duration-500 md:hidden ${
+        className={`mobile-overlay fixed inset-0 z-40 overflow-y-auto backdrop-blur-xl transition-opacity duration-500 md:hidden ${
           mobileOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
       >
-        <div className="flex flex-col items-center justify-center h-full gap-8 px-6 text-center">
+        <div className="flex min-h-full flex-col items-center justify-center gap-5 px-6 py-24 text-center sm:gap-8">
           {navLinks.map((link, i) => (
             <Link
               key={link.href}
               href={link.href}
               onClick={() => setMobileOpen(false)}
-              className={`font-display text-3xl font-bold tracking-wider transition-colors duration-300 ${
+              className={`font-display text-2xl font-bold tracking-wider transition-colors duration-300 sm:text-3xl ${
                 isActive(link.href)
                   ? "text-amber"
                   : "text-foreground/80 hover:text-amber"
@@ -135,7 +135,7 @@ export default function Navbar() {
           <Link
             href="/careers"
             onClick={() => setMobileOpen(false)}
-            className="mt-4 px-10 py-4 bg-amber text-graphite-deep font-display font-bold text-lg tracking-wider rounded-sm"
+            className="mt-2 px-8 py-3.5 bg-amber text-graphite-deep font-display font-bold text-base tracking-wider rounded-sm sm:mt-4 sm:px-10 sm:py-4 sm:text-lg"
           >
             JOIN THE LAB
           </Link>
