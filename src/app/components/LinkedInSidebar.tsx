@@ -34,7 +34,7 @@ export default function LinkedInSidebar() {
 
       <nav
         aria-label="Connect with DaintyMindz"
-        className="no-print fixed bottom-3 left-1/2 z-40 flex w-[calc(100%-1.5rem)] max-w-md -translate-x-1/2 overflow-hidden rounded-md border border-foreground/10 bg-graphite-deep/95 shadow-2xl backdrop-blur sm:bottom-auto sm:left-auto sm:right-0 sm:top-1/2 sm:w-auto sm:max-w-none sm:-translate-x-0 sm:-translate-y-1/2 sm:flex-col sm:gap-1 sm:overflow-visible sm:rounded-none sm:border-0 sm:bg-transparent sm:shadow-none sm:backdrop-blur-none"
+        className="no-print fixed bottom-[max(0.75rem,env(safe-area-inset-bottom))] left-1/2 z-40 flex w-[calc(100%-1.5rem)] max-w-md -translate-x-1/2 overflow-hidden rounded-md border border-foreground/10 bg-graphite-deep/95 shadow-2xl backdrop-blur sm:bottom-auto sm:left-auto sm:right-0 sm:top-1/2 sm:w-auto sm:max-w-none sm:-translate-x-0 sm:-translate-y-1/2 sm:flex-col sm:gap-1 sm:overflow-visible sm:rounded-none sm:border-0 sm:bg-transparent sm:shadow-none sm:backdrop-blur-none"
       >
         {panels.map((panel) => {
           const selected = open && activePanel === panel.id;
@@ -46,7 +46,7 @@ export default function LinkedInSidebar() {
               onClick={() => openPanel(panel.id)}
               aria-label={`${selected ? "Close" : "Open"} ${panel.label}${panel.id === "academy" ? " panel" : " feed"}`}
               aria-expanded={selected}
-              className={`min-w-0 flex-1 px-2 py-3 text-center font-display text-[9px] font-bold uppercase tracking-[0.08em] transition-all sm:w-[112px] sm:flex-none sm:rounded-l-sm sm:px-3 sm:py-3 sm:text-[10px] sm:tracking-widest sm:shadow-lg ${
+              className={`min-h-11 min-w-0 flex-1 px-2 py-3 text-center font-display text-[9px] font-bold uppercase tracking-[0.08em] transition-all sm:min-h-0 sm:w-[112px] sm:flex-none sm:rounded-l-sm sm:px-3 sm:py-3 sm:text-[10px] sm:tracking-widest sm:shadow-lg ${
                 selected
                   ? "bg-amber-light text-graphite-deep sm:-translate-x-1"
                   : "bg-amber text-graphite-deep hover:bg-amber-light sm:hover:-translate-x-1"
