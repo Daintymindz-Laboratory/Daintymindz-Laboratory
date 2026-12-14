@@ -89,7 +89,7 @@ export default function Vision2030Page() {
           <p className="font-body text-[10px] font-bold uppercase tracking-[0.4em] text-amber">
             Our commitment
           </p>
-          <h1 className="mt-5 max-w-5xl font-display text-4xl font-extrabold leading-[0.95] tracking-tight sm:text-6xl lg:text-8xl">
+          <h1 className="mt-5 max-w-5xl font-display text-4xl font-extrabold leading-[1.04] tracking-tight sm:text-5xl lg:text-6xl">
             Train 2,030 Africans by 2030.
           </h1>
           <p className="mt-7 max-w-3xl font-body text-base leading-relaxed text-foreground/60 sm:text-lg">
@@ -99,7 +99,7 @@ export default function Vision2030Page() {
           <div className="mt-10 rounded-sm border border-amber/20 bg-amber/[0.035] p-6 sm:p-8">
             <div className="flex items-end justify-between gap-5">
               <div>
-                <p className="font-display text-4xl font-extrabold text-amber sm:text-6xl">{trainedPeople.length}</p>
+                <p className="font-display text-4xl font-extrabold text-amber sm:text-5xl">{trainedPeople.length}</p>
                 <p className="mt-1 font-body text-xs uppercase tracking-wider text-foreground/45">people trained so far</p>
               </div>
               <div className="text-right">

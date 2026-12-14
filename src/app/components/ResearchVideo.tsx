@@ -49,7 +49,7 @@ export default function ResearchVideo() {
           <p className="font-body text-[10px] font-bold uppercase tracking-[0.42em] text-amber sm:text-xs">
             Research in motion
           </p>
-          <h2 id="research-video-title" className="mt-5 font-display text-4xl font-extrabold leading-[0.95] tracking-tight text-white sm:text-6xl lg:text-7xl">
+          <h2 id="research-video-title" className="mt-5 font-display text-4xl font-extrabold leading-[1.04] tracking-tight text-white sm:text-5xl lg:text-5xl">
             Research. Data.<br />Intelligent Systems.
           </h2>
           <p className="mx-auto mt-6 max-w-2xl font-body text-base leading-relaxed text-white/78 sm:text-lg">

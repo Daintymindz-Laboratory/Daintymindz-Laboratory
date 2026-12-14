@@ -87,7 +87,7 @@ export default async function ProjectDetailPage({
               )}
             </div>
 
-            <h1 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-6xl text-foreground leading-tight">
+            <h1 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-foreground leading-tight">
               {project.name}
             </h1>
 

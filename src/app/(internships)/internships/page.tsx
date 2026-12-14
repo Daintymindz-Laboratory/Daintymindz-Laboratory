@@ -47,7 +47,7 @@ export default function InternshipsPage() {
         <p className="font-body text-xs font-semibold tracking-[0.4em] uppercase text-amber mb-4">
           Internship Programme
         </p>
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-6xl text-foreground leading-tight">
+        <h1 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-foreground leading-tight">
           {PROGRAM_INFO.tagline.split("Future").map((part, i) =>
             i === 0 ? (
               <span key={i}>
@@ -134,7 +134,7 @@ export default function InternshipsPage() {
               </p>
             </div>
             <div className="shrink-0 lg:text-right">
-              <p className="font-display text-5xl font-extrabold text-amber sm:text-6xl">
+              <p className="font-display text-5xl font-extrabold text-amber sm:text-5xl">
                 {peopleTrained.toLocaleString()}
                 <span className="text-2xl text-foreground/35"> / {visionTarget.toLocaleString()}</span>
               </p>

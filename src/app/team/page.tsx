@@ -43,7 +43,7 @@ export default function TeamPage() {
             <p className="font-body text-xs font-semibold tracking-[0.4em] uppercase text-amber mb-4">
               Global Team
             </p>
-            <h1 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-6xl text-foreground leading-tight">
+            <h1 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-foreground leading-tight">
               Meet the minds behind the{" "}
               <span className="text-amber-gradient">lab</span>
             </h1>
