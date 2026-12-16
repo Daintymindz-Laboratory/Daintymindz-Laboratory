@@ -102,19 +102,34 @@ export const team: TeamMember[] = [
     ],
     publications: [
       {
-        title: "OmniRestore: A Parameter-Efficient Framework for Universal Adverse-Weather Image Restoration",
-        venue: "IEEE/CVF CVPR Workshops",
+        title: "FourRestore: Exploring Lightweight Architectures for Composite Image Restoration",
+        venue: "arXiv preprint arXiv:2612.13873",
         year: "2026",
       },
       {
-        title: "MetaWatch: Trends, Challenges, and Future of Network Intrusion Detection in the Metaverse",
-        venue: "IEEE Internet of Things Journal",
-        year: "2025",
+        title: "Do Absolute Head-Pose Angles Help Fatigue Detection on Unseen Recordings and Drivers?",
+        venue: "arXiv preprint arXiv:2612.08255",
+        year: "2026",
       },
       {
-        title: "Explainable Data-Driven Digital Twins for Predicting Battery States in Electric Vehicles",
-        venue: "IEEE Access",
-        year: "2024",
+        title: "Frozen-Backbone Adaptation: An Empirical Study of Component Substitution in a Pretrained Deraining Network",
+        venue: "arXiv preprint arXiv:2612.08290",
+        year: "2026",
+      },
+      {
+        title: "A Blockchain-Integrated Framework for Measuring and Allocating Carbon Credits in Dairy Farming: Enhancing Transparency and Efficiency in GHG Emission Mitigation",
+        venue: "Cleaner and Circular Bioeconomy",
+        year: "2026",
+      },
+      {
+        title: "FreshLab-Tomato: A Longitudinal Shelf-Life Dataset",
+        venue: "IEEE DataPort",
+        year: "2026",
+      },
+      {
+        title: "ZittoBATT-250: Synthetic Abuse Data for Safer Smart Battery Early Warning Systems",
+        venue: "2026 Seventeenth International Conference on Ubiquitous and Future Networks (ICUFN)",
+        year: "2026",
       },
     ],
     publicationsUrl: "https://judithnjoku.me/publications/",
