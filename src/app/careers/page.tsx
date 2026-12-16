@@ -1,7 +1,39 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { applicationSteps, researchAssociatePaths } from "../data/careers";
-import CareerLadder from "../components/CareerLadder";
+
+const careerLadder = [
+  {
+    level: "01",
+    title: "Intern",
+    description: "Build foundational experience through a structured, mentored placement.",
+  },
+  {
+    level: "02",
+    title: "Summer Research Associate",
+    description: "Complete the six-month graduate research training programme.",
+  },
+  {
+    level: "03",
+    title: "Junior Research Associate",
+    description: "Contribute to supervised delivery and begin coached mentorship practice, learning how to guide others.",
+  },
+  {
+    level: "04",
+    title: "Research Associate",
+    description: "Own defined workstreams, deliver rigorous research outputs, and learn to coach Junior Research Associates.",
+  },
+  {
+    level: "05",
+    title: "Senior Research Associate",
+    description: "Lead complex workstreams, mentor and coach growing researchers, and strengthen research quality.",
+  },
+  {
+    level: "06",
+    title: "Principal Researcher",
+    description: "Set research direction, lead major programmes, and represent the laboratory's scholarship.",
+  },
+] as const;
 
 export const metadata: Metadata = {
   title: "Careers | DAINTYMINDZ LAB",
@@ -144,7 +176,57 @@ export default function CareersPage() {
               </p>
             </div>
 
-            <CareerLadder />
+            <div className="relative mx-auto mt-12 max-w-5xl pb-4 pt-12">
+              <div className="absolute left-0 top-0 w-24 text-center md:left-1/2 md:w-40 md:-translate-x-1/2" aria-hidden="true">
+                <span className="font-display text-3xl text-amber">↑</span>
+                <p className="font-body text-[9px] font-bold uppercase tracking-[0.3em] text-amber/70">Grow upward</p>
+              </div>
+
+              <div className="absolute bottom-0 left-8 top-12 w-3 rounded-full border border-amber/35 bg-amber/15 shadow-[0_0_30px_rgba(213,156,16,0.12)] md:left-[calc(50%-4rem)]" aria-hidden="true" />
+              <div className="absolute bottom-0 left-20 top-12 w-3 rounded-full border border-amber/35 bg-amber/15 shadow-[0_0_30px_rgba(213,156,16,0.12)] md:left-auto md:right-[calc(50%-4rem)]" aria-hidden="true" />
+
+              <div className="relative space-y-5">
+                {[...careerLadder].reverse().map((step, index) => {
+                  const isHighest = index === 0;
+                  const isStartingPoint = index === careerLadder.length - 1;
+                  const placeLeft = index % 2 === 0;
+
+                  return (
+                    <article key={step.level} className="relative flex min-h-32 items-center">
+                      <span
+                        className="absolute left-8 top-1/2 z-10 h-3 w-15 -translate-y-1/2 rounded-full border border-amber/40 bg-amber shadow-[0_0_18px_rgba(213,156,16,0.35)] md:left-1/2 md:w-32 md:-translate-x-1/2"
+                        aria-hidden="true"
+                      />
+                      <div
+                        className={`ml-28 w-[calc(100%-7rem)] rounded-2xl border p-5 shadow-xl shadow-black/5 backdrop-blur-sm md:ml-0 md:w-[calc(50%-6rem)] md:p-6 ${
+                          placeLeft ? "md:mr-auto md:text-right" : "md:ml-auto"
+                        } ${
+                          isHighest
+                            ? "border-amber/40 bg-amber/10"
+                            : "border-foreground/8 bg-background/45"
+                        }`}
+                      >
+                        <div className={`flex items-center gap-3 ${placeLeft ? "md:justify-end" : ""}`}>
+                          <span className="font-display text-xs font-bold text-amber">{step.level}</span>
+                          {isHighest && (
+                            <span className="rounded-full border border-amber/30 px-2.5 py-1 font-body text-[9px] font-bold uppercase tracking-wider text-amber">
+                              Highest grade
+                            </span>
+                          )}
+                          {isStartingPoint && (
+                            <span className="rounded-full border border-foreground/15 px-2.5 py-1 font-body text-[9px] font-bold uppercase tracking-wider text-foreground/50">
+                              Start here
+                            </span>
+                          )}
+                        </div>
+                        <h3 className="mt-3 font-display text-xl font-bold text-foreground sm:text-2xl">{step.title}</h3>
+                        <p className="mt-2 font-body text-sm leading-7 text-foreground/55">{step.description}</p>
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+            </div>
 
             <aside className="mt-6 flex flex-col gap-5 rounded-2xl border border-sky-400/15 bg-sky-500/5 p-7 sm:flex-row sm:items-center sm:justify-between">
               <div className="max-w-3xl">
