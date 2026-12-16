@@ -95,10 +95,10 @@ export const team: TeamMember[] = [
       { label: "GitHub", url: "https://github.com/Judith989" },
     ],
     metrics: [
-      { label: "Citations", value: "1,350+" },
-      { label: "h-index", value: "14" },
-      { label: "Research Led", value: "$150K" },
-      { label: "Interns Supervised", value: "15+" },
+      { label: "Citations", value: "1,580+" },
+      { label: "h-index", value: "15" },
+      { label: "i10-index", value: "22" },
+      { label: "Interns Supervised", value: "25+" },
     ],
     publications: [
       {
