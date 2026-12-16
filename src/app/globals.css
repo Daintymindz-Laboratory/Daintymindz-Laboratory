@@ -395,11 +395,6 @@ p {
   border-radius: 1.25rem;
 }
 
-button.rounded-2xl,
-a.rounded-2xl {
-  border-radius: 999px;
-}
-
 /* Subtle viewport movement. Content remains visible without JavaScript. */
 .scroll-story-ready .story-section {
   position: relative;

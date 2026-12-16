@@ -46,7 +46,7 @@ export default function Team() {
             <Link
                 key={member.slug}
               href={`/team/${member.slug}`}
-              className={`group organic-panel overflow-hidden card-hover ${i === 0 ? "rounded-[5rem_2rem_2rem_2rem]" : i === 2 ? "rounded-[2rem_5rem_2rem_2rem]" : "rounded-[2rem_2rem_5rem_5rem]"} ${
+              className={`group organic-panel overflow-hidden card-hover ${i === 0 ? "rounded-[5rem_2rem_2rem_2rem]" : i === 2 ? "rounded-[2rem_5rem_2rem_2rem]" : "rounded-[2rem_2rem_2.75rem_2.75rem]"} ${
                 inView ? "animate-fade-up" : "opacity-0"
               }`}
               style={{ animationDelay: `${300 + i * 120}ms` }}
@@ -60,11 +60,11 @@ export default function Team() {
                   className="object-cover"
                 />
               </div>
-              <div className="p-8">
+              <div className="p-6 pb-9 sm:p-8 sm:pb-10">
                 <h3 className="font-display font-bold text-xl text-foreground">
                   {member.name}
                 </h3>
-                <p className="mt-2 text-amber font-body text-sm tracking-[0.2em] uppercase">
+                <p className="mt-2 font-body text-xs uppercase leading-relaxed tracking-[0.14em] text-amber sm:text-sm">
                   {member.role}
                 </p>
                 <p className="mt-1 font-body text-xs text-foreground/40 tracking-wide">
