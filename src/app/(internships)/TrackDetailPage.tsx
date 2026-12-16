@@ -28,7 +28,7 @@ export default function TrackDetailPage({ track }: { track: InternshipTrack }) {
           ].map((item) => (
             <span
               key={item.label}
-              className="inline-flex items-center gap-2 font-body text-sm text-foreground/50 surface-panel border border-foreground/5 rounded-sm px-4 py-2"
+              className="inline-flex items-center gap-2 font-body text-sm text-foreground/50 surface-panel border border-foreground/5 rounded-2xl px-4 py-2"
             >
               <span className="font-semibold text-foreground/70">{item.label}:</span>{" "}
               {item.value}
@@ -42,7 +42,7 @@ export default function TrackDetailPage({ track }: { track: InternshipTrack }) {
       </div>
 
       {/* Track image */}
-      <div className="mb-10 surface-panel border border-foreground/5 rounded-sm overflow-hidden">
+      <div className="mb-10 surface-panel border border-foreground/5 rounded-2xl overflow-hidden">
         <Image
           src={track.image}
           alt={`${track.title}, ${track.subtitle}`}
@@ -55,7 +55,7 @@ export default function TrackDetailPage({ track }: { track: InternshipTrack }) {
       </div>
 
       {/* What You'll Do */}
-      <div className="surface-panel border border-foreground/5 rounded-sm p-8 mb-6">
+      <div className="surface-panel border border-foreground/5 rounded-2xl p-8 mb-6">
         <h2 className="font-display font-bold text-2xl text-foreground mb-6">
           What You&apos;ll Do
         </h2>
@@ -72,7 +72,7 @@ export default function TrackDetailPage({ track }: { track: InternshipTrack }) {
       </div>
 
       {/* Requirements */}
-      <div className="surface-panel border border-foreground/5 rounded-sm p-8 mb-6">
+      <div className="surface-panel border border-foreground/5 rounded-2xl p-8 mb-6">
         <h2 className="font-display font-bold text-2xl text-foreground mb-6">
           Requirements
         </h2>
@@ -90,7 +90,7 @@ export default function TrackDetailPage({ track }: { track: InternshipTrack }) {
 
       {/* Related Projects */}
       {track.relatedProjects.length > 0 && (
-        <div className="surface-panel border border-foreground/5 rounded-sm p-8 mb-6">
+        <div className="surface-panel border border-foreground/5 rounded-2xl p-8 mb-6">
           <h2 className="font-display font-bold text-2xl text-foreground mb-4">
             Projects You May Work On
           </h2>
@@ -98,7 +98,7 @@ export default function TrackDetailPage({ track }: { track: InternshipTrack }) {
             {track.relatedProjects.map((project) => (
               <span
                 key={project}
-                className="font-body text-sm text-amber bg-amber/10 rounded-sm px-3 py-1.5"
+                className="font-body text-sm text-amber bg-amber/10 rounded-2xl px-3 py-1.5"
               >
                 {project}
               </span>
@@ -108,7 +108,7 @@ export default function TrackDetailPage({ track }: { track: InternshipTrack }) {
       )}
 
       {/* Apply CTA */}
-      <div className="surface-panel border border-amber/20 rounded-sm p-8 text-center">
+      <div className="surface-panel border border-amber/20 rounded-2xl p-8 text-center">
         <h2 className="font-display font-bold text-2xl text-foreground mb-4">
           No Current Openings
         </h2>
@@ -128,7 +128,7 @@ export default function TrackDetailPage({ track }: { track: InternshipTrack }) {
           </a>
           .
         </p>
-        <div className="inline-flex items-center gap-2 font-body text-sm font-semibold tracking-wider uppercase bg-foreground/8 text-foreground/45 px-8 py-3.5 rounded-sm border border-foreground/10 cursor-not-allowed">
+        <div className="inline-flex items-center gap-2 font-body text-sm font-semibold tracking-wider uppercase bg-foreground/8 text-foreground/45 px-8 py-3.5 rounded-2xl border border-foreground/10 cursor-not-allowed">
           Applications Closed
         </div>
       </div>

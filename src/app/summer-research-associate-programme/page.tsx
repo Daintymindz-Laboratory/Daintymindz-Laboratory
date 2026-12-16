@@ -83,14 +83,14 @@ export default function SummerResearchAssociateProgrammePage() {
               ["Mode", "Remote"],
               ["Next cohort", "Begins August 2027"],
             ].map(([label, value]) => (
-              <div key={label} className="surface-panel rounded-sm border border-foreground/5 p-6">
+              <div key={label} className="surface-panel rounded-2xl border border-foreground/5 p-6">
                 <p className="font-body text-xs font-semibold uppercase tracking-[0.28em] text-amber">{label}</p>
                 <p className="mt-3 font-display text-xl font-bold text-foreground">{value}</p>
               </div>
             ))}
           </div>
 
-          <div className="mt-10 rounded-sm border border-amber/25 bg-amber/8 px-6 py-6 sm:flex sm:items-center sm:justify-between sm:gap-8">
+          <div className="mt-10 rounded-2xl border border-amber/25 bg-amber/8 px-6 py-6 sm:flex sm:items-center sm:justify-between sm:gap-8">
             <div>
               <p className="font-display text-xl font-bold text-foreground">Applications are currently closed</p>
               <p className="mt-2 max-w-3xl font-body text-sm leading-7 text-foreground/60">
@@ -99,7 +99,7 @@ export default function SummerResearchAssociateProgrammePage() {
             </div>
             <a
               href="mailto:careers@daintymindz.com?subject=2027%20Summer%20Research%20Associate%20Programme"
-              className="mt-5 inline-flex shrink-0 items-center gap-2 rounded-sm border border-amber/35 px-5 py-3 font-display text-xs font-bold uppercase tracking-wider text-amber transition-colors hover:bg-amber hover:text-graphite-deep sm:mt-0"
+              className="mt-5 inline-flex shrink-0 items-center gap-2 rounded-2xl border border-amber/35 px-5 py-3 font-display text-xs font-bold uppercase tracking-wider text-amber transition-colors hover:bg-amber hover:text-graphite-deep sm:mt-0"
             >
               Ask about 2027 <span aria-hidden="true">↗</span>
             </a>
@@ -124,12 +124,12 @@ export default function SummerResearchAssociateProgrammePage() {
             <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground sm:text-4xl">Four research tracks</h2>
             <div className="mt-9 grid gap-6 md:grid-cols-2">
               {researchAssociatePaths.map((path) => (
-                <article key={path.title} className="surface-panel rounded-sm border border-foreground/5 p-7 sm:p-8">
+                <article key={path.title} className="surface-panel rounded-2xl border border-foreground/5 p-7 sm:p-8">
                   <h3 className="font-display text-2xl font-bold text-foreground">{path.title}</h3>
                   <p className="mt-4 font-body text-sm leading-7 text-foreground/60">{path.description}</p>
                   <div className="mt-6 flex flex-wrap gap-2">
                     {path.strengths.map((strength) => (
-                      <span key={strength} className="rounded-sm bg-amber/8 px-3 py-1.5 font-body text-xs text-amber">
+                      <span key={strength} className="rounded-2xl bg-amber/8 px-3 py-1.5 font-body text-xs text-amber">
                         {strength}
                       </span>
                     ))}
@@ -152,7 +152,7 @@ export default function SummerResearchAssociateProgrammePage() {
                 <Link
                   key={member.slug}
                   href={`/team/${member.slug}`}
-                  className="group surface-panel overflow-hidden rounded-sm border border-foreground/5 transition-colors hover:border-amber/30"
+                  className="group surface-panel overflow-hidden rounded-2xl border border-foreground/5 transition-colors hover:border-amber/30"
                 >
                   <div className="relative aspect-square bg-foreground/5">
                     <Image
@@ -174,14 +174,14 @@ export default function SummerResearchAssociateProgrammePage() {
           </section>
 
           <section className="mt-20 grid gap-6 lg:grid-cols-2">
-            <div className="surface-panel rounded-sm border border-foreground/5 p-8 sm:p-10">
+            <div className="surface-panel rounded-2xl border border-foreground/5 p-8 sm:p-10">
               <p className="font-body text-xs font-semibold uppercase tracking-[0.3em] text-amber">Who it is for</p>
               <h2 className="mt-4 font-display text-3xl font-bold text-foreground">Young graduates ready to build</h2>
               <p className="mt-4 font-body text-sm leading-7 text-foreground/60">
                 The programme is designed for early-career African graduates with evidence of interest in their chosen track, a willingness to learn, and the discipline to contribute consistently in a remote research environment.
               </p>
             </div>
-            <div className="surface-panel rounded-sm border border-foreground/5 p-8 sm:p-10">
+            <div className="surface-panel rounded-2xl border border-foreground/5 p-8 sm:p-10">
               <p className="font-body text-xs font-semibold uppercase tracking-[0.3em] text-amber">What comes next</p>
               <h2 className="mt-4 font-display text-3xl font-bold text-foreground">A pathway to Junior RA</h2>
               <p className="mt-4 font-body text-sm leading-7 text-foreground/60">

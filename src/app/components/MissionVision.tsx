@@ -27,19 +27,16 @@ export default function MissionVision() {
           <div className="flex-1 h-px bg-gradient-to-r from-amber/30 to-transparent" />
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-4 lg:gap-0">
+        <div className="grid items-stretch gap-6 lg:grid-cols-2 lg:gap-8">
           <div
-            className={`relative p-6 sm:p-10 lg:p-16 border border-foreground/5 ${
+            className={`organic-panel relative overflow-hidden rounded-[2.5rem_2.5rem_5rem_2.5rem] p-7 sm:p-10 lg:p-16 ${
               inView ? "animate-slide-left" : "opacity-0"
             }`}
           >
-            <div className="absolute top-0 left-0 w-12 h-12">
-              <div className="absolute top-0 left-0 w-full h-px bg-amber" />
-              <div className="absolute top-0 left-0 h-full w-px bg-amber" />
-            </div>
+            <div className="absolute -right-20 -top-20 h-52 w-52 rounded-full bg-amber/8 blur-2xl" />
 
             <div className="mb-8 flex items-center gap-4">
-              <div className="w-14 h-14 flex items-center justify-center bg-amber/10 rounded-sm">
+              <div className="w-14 h-14 flex items-center justify-center bg-amber/10 rounded-2xl">
                 <svg className="w-7 h-7 text-amber" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
                 </svg>
@@ -62,17 +59,14 @@ export default function MissionVision() {
           </div>
 
           <div
-            className={`surface-panel relative p-6 sm:p-10 lg:p-16 border border-foreground/5 ${
+            className={`organic-panel organic-panel-warm relative overflow-hidden rounded-[5rem_2.5rem_2.5rem_2.5rem] p-7 sm:p-10 lg:p-16 ${
               inView ? "animate-slide-right" : "opacity-0"
             }`}
           >
-            <div className="absolute bottom-0 right-0 w-12 h-12">
-              <div className="absolute bottom-0 right-0 w-full h-px bg-amber" />
-              <div className="absolute bottom-0 right-0 h-full w-px bg-amber" />
-            </div>
+            <div className="absolute -bottom-24 -left-20 h-56 w-56 rounded-full bg-amber/10 blur-2xl" />
 
             <div className="mb-8 flex items-center gap-4">
-              <div className="w-14 h-14 flex items-center justify-center bg-amber/10 rounded-sm">
+              <div className="w-14 h-14 flex items-center justify-center bg-amber/10 rounded-2xl">
                 <svg className="w-7 h-7 text-amber" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z" />
                   <path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />

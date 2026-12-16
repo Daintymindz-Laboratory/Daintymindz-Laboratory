@@ -36,7 +36,7 @@ export default function ProjectsPage() {
               <Link
                 key={project.slug}
                 href={`/projects/${project.slug}`}
-                className="group surface-panel border border-foreground/5 rounded-sm overflow-hidden card-hover"
+                className="group surface-panel border border-foreground/5 rounded-2xl overflow-hidden card-hover"
               >
                 {project.image && (
                   <div className={`relative w-full aspect-[16/9] ${project.imageFit === "contain" ? "bg-[#f3f0e8]" : "bg-foreground/5"}`}>
@@ -76,7 +76,7 @@ export default function ProjectsPage() {
                     {project.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="px-3 py-1 text-[10px] font-body font-semibold tracking-wider uppercase border border-amber/15 text-amber/50 rounded-sm"
+                        className="px-3 py-1 text-[10px] font-body font-semibold tracking-wider uppercase border border-amber/15 text-amber/50 rounded-2xl"
                       >
                         #{tag}
                       </span>

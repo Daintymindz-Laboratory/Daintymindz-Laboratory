@@ -30,7 +30,7 @@ export default function ContactPage() {
           </div>
 
           <div className="grid md:grid-cols-2 gap-6">
-            <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+            <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
               <h2 className="font-display font-bold text-xl text-foreground mb-2">
                 General Inquiries
               </h2>
@@ -45,7 +45,7 @@ export default function ContactPage() {
               </a>
             </div>
 
-            <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+            <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
               <h2 className="font-display font-bold text-xl text-foreground mb-2">
                 Careers
               </h2>
@@ -60,7 +60,7 @@ export default function ContactPage() {
               </Link>
             </div>
 
-            <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+            <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
               <h2 className="font-display font-bold text-xl text-foreground mb-2">
                 Global Presence
               </h2>
@@ -72,7 +72,7 @@ export default function ContactPage() {
               </p>
             </div>
 
-            <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+            <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
               <h2 className="font-display font-bold text-xl text-foreground mb-2">
                 Office Hours
               </h2>
@@ -88,7 +88,7 @@ export default function ContactPage() {
           <div className="mt-12 text-center">
             <Link
               href="/projects"
-              className="inline-block px-10 py-5 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-widest rounded-sm hover:border-amber/50 hover:text-amber transition-all duration-300"
+              className="inline-block px-10 py-5 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-widest rounded-2xl hover:border-amber/50 hover:text-amber transition-all duration-300"
             >
               VIEW OUR PROJECTS
             </Link>

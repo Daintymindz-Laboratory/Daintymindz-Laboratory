@@ -45,15 +45,15 @@ export default function Services() {
             <Link
               key={thrust.title}
               href={`/research/${thrust.slug}`}
-              className={`surface-panel group relative p-8 lg:p-10 border border-foreground/5 rounded-sm card-hover ${
+              className={`organic-panel group relative overflow-hidden p-8 lg:p-10 ${i % 2 === 0 ? "rounded-[2.5rem_2.5rem_5rem_2.5rem]" : "rounded-[2.5rem_5rem_2.5rem_2.5rem]"} card-hover ${
                 inView ? "animate-fade-up" : "opacity-0"
               }`}
               style={{ animationDelay: `${300 + i * 120}ms` }}
             >
-              <div className="absolute inset-0 bg-gradient-to-br from-amber/[0.03] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-sm" />
+              <div className="absolute -right-16 -top-16 h-44 w-44 rounded-full bg-amber/0 blur-2xl transition-all duration-700 group-hover:bg-amber/10" />
 
               <div className="relative z-10">
-                <div className="w-14 h-14 mb-6 flex items-center justify-center border border-amber/20 rounded-sm text-amber font-display font-extrabold text-xl">
+                <div className="w-14 h-14 mb-6 flex items-center justify-center border border-amber/20 rounded-2xl text-amber font-display font-extrabold text-xl">
                   0{i + 1}
                 </div>
 
@@ -69,7 +69,7 @@ export default function Services() {
                   {thrust.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-3 py-1 text-[10px] font-body font-semibold tracking-wider uppercase border border-amber/15 text-amber/50 rounded-sm"
+                      className="px-3 py-1 text-[10px] font-body font-semibold tracking-wider uppercase border border-amber/15 text-amber/50 rounded-2xl"
                     >
                       {tag}
                     </span>
@@ -83,7 +83,7 @@ export default function Services() {
         <div className="mt-12 text-center">
           <Link
             href="/research"
-            className="inline-flex items-center gap-2 px-8 py-3.5 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-widest rounded-sm hover:border-amber/50 hover:text-amber transition-all duration-300"
+            className="inline-flex items-center gap-2 px-8 py-3.5 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-widest rounded-2xl hover:border-amber/50 hover:text-amber transition-all duration-300"
           >
             EXPLORE ALL THRUSTS
             <span>→</span>

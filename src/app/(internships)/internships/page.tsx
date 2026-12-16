@@ -68,7 +68,7 @@ export default function InternshipsPage() {
         </p>
       </div>
 
-      <div className="mb-10 rounded-sm border border-amber/25 bg-amber/8 px-6 py-5">
+      <div className="mb-10 rounded-2xl border border-amber/25 bg-amber/8 px-6 py-5">
         <p className="font-display text-lg font-bold text-foreground">No current openings</p>
         <p className="mt-2 font-body text-sm leading-6 text-foreground/60">
           Applications are currently closed. Future cohort dates and the official application form will be published on the Careers page. Career enquiries can be sent to careers@daintymindz.com.
@@ -84,7 +84,7 @@ export default function InternshipsPage() {
       </div>
 
       {/* Hero image */}
-      <div className="mb-14 surface-panel border border-foreground/5 rounded-sm overflow-hidden">
+      <div className="mb-14 surface-panel border border-foreground/5 rounded-2xl overflow-hidden">
         <Image
           src={PROGRAM_INFO.heroImage}
           alt="DAINTYMINDZ Internship Programme"
@@ -106,7 +106,7 @@ export default function InternshipsPage() {
         ].map((item) => (
           <div
             key={item.label}
-            className="surface-panel border border-foreground/5 rounded-sm p-6"
+            className="surface-panel border border-foreground/5 rounded-2xl p-6"
           >
             <p className="font-body text-xs font-semibold tracking-[0.3em] uppercase text-amber mb-2">
               {item.label}
@@ -118,7 +118,7 @@ export default function InternshipsPage() {
         ))}
       </div>
 
-      <section className="relative mb-14 overflow-hidden rounded-sm border border-amber/20 bg-amber/6 p-7 sm:p-10">
+      <section className="relative mb-14 overflow-hidden rounded-2xl border border-amber/20 bg-amber/6 p-7 sm:p-10">
         <div className="pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-full bg-amber/10 blur-3xl" />
         <div className="relative">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
@@ -171,13 +171,13 @@ export default function InternshipsPage() {
           </div>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
-            <div className="rounded-sm border border-foreground/8 bg-background/35 p-5">
+            <div className="rounded-2xl border border-foreground/8 bg-background/35 p-5">
               <p className="font-display text-lg font-bold text-foreground">Research Associate Programme</p>
               <p className="mt-2 font-body text-sm leading-6 text-foreground/55">
                 Discipline-led research experience with mentorship, collaborative projects, and pathways to publishable work.
               </p>
             </div>
-            <div className="rounded-sm border border-foreground/8 bg-background/35 p-5">
+            <div className="rounded-2xl border border-foreground/8 bg-background/35 p-5">
               <p className="font-display text-lg font-bold text-foreground">Internship Programme</p>
               <p className="mt-2 font-body text-sm leading-6 text-foreground/55">
                 Structured early-career training that turns classroom knowledge into practical research and technology experience.
@@ -197,7 +197,7 @@ export default function InternshipsPage() {
           <Link
             key={track.slug}
             href={`/${track.slug}`}
-            className="group surface-panel border border-foreground/5 rounded-sm overflow-hidden card-hover transition-all"
+            className="group surface-panel border border-foreground/5 rounded-2xl overflow-hidden card-hover transition-all"
           >
             <div className="aspect-video relative">
               <Image
@@ -228,7 +228,7 @@ export default function InternshipsPage() {
       </div>
 
       {/* Who should apply */}
-      <div className="surface-panel border border-foreground/5 rounded-sm p-8 mb-10">
+      <div className="surface-panel border border-foreground/5 rounded-2xl p-8 mb-10">
         <h2 className="font-display font-bold text-2xl text-foreground mb-4">
           Who Should Apply?
         </h2>
@@ -251,7 +251,7 @@ export default function InternshipsPage() {
       </div>
 
       {/* Contact */}
-      <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+      <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
         <h2 className="font-display font-bold text-2xl text-foreground mb-4">
           Questions?
         </h2>

@@ -54,7 +54,7 @@ export default function Hero() {
       <div className="relative z-10 max-w-6xl mx-auto pt-24 px-4 sm:px-6 lg:px-12 text-center">
         <Link
           href="/vision-2030"
-          className="animate-fade-up opacity-0 group mx-auto mb-7 flex max-w-3xl flex-col gap-4 rounded-sm border border-amber/25 bg-background/45 px-5 py-4 text-left shadow-2xl shadow-black/10 backdrop-blur-md transition-colors hover:border-amber/50 sm:flex-row sm:items-center sm:justify-between sm:px-6"
+          className="animate-fade-up opacity-0 group mx-auto mb-7 flex max-w-3xl flex-col gap-4 rounded-2xl border border-amber/25 bg-background/45 px-5 py-4 text-left shadow-2xl shadow-black/10 backdrop-blur-md transition-colors hover:border-amber/50 sm:flex-row sm:items-center sm:justify-between sm:px-6"
           aria-label="Explore Vision 2030: training 2,030 Africans by 2030"
         >
           <div>
@@ -94,14 +94,14 @@ export default function Hero() {
         <div className="animate-fade-up opacity-0 delay-600 mt-7 sm:mt-9 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-5">
           <Link
             href="/research"
-            className="group relative px-8 sm:px-10 py-3.5 sm:py-4 bg-amber text-graphite-deep font-display font-bold text-xs sm:text-sm tracking-widest rounded-sm overflow-hidden transition-all duration-300 hover:shadow-[0_0_40px_rgba(213,156,16,0.3)]"
+            className="group relative px-8 sm:px-10 py-3.5 sm:py-4 bg-amber text-graphite-deep font-display font-bold text-xs sm:text-sm tracking-widest rounded-2xl overflow-hidden transition-all duration-300 hover:shadow-[0_0_40px_rgba(213,156,16,0.3)]"
           >
             <span className="relative z-10">EXPLORE OUR RESEARCH</span>
             <div className="absolute inset-0 bg-amber-light translate-y-full group-hover:translate-y-0 transition-transform duration-500" />
           </Link>
           <Link
             href="/careers"
-            className="px-8 sm:px-10 py-3.5 sm:py-4 border border-foreground/20 text-foreground/70 font-display font-semibold text-xs sm:text-sm tracking-widest rounded-sm hover:border-amber/50 hover:text-amber transition-all duration-300"
+            className="px-8 sm:px-10 py-3.5 sm:py-4 border border-foreground/20 text-foreground/70 font-display font-semibold text-xs sm:text-sm tracking-widest rounded-2xl hover:border-amber/50 hover:text-amber transition-all duration-300"
           >
             JOIN THE LAB
           </Link>

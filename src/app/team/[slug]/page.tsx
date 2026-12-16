@@ -111,7 +111,7 @@ export default async function TeamMemberPage({
                       href={link.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-body text-xs font-semibold tracking-wider uppercase px-4 py-2 border border-foreground/15 text-foreground/70 rounded-sm hover:border-amber/50 hover:text-amber transition-colors"
+                      className="font-body text-xs font-semibold tracking-wider uppercase px-4 py-2 border border-foreground/15 text-foreground/70 rounded-2xl hover:border-amber/50 hover:text-amber transition-colors"
                     >
                       {link.label}
                     </a>
@@ -126,7 +126,7 @@ export default async function TeamMemberPage({
               {member.metrics.map((metric) => (
                 <div
                   key={metric.label}
-                  className="surface-panel border border-foreground/5 rounded-sm p-6 text-center"
+                  className="surface-panel border border-foreground/5 rounded-2xl p-6 text-center"
                 >
                   <div className="font-display font-extrabold text-2xl sm:text-3xl text-amber">
                     {metric.value}
@@ -141,7 +141,7 @@ export default async function TeamMemberPage({
 
           <div className="mt-10 grid lg:grid-cols-[1fr_320px] gap-8 items-start">
             <div className="space-y-6">
-              <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+              <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
                 <h2 className="font-display font-bold text-xl text-foreground mb-4">
                   About
                 </h2>
@@ -151,7 +151,7 @@ export default async function TeamMemberPage({
               </div>
 
               {member.experience && member.experience.length > 0 && (
-                <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+                <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
                   <h2 className="font-display font-bold text-xl text-foreground mb-4">
                     Experience
                   </h2>
@@ -172,7 +172,7 @@ export default async function TeamMemberPage({
               )}
 
               {member.publications && member.publications.length > 0 && (
-                <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+                <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
                   <h2 className="font-display font-bold text-xl text-foreground mb-4">
                     Recent Publications
                   </h2>
@@ -215,7 +215,7 @@ export default async function TeamMemberPage({
 
             <div className="space-y-6">
               {member.education && member.education.length > 0 && (
-                <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+                <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
                   <h2 className="font-display font-bold text-xl text-foreground mb-4">
                     Education
                   </h2>
@@ -233,7 +233,7 @@ export default async function TeamMemberPage({
               )}
 
               {member.certifications && member.certifications.length > 0 && (
-                <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+                <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
                   <h2 className="font-display font-bold text-xl text-foreground mb-4">
                     Certifications
                   </h2>
@@ -251,7 +251,7 @@ export default async function TeamMemberPage({
               )}
 
               {member.skills && member.skills.length > 0 && (
-                <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+                <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
                   <h2 className="font-display font-bold text-xl text-foreground mb-4">
                     Skills
                   </h2>
@@ -259,7 +259,7 @@ export default async function TeamMemberPage({
                     {member.skills.map((skill) => (
                       <span
                         key={skill}
-                        className="px-3 py-1.5 text-xs font-body font-semibold tracking-wide border border-amber/15 text-amber/70 rounded-sm"
+                        className="px-3 py-1.5 text-xs font-body font-semibold tracking-wide border border-amber/15 text-amber/70 rounded-2xl"
                       >
                         {skill}
                       </span>
@@ -269,7 +269,7 @@ export default async function TeamMemberPage({
               )}
 
               {completedProjects.length > 0 && (
-                <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+                <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
                   <h2 className="font-display font-bold text-xl text-foreground mb-4">
                     Work Completed
                   </h2>

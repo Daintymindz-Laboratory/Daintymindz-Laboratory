@@ -66,7 +66,7 @@ export default function Values() {
           </div>
 
           <div className={`${inView ? "animate-slide-right" : "opacity-0"}`}>
-            <div className="surface-panel border border-foreground/5 rounded-sm overflow-hidden card-hover">
+            <div className="surface-panel border border-foreground/5 rounded-2xl overflow-hidden card-hover">
               <Image
                 src={heroSrc}
                 alt="A Daintymind, the human element of innovation"
@@ -96,7 +96,7 @@ export default function Values() {
             {coreValues.map((value, i) => (
               <div
                 key={`${value.letter}-${value.word}`}
-                className={`surface-panel border border-foreground/5 rounded-sm p-6 card-hover ${
+                className={`surface-panel border border-foreground/5 rounded-2xl p-6 card-hover ${
                   inView ? "animate-fade-up" : "opacity-0"
                 }`}
                 style={{ animationDelay: `${350 + i * 60}ms` }}

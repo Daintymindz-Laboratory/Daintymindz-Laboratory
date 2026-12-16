@@ -60,20 +60,20 @@ export default function CareersPage() {
             </p>
           </header>
 
-          <div className="mx-auto mt-12 max-w-4xl rounded-sm border border-amber/25 bg-amber/8 px-6 py-6 text-center">
+          <div className="mx-auto mt-12 max-w-4xl rounded-2xl border border-amber/25 bg-amber/8 px-6 py-6 text-center">
             <p className="font-display text-lg font-bold text-foreground">No current openings</p>
             <p className="mt-2 font-body text-sm leading-6 text-foreground/60">
               We are not accepting applications at this time. When a role opens, the vacancy and its official application link will be published here.
             </p>
             <a
               href="mailto:careers@daintymindz.com?subject=Career%20Enquiry"
-              className="mt-5 inline-flex items-center gap-2 rounded-sm border border-amber/35 px-5 py-3 font-display text-xs font-bold uppercase tracking-wider text-amber transition-colors hover:bg-amber hover:text-graphite-deep"
+              className="mt-5 inline-flex items-center gap-2 rounded-2xl border border-amber/35 px-5 py-3 font-display text-xs font-bold uppercase tracking-wider text-amber transition-colors hover:bg-amber hover:text-graphite-deep"
             >
               Email careers@daintymindz.com <span aria-hidden="true">↗</span>
             </a>
           </div>
 
-          <section className="relative mt-20 overflow-hidden rounded-sm border border-amber/20 bg-amber/6 p-8 sm:p-10 lg:p-12">
+          <section className="relative mt-20 overflow-hidden rounded-2xl border border-amber/20 bg-amber/6 p-8 sm:p-10 lg:p-12">
             <div className="pointer-events-none absolute -right-16 -top-20 h-72 w-72 rounded-full bg-amber/10 blur-3xl" />
             <div className="relative grid gap-10 lg:grid-cols-[1.25fr_0.75fr] lg:items-center">
               <div>
@@ -143,7 +143,7 @@ export default function CareersPage() {
 
             <div className="mt-9 grid gap-6 md:grid-cols-2">
               {researchAssociatePaths.map((path) => (
-                <article key={path.title} className="surface-panel rounded-sm border border-foreground/5 p-7 sm:p-8">
+                <article key={path.title} className="surface-panel rounded-2xl border border-foreground/5 p-7 sm:p-8">
                   <div className="flex items-start justify-between gap-5">
                     <h3 className="font-display text-2xl font-bold text-foreground">{path.title}</h3>
                     <span className="shrink-0 rounded-full border border-foreground/10 px-3 py-1 font-body text-[10px] font-semibold uppercase tracking-wider text-foreground/45">
@@ -153,7 +153,7 @@ export default function CareersPage() {
                   <p className="mt-4 font-body text-sm leading-7 text-foreground/60">{path.description}</p>
                   <div className="mt-6 flex flex-wrap gap-2">
                     {path.strengths.map((strength) => (
-                      <span key={strength} className="rounded-sm bg-amber/8 px-3 py-1.5 font-body text-xs text-amber">
+                      <span key={strength} className="rounded-2xl bg-amber/8 px-3 py-1.5 font-body text-xs text-amber">
                         {strength}
                       </span>
                     ))}
@@ -198,7 +198,7 @@ export default function CareersPage() {
                         aria-hidden="true"
                       />
                       <div
-                        className={`ml-28 w-[calc(100%-7rem)] rounded-sm border p-5 shadow-xl shadow-black/5 backdrop-blur-sm md:ml-0 md:w-[calc(50%-6rem)] md:p-6 ${
+                        className={`ml-28 w-[calc(100%-7rem)] rounded-2xl border p-5 shadow-xl shadow-black/5 backdrop-blur-sm md:ml-0 md:w-[calc(50%-6rem)] md:p-6 ${
                           placeLeft ? "md:mr-auto md:text-right" : "md:ml-auto"
                         } ${
                           isHighest
@@ -228,7 +228,7 @@ export default function CareersPage() {
               </div>
             </div>
 
-            <aside className="mt-6 flex flex-col gap-5 rounded-sm border border-sky-400/15 bg-sky-500/5 p-7 sm:flex-row sm:items-center sm:justify-between">
+            <aside className="mt-6 flex flex-col gap-5 rounded-2xl border border-sky-400/15 bg-sky-500/5 p-7 sm:flex-row sm:items-center sm:justify-between">
               <div className="max-w-3xl">
                 <p className="font-body text-xs font-semibold uppercase tracking-[0.3em] text-sky-300">
                   External pathway
@@ -245,7 +245,7 @@ export default function CareersPage() {
           </section>
 
           <section className="mt-20 grid gap-6 lg:grid-cols-2">
-            <article className="surface-panel rounded-sm border border-foreground/5 p-8 sm:p-10">
+            <article className="surface-panel rounded-2xl border border-foreground/5 p-8 sm:p-10">
               <p className="font-body text-xs font-semibold uppercase tracking-[0.3em] text-amber">Early career</p>
               <h2 className="mt-4 font-display text-3xl font-bold text-foreground">Internship Programme</h2>
               <p className="mt-4 font-body text-sm leading-7 text-foreground/60">
@@ -256,7 +256,7 @@ export default function CareersPage() {
               </Link>
             </article>
 
-            <article className="surface-panel rounded-sm border border-foreground/5 p-8 sm:p-10">
+            <article className="surface-panel rounded-2xl border border-foreground/5 p-8 sm:p-10">
               <p className="font-body text-xs font-semibold uppercase tracking-[0.3em] text-amber">Work with us</p>
               <h2 className="mt-4 font-display text-3xl font-bold text-foreground">Research collaboration</h2>
               <p className="mt-4 font-body text-sm leading-7 text-foreground/60">

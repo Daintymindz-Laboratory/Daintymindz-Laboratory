@@ -66,7 +66,7 @@ export default function About() {
           {footprints.map((item, i) => (
             <div
               key={item.label}
-              className="text-center p-4 sm:p-6 border border-foreground/5 rounded-sm hover:border-amber/20 transition-colors duration-500"
+              className="organic-stat text-center p-4 sm:p-6 transition-all duration-500"
               style={{ animationDelay: `${400 + i * 150}ms` }}
             >
               <div className="font-display font-extrabold text-xl sm:text-3xl lg:text-4xl text-amber">

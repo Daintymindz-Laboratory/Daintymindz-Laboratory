@@ -68,7 +68,7 @@ export default function TeamPage() {
                       <Link
                         key={member.slug}
                         href={`/team/${member.slug}`}
-                        className="group surface-panel border border-foreground/5 rounded-sm overflow-hidden card-hover"
+                        className="group surface-panel border border-foreground/5 rounded-2xl overflow-hidden card-hover"
                       >
                         <div className="relative w-full aspect-3/4 bg-foreground/5">
                           <Image

@@ -56,7 +56,7 @@ export default function ServicesPage() {
           <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-6">
             <a
               href="mailto:info@daintymindz.com"
-              className="group relative inline-flex items-center gap-3 px-10 py-5 bg-amber text-graphite-deep font-display font-bold text-base tracking-widest rounded-sm hover:shadow-[0_0_60px_rgba(213,156,16,0.3)] transition-all duration-300"
+              className="group relative inline-flex items-center gap-3 px-10 py-5 bg-amber text-graphite-deep font-display font-bold text-base tracking-widest rounded-2xl hover:shadow-[0_0_60px_rgba(213,156,16,0.3)] transition-all duration-300"
             >
               <span>TALK TO THE LAB</span>
               <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
@@ -99,7 +99,7 @@ export default function ServicesPage() {
             {SERVICE_CATEGORIES.map((category) => (
               <div
                 key={category.title}
-                className="surface-panel border border-foreground/5 rounded-sm p-8 card-hover"
+                className="surface-panel border border-foreground/5 rounded-2xl p-8 card-hover"
               >
                 <h3 className="font-display font-bold text-xl text-foreground mb-2">
                   {category.title}
@@ -136,7 +136,7 @@ export default function ServicesPage() {
           </div>
 
           <div className="grid lg:grid-cols-2 gap-6">
-            <div className="bg-graphite-deep rounded-sm p-8 lg:p-10 flex flex-col justify-center">
+            <div className="bg-graphite-deep rounded-2xl p-8 lg:p-10 flex flex-col justify-center">
               <h3 className="font-display font-bold text-2xl text-white mb-4">
                 African Context, Global Standards
               </h3>
@@ -153,7 +153,7 @@ export default function ServicesPage() {
               </p>
             </div>
 
-            <div className="surface-panel border border-foreground/5 rounded-sm p-8 lg:p-10">
+            <div className="surface-panel border border-foreground/5 rounded-2xl p-8 lg:p-10">
               <h3 className="font-display font-bold text-2xl text-foreground mb-6">
                 Research-Grade Quality
               </h3>
@@ -188,7 +188,7 @@ export default function ServicesPage() {
             {HOW_IT_WORKS.map((step) => (
               <div
                 key={step.number}
-                className="surface-panel border border-foreground/5 rounded-sm p-8 flex flex-col sm:flex-row gap-6 sm:items-center"
+                className="surface-panel border border-foreground/5 rounded-2xl p-8 flex flex-col sm:flex-row gap-6 sm:items-center"
               >
                 <div className="font-display font-extrabold text-3xl text-amber shrink-0 sm:w-16">
                   {step.number}
@@ -211,7 +211,7 @@ export default function ServicesPage() {
       <section className="relative py-20 lg:py-28 overflow-hidden">
         <div className="section-depth-soft absolute inset-0" />
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-12">
-          <div className="bg-graphite-deep rounded-sm p-10 lg:p-16 text-center">
+          <div className="bg-graphite-deep rounded-2xl p-10 lg:p-16 text-center">
             <h2 className="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-white leading-tight">
               Are you a researcher, university, or institution that needs{" "}
               <span className="text-amber-gradient">African-context data?</span>
@@ -227,7 +227,7 @@ export default function ServicesPage() {
             </p>
             <a
               href="mailto:info@daintymindz.com"
-              className="mt-8 inline-flex items-center gap-3 px-10 py-5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-widest rounded-sm hover:bg-amber-light transition-colors duration-300"
+              className="mt-8 inline-flex items-center gap-3 px-10 py-5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-widest rounded-2xl hover:bg-amber-light transition-colors duration-300"
             >
               ASK ABOUT DATA CURATION
               <span>→</span>
@@ -241,7 +241,7 @@ export default function ServicesPage() {
         <div className="section-depth absolute inset-0" />
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-12">
           <div className="grid lg:grid-cols-2 gap-6 mb-16">
-            <div className="surface-panel border border-foreground/5 rounded-sm p-8 lg:p-10">
+            <div className="surface-panel border border-foreground/5 rounded-2xl p-8 lg:p-10">
               <h3 className="font-display font-bold text-2xl text-foreground mb-2">
                 Pricing
               </h3>
@@ -260,7 +260,7 @@ export default function ServicesPage() {
               </ul>
             </div>
 
-            <div className="surface-panel border border-amber/20 rounded-sm p-8 lg:p-10 flex flex-col justify-between">
+            <div className="surface-panel border border-amber/20 rounded-2xl p-8 lg:p-10 flex flex-col justify-between">
               <div>
                 <h3 className="font-display font-bold text-2xl text-foreground mb-2">
                   Get in Touch
@@ -287,7 +287,7 @@ export default function ServicesPage() {
           <div className="text-center">
             <a
               href="mailto:info@daintymindz.com"
-              className="group relative inline-flex items-center gap-3 px-12 py-6 bg-amber text-graphite-deep font-display font-bold text-lg tracking-widest rounded-sm hover:shadow-[0_0_60px_rgba(213,156,16,0.3)] transition-all duration-300"
+              className="group relative inline-flex items-center gap-3 px-12 py-6 bg-amber text-graphite-deep font-display font-bold text-lg tracking-widest rounded-2xl hover:shadow-[0_0_60px_rgba(213,156,16,0.3)] transition-all duration-300"
             >
               <span>EMAIL THE LAB</span>
               <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>

@@ -98,7 +98,7 @@ export default async function ProjectDetailPage({
                     href={project.doiUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 bg-amber text-graphite-deep font-display font-bold text-sm tracking-wider rounded-sm hover:bg-amber-light transition-colors"
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-amber text-graphite-deep font-display font-bold text-sm tracking-wider rounded-2xl hover:bg-amber-light transition-colors"
                   >
                     View Dataset →
                   </a>
@@ -108,7 +108,7 @@ export default async function ProjectDetailPage({
                     href={project.zenodoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-wider rounded-sm hover:border-amber/50 hover:text-amber transition-colors"
+                    className="inline-flex items-center gap-2 px-6 py-3 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-wider rounded-2xl hover:border-amber/50 hover:text-amber transition-colors"
                   >
                     View on Zenodo →
                   </a>
@@ -118,7 +118,7 @@ export default async function ProjectDetailPage({
                     href={project.ieeeUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-wider rounded-sm hover:border-amber/50 hover:text-amber transition-colors"
+                    className="inline-flex items-center gap-2 px-6 py-3 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-wider rounded-2xl hover:border-amber/50 hover:text-amber transition-colors"
                   >
                     View on IEEE DataPort →
                   </a>
@@ -128,7 +128,7 @@ export default async function ProjectDetailPage({
                     href={project.paperUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 bg-amber text-graphite-deep font-display font-bold text-sm tracking-wider rounded-sm hover:bg-amber-light transition-colors"
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-amber text-graphite-deep font-display font-bold text-sm tracking-wider rounded-2xl hover:bg-amber-light transition-colors"
                   >
                     Read the Paper →
                   </a>
@@ -138,7 +138,7 @@ export default async function ProjectDetailPage({
                     href={project.posterUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-wider rounded-sm hover:border-amber/50 hover:text-amber transition-colors"
+                    className="inline-flex items-center gap-2 px-6 py-3 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-wider rounded-2xl hover:border-amber/50 hover:text-amber transition-colors"
                   >
                     View the Poster →
                   </a>
@@ -148,7 +148,7 @@ export default async function ProjectDetailPage({
           </div>
 
           {project.image && (
-            <div className={`mb-10 surface-panel border border-foreground/5 rounded-sm overflow-hidden ${project.imageFit === "contain" ? "bg-[#f3f0e8]" : ""}`}>
+            <div className={`mb-10 surface-panel border border-foreground/5 rounded-2xl overflow-hidden ${project.imageFit === "contain" ? "bg-[#f3f0e8]" : ""}`}>
               <Image
                 src={project.image}
                 alt={project.name}
@@ -163,7 +163,7 @@ export default async function ProjectDetailPage({
 
           <div className="space-y-6">
             {project.publicationType && (
-              <div className="surface-panel border border-foreground/5 rounded-sm p-6 sm:p-8">
+              <div className="surface-panel border border-foreground/5 rounded-2xl p-6 sm:p-8">
                 <p className="font-body text-xs font-semibold tracking-[0.3em] uppercase text-amber mb-6">
                   Publication details
                 </p>
@@ -211,7 +211,7 @@ export default async function ProjectDetailPage({
               </div>
             )}
 
-            <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+            <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
               <h2 className="font-display font-bold text-2xl text-foreground mb-4">
                 {project.publicationType ? "Dataset overview" : "The Problem"}
               </h2>
@@ -220,7 +220,7 @@ export default async function ProjectDetailPage({
               </p>
             </div>
 
-            {!project.publicationType && <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+            {!project.publicationType && <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
               <h2 className="font-display font-bold text-2xl text-foreground mb-4">
                 The Solution
               </h2>
@@ -230,7 +230,7 @@ export default async function ProjectDetailPage({
             </div>}
 
             {project.citation && (
-              <div className="surface-panel border border-foreground/5 rounded-sm p-6 sm:p-8">
+              <div className="surface-panel border border-foreground/5 rounded-2xl p-6 sm:p-8">
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-4">
                   <h2 className="font-display font-bold text-2xl text-foreground">
                     Recommended citation
@@ -243,7 +243,7 @@ export default async function ProjectDetailPage({
               </div>
             )}
 
-            <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+            <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
               <h2 className="font-display font-bold text-2xl text-foreground mb-4">
                 {project.publicationType ? "Research tags" : "Departments"}
               </h2>
@@ -251,7 +251,7 @@ export default async function ProjectDetailPage({
                 {project.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="px-4 py-2 text-sm font-body font-semibold tracking-wider uppercase border border-amber/15 text-amber/70 rounded-sm"
+                    className="px-4 py-2 text-sm font-body font-semibold tracking-wider uppercase border border-amber/15 text-amber/70 rounded-2xl"
                   >
                     {project.publicationType ? tag : `#${tag}`}
                   </span>

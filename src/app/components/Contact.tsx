@@ -45,7 +45,7 @@ export default function Contact() {
           <div className={`mt-12 flex flex-col sm:flex-row items-center justify-center gap-6 ${inView ? "animate-fade-up delay-400" : "opacity-0"}`}>
             <a
               href="mailto:info@daintymindz.com"
-              className="group relative inline-flex items-center gap-3 px-10 py-5 bg-amber text-graphite-deep font-display font-bold text-base tracking-widest rounded-sm overflow-hidden transition-all duration-300 hover:shadow-[0_0_60px_rgba(213,156,16,0.3)] animate-pulse-glow"
+              className="group relative inline-flex items-center gap-3 px-10 py-5 bg-amber text-graphite-deep font-display font-bold text-base tracking-widest rounded-2xl overflow-hidden transition-all duration-300 hover:shadow-[0_0_60px_rgba(213,156,16,0.3)] animate-pulse-glow"
             >
               <span className="relative z-10">EMAIL THE LAB</span>
               <svg className="relative z-10 w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
@@ -55,14 +55,14 @@ export default function Contact() {
             </a>
             <Link
               href="/projects"
-              className="px-10 py-5 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-widest rounded-sm hover:border-amber/50 hover:text-amber transition-all duration-300"
+              className="px-10 py-5 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-widest rounded-2xl hover:border-amber/50 hover:text-amber transition-all duration-300"
             >
               VIEW PROJECTS
             </Link>
           </div>
 
           <div className={`mt-16 grid lg:grid-cols-[1.2fr_0.8fr] gap-8 text-left ${inView ? "animate-fade-up delay-500" : "opacity-0"}`}>
-            <div className="surface-panel border border-foreground/5 rounded-sm p-8 lg:p-10">
+            <div className="surface-panel border border-foreground/5 rounded-2xl p-8 lg:p-10">
               <h3 className="font-display font-bold text-2xl text-foreground mb-6">
                 Reach the network
               </h3>
@@ -90,7 +90,7 @@ export default function Contact() {
               </div>
             </div>
 
-            <div className="surface-panel border border-foreground/5 rounded-sm p-8 lg:p-10">
+            <div className="surface-panel border border-foreground/5 rounded-2xl p-8 lg:p-10">
               <p className="font-body text-xs tracking-[0.3em] uppercase text-amber/70 mb-3">Join the Lab</p>
               <h3 className="font-display font-bold text-2xl text-foreground mb-2">
                 Are you a future Daintymind?

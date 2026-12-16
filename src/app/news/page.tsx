@@ -48,7 +48,7 @@ export default function NewsPage() {
                 >
                   <span className="absolute left-0 top-7 h-[15px] w-[15px] rounded-full border-4 border-background bg-amber shadow-[0_0_0_1px_rgba(213,156,16,0.35)] md:left-1/2 md:-translate-x-1/2" />
 
-                  <div className="surface-panel overflow-hidden rounded-sm border border-foreground/8 shadow-xl shadow-black/5">
+                  <div className="surface-panel overflow-hidden rounded-2xl border border-foreground/8 shadow-xl shadow-black/5">
                     {milestone.gallery && <NewsCarousel images={milestone.gallery} />}
 
                     {milestone.image && (
@@ -98,7 +98,7 @@ export default function NewsPage() {
                               href={link.url}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center gap-2 rounded-sm border border-amber/35 px-4 py-2.5 font-display text-xs font-bold uppercase tracking-wider text-amber transition-colors hover:bg-amber hover:text-graphite-deep"
+                              className="inline-flex items-center gap-2 rounded-2xl border border-amber/35 px-4 py-2.5 font-display text-xs font-bold uppercase tracking-wider text-amber transition-colors hover:bg-amber hover:text-graphite-deep"
                             >
                               {link.label} <span aria-hidden="true">↗</span>
                             </a>
@@ -112,7 +112,7 @@ export default function NewsPage() {
                             <Link
                               key={person.slug}
                               href={`/team/${person.slug}`}
-                              className="group flex items-center justify-between gap-4 rounded-sm border border-foreground/8 px-4 py-3 transition-colors hover:border-amber/35 hover:bg-amber/5"
+                              className="group flex items-center justify-between gap-4 rounded-2xl border border-foreground/8 px-4 py-3 transition-colors hover:border-amber/35 hover:bg-amber/5"
                             >
                               <span>
                                 <span className="block font-display text-sm font-bold text-foreground group-hover:text-amber">
@@ -140,7 +140,7 @@ export default function NewsPage() {
             </p>
             <Link
               href="/contact"
-              className="mt-7 inline-flex items-center gap-2 rounded-sm bg-amber px-7 py-3.5 font-display text-sm font-bold tracking-wider text-graphite-deep transition-colors hover:bg-amber-light"
+              className="mt-7 inline-flex items-center gap-2 rounded-2xl bg-amber px-7 py-3.5 font-display text-sm font-bold tracking-wider text-graphite-deep transition-colors hover:bg-amber-light"
             >
               BUILD WITH US <span aria-hidden="true">→</span>
             </Link>
