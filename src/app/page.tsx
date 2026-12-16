@@ -7,6 +7,7 @@ import Values from "./components/Values";
 import Team from "./components/Team";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
+import GalleryPreview from "./components/GalleryPreview";
 
 export default function Home() {
   return (
@@ -16,6 +17,8 @@ export default function Home() {
       <Hero />
       <div className="amber-line" />
       <MissionVision />
+      <div className="amber-line" />
+      <GalleryPreview />
       <div className="amber-line" />
       <About />
       <div className="amber-line" />
