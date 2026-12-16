@@ -35,7 +35,7 @@ export default function ResearchPage() {
               <Link
                 key={thrust.slug}
                 href={`/research/${thrust.slug}`}
-                className="group surface-panel border border-foreground/5 rounded-sm p-8 card-hover"
+                className="group surface-panel border border-foreground/5 rounded-2xl p-8 card-hover"
               >
                 <p className="font-body text-xs font-semibold tracking-[0.3em] text-amber/50 uppercase mb-3">
                   {thrust.shortTitle}
@@ -50,7 +50,7 @@ export default function ResearchPage() {
                   {thrust.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-3 py-1 text-[10px] font-body font-semibold tracking-wider uppercase border border-amber/15 text-amber/50 rounded-sm"
+                      className="px-3 py-1 text-[10px] font-body font-semibold tracking-wider uppercase border border-amber/15 text-amber/50 rounded-2xl"
                     >
                       {tag}
                     </span>

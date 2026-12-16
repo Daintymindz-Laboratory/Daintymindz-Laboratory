@@ -40,7 +40,7 @@ export default function PortfolioPage() {
             {portfolioProducts.map((product) => (
               <article
                 key={product.slug}
-                className="surface-panel border border-foreground/5 rounded-sm overflow-hidden print:break-inside-avoid"
+                className="surface-panel border border-foreground/5 rounded-2xl overflow-hidden print:break-inside-avoid"
               >
                 <PortfolioCarousel images={product.images} alt={product.name} />
 
@@ -59,7 +59,7 @@ export default function PortfolioPage() {
                     {product.techStack.map((tech) => (
                       <span
                         key={tech}
-                        className="px-3 py-1 text-[10px] font-body font-semibold tracking-wider uppercase border border-amber/15 text-amber/60 rounded-sm"
+                        className="px-3 py-1 text-[10px] font-body font-semibold tracking-wider uppercase border border-amber/15 text-amber/60 rounded-2xl"
                       >
                         {tech}
                       </span>
@@ -82,7 +82,7 @@ export default function PortfolioPage() {
             ))}
           </div>
 
-          <div className="mt-16 text-center surface-panel border border-amber/20 rounded-sm p-10 no-print">
+          <div className="mt-16 text-center surface-panel border border-amber/20 rounded-2xl p-10 no-print">
             <h2 className="font-display font-bold text-2xl text-foreground mb-4">
               Need something built?
             </h2>
@@ -93,7 +93,7 @@ export default function PortfolioPage() {
             </p>
             <a
               href="mailto:info@daintymindz.com"
-              className="inline-flex items-center gap-2 px-8 py-3.5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-widest rounded-sm hover:bg-amber-light transition-colors"
+              className="inline-flex items-center gap-2 px-8 py-3.5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-widest rounded-2xl hover:bg-amber-light transition-colors"
             >
               EMAIL info@daintymindz.com
             </a>

@@ -81,7 +81,7 @@ export default function Navbar() {
               <ThemeToggle theme={theme} onToggle={toggleTheme} className="ms-auto" />
               <Link
                 href="/careers"
-                className="hidden md:flex px-6 py-2.5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-wider rounded-sm hover:bg-amber-light transition-colors duration-300"
+                className="hidden md:flex px-6 py-2.5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-wider rounded-2xl hover:bg-amber-light transition-colors duration-300"
               >
                 JOIN THE LAB
               </Link>
@@ -136,7 +136,7 @@ export default function Navbar() {
           <Link
             href="/careers"
             onClick={() => setMobileOpen(false)}
-            className="mt-2 px-8 py-3.5 bg-amber text-graphite-deep font-display font-bold text-base tracking-wider rounded-sm sm:mt-4 sm:px-10 sm:py-4 sm:text-lg"
+            className="mt-2 px-8 py-3.5 bg-amber text-graphite-deep font-display font-bold text-base tracking-wider rounded-2xl sm:mt-4 sm:px-10 sm:py-4 sm:text-lg"
           >
             JOIN THE LAB
           </Link>

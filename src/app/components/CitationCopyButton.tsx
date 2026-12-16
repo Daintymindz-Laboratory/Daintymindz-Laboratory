@@ -19,7 +19,7 @@ export default function CitationCopyButton({ citation }: { citation: string }) {
     <button
       type="button"
       onClick={copyCitation}
-      className="shrink-0 px-4 py-2 border border-amber/25 text-amber/80 font-display font-semibold text-xs tracking-wider uppercase rounded-sm hover:border-amber/60 hover:text-amber transition-colors"
+      className="shrink-0 px-4 py-2 border border-amber/25 text-amber/80 font-display font-semibold text-xs tracking-wider uppercase rounded-2xl hover:border-amber/60 hover:text-amber transition-colors"
       aria-live="polite"
     >
       {copied ? "Copied" : "Copy citation"}

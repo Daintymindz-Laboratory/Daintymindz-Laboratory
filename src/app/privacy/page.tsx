@@ -67,7 +67,7 @@ export default function PrivacyPage() {
 
           <div className="space-y-6">
             {sections.map((section) => (
-              <article key={section.title} className="surface-panel border border-foreground/5 rounded-sm p-8">
+              <article key={section.title} className="surface-panel border border-foreground/5 rounded-2xl p-8">
                 <h2 className="font-display font-bold text-2xl text-foreground mb-4">
                   {section.title}
                 </h2>
@@ -78,7 +78,7 @@ export default function PrivacyPage() {
             ))}
           </div>
 
-          <div className="mt-10 surface-panel border border-foreground/5 rounded-sm p-8">
+          <div className="mt-10 surface-panel border border-foreground/5 rounded-2xl p-8">
             <h2 className="font-display font-bold text-2xl text-foreground mb-4">7. Contact Us</h2>
             <p className="font-body text-base leading-relaxed text-foreground/60">
               For questions regarding this policy or our data practices, please contact our Data Privacy Officer: <a className="text-amber hover:text-amber-light transition-colors" href="mailto:info@daintymindz.com">info@daintymindz.com</a>.

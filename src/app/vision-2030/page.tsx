@@ -34,7 +34,7 @@ function FutureProgramme({
   linkLabel,
 }: FutureProgrammeProps) {
   return (
-    <article className="rounded-sm border border-foreground/10 bg-foreground/[0.025] p-6 sm:p-8">
+    <article className="rounded-2xl border border-foreground/10 bg-foreground/[0.025] p-6 sm:p-8">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
         <div>
           <p className="font-body text-[10px] font-bold uppercase tracking-[0.3em] text-amber">
@@ -96,7 +96,7 @@ export default function Vision2030Page() {
             Vision 2030 is DaintyMindz Laboratory&apos;s commitment to turn access into opportunity. Through structured internships and research associate programmes, we help emerging African talent build practical skills, contribute to meaningful work, and grow into confident professionals and researchers.
           </p>
 
-          <div className="mt-10 rounded-sm border border-amber/20 bg-amber/[0.035] p-6 sm:p-8">
+          <div className="mt-10 rounded-2xl border border-amber/20 bg-amber/[0.035] p-6 sm:p-8">
             <div className="flex items-end justify-between gap-5">
               <div>
                 <p className="font-display text-4xl font-extrabold text-amber sm:text-5xl">{trainedPeople.length}</p>
@@ -148,12 +148,12 @@ export default function Vision2030Page() {
             <FutureProgramme title="Summer Research Associate Programme" places={5} start="August 2027" description="A six-month research pathway for young graduates, with mentorship, project experience, and the opportunity for outstanding participants to progress into Junior Research Associate roles." href="/summer-research-associate-programme" linkLabel="Explore the RA programme" />
           </div>
 
-          <div className="mt-12 rounded-sm border border-foreground/10 p-7 text-center sm:p-10">
+          <div className="mt-12 rounded-2xl border border-foreground/10 p-7 text-center sm:p-10">
             <h2 className="font-display text-2xl font-extrabold sm:text-3xl">Want to grow with DaintyMindz?</h2>
             <p className="mx-auto mt-3 max-w-2xl font-body text-sm leading-relaxed text-foreground/55">
               Follow our journey and explore the career pathways that contribute to Vision 2030.
             </p>
-            <Link href="/careers" className="mt-6 inline-flex rounded-sm bg-amber px-7 py-3 font-display text-xs font-bold uppercase tracking-widest text-graphite-deep transition-colors hover:bg-amber-light">
+            <Link href="/careers" className="mt-6 inline-flex rounded-2xl bg-amber px-7 py-3 font-display text-xs font-bold uppercase tracking-widest text-graphite-deep transition-colors hover:bg-amber-light">
               Explore careers
             </Link>
           </div>

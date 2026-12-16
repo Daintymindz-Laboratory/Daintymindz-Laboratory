@@ -125,7 +125,7 @@ export default function LinkedInSidebar() {
                 href={academyUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-7 inline-flex items-center gap-2 rounded-sm bg-amber px-5 py-3 font-display text-xs font-bold uppercase tracking-widest text-graphite-deep transition-colors hover:bg-amber-light"
+                className="mt-7 inline-flex items-center gap-2 rounded-2xl bg-amber px-5 py-3 font-display text-xs font-bold uppercase tracking-widest text-graphite-deep transition-colors hover:bg-amber-light"
               >
                 Visit Academy <span aria-hidden="true">↗</span>
               </a>

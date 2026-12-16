@@ -72,7 +72,7 @@ export default async function ResearchDetailPage({
             </h1>
           </div>
 
-          <div className="mb-10 surface-panel border border-foreground/5 rounded-sm overflow-hidden">
+          <div className="mb-10 surface-panel border border-foreground/5 rounded-2xl overflow-hidden">
             <div className="relative w-full aspect-video">
               <Image
                 src={thrust.image}
@@ -86,7 +86,7 @@ export default async function ResearchDetailPage({
           </div>
 
           <div className="space-y-6">
-            <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+            <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
               <p className="font-body text-xs font-semibold tracking-[0.3em] text-amber uppercase mb-3">Our mission</p>
               <h2 className="font-display font-bold text-2xl text-foreground mb-4">What this thrust exists to do</h2>
               <p className="font-body text-base leading-relaxed text-foreground/60">
@@ -94,12 +94,12 @@ export default async function ResearchDetailPage({
               </p>
             </div>
 
-            <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+            <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
               <p className="font-body text-xs font-semibold tracking-[0.3em] text-amber uppercase mb-3">Research agenda</p>
               <h2 className="font-display font-bold text-2xl text-foreground mb-6">Questions we investigate</h2>
               <div className="grid gap-4 sm:grid-cols-2">
                 {thrust.researchQuestions.map((question, index) => (
-                  <article key={question} className="rounded-sm border border-foreground/10 p-5">
+                  <article key={question} className="rounded-2xl border border-foreground/10 p-5">
                     <span className="font-display text-xs font-bold text-amber/70">0{index + 1}</span>
                     <p className="mt-3 font-body text-sm leading-7 text-foreground/65">{question}</p>
                   </article>
@@ -107,7 +107,7 @@ export default async function ResearchDetailPage({
               </div>
             </div>
 
-            <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+            <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
               <h2 className="font-display font-bold text-2xl text-foreground mb-4">
                 Why This Matters
               </h2>
@@ -122,7 +122,7 @@ export default async function ResearchDetailPage({
                     href={stat.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group block p-6 border border-foreground/10 rounded-sm hover:border-amber/40 transition-colors"
+                    className="group block p-6 border border-foreground/10 rounded-2xl hover:border-amber/40 transition-colors"
                   >
                     <div className="font-display font-extrabold text-3xl sm:text-4xl text-amber mb-2">
                       {stat.value}
@@ -138,7 +138,7 @@ export default async function ResearchDetailPage({
               </div>
             </div>
 
-            <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+            <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
               <h2 className="font-display font-bold text-2xl text-foreground mb-4">
                 How we work
               </h2>
@@ -147,7 +147,7 @@ export default async function ResearchDetailPage({
               </p>
               <div className="grid gap-3 sm:grid-cols-2">
                 {thrust.methods.map((method) => (
-                  <div key={method} className="flex items-start gap-3 rounded-sm border border-foreground/8 p-4">
+                  <div key={method} className="flex items-start gap-3 rounded-2xl border border-foreground/8 p-4">
                     <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-amber" aria-hidden="true" />
                     <span className="font-body text-sm leading-6 text-foreground/65">{method}</span>
                   </div>
@@ -156,7 +156,7 @@ export default async function ResearchDetailPage({
             </div>
 
             <div className="grid gap-6 md:grid-cols-2">
-              <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+              <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
                 <h2 className="font-display font-bold text-2xl text-foreground mb-5">Where we apply it</h2>
                 <ul className="space-y-3">
                   {thrust.applicationAreas.map((area) => (
@@ -166,7 +166,7 @@ export default async function ResearchDetailPage({
                   ))}
                 </ul>
               </div>
-              <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+              <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
                 <h2 className="font-display font-bold text-2xl text-foreground mb-5">What we produce</h2>
                 <ul className="space-y-3">
                   {thrust.intendedOutputs.map((output) => (
@@ -179,7 +179,7 @@ export default async function ResearchDetailPage({
             </div>
 
             {thrust.slug === "software-systems" && (
-              <div className="surface-panel border border-amber/20 rounded-sm p-8 text-center">
+              <div className="surface-panel border border-amber/20 rounded-2xl p-8 text-center">
                 <h2 className="font-display font-bold text-2xl text-foreground mb-4">
                   See What We&apos;ve Shipped
                 </h2>
@@ -190,7 +190,7 @@ export default async function ResearchDetailPage({
                 </p>
                 <Link
                   href="/portfolio"
-                  className="inline-flex items-center gap-2 px-8 py-3.5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-widest rounded-sm hover:bg-amber-light transition-colors"
+                  className="inline-flex items-center gap-2 px-8 py-3.5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-widest rounded-2xl hover:bg-amber-light transition-colors"
                 >
                   VIEW SOFTWARE PORTFOLIO →
                 </Link>
@@ -198,7 +198,7 @@ export default async function ResearchDetailPage({
             )}
 
             {relatedProjects.length > 0 && (
-              <div className="surface-panel border border-foreground/5 rounded-sm p-8">
+              <div className="surface-panel border border-foreground/5 rounded-2xl p-8">
                 <h2 className="font-display font-bold text-2xl text-foreground mb-6">
                   Related Projects
                 </h2>
@@ -207,7 +207,7 @@ export default async function ResearchDetailPage({
                     <Link
                       key={project.slug}
                       href={`/projects/${project.slug}`}
-                      className="group flex items-center justify-between p-4 rounded-sm border border-foreground/5 hover:border-amber/20 transition-colors"
+                      className="group flex items-center justify-between p-4 rounded-2xl border border-foreground/5 hover:border-amber/20 transition-colors"
                     >
                       <div>
                         <h3 className="font-display font-bold text-foreground group-hover:text-amber transition-colors">
@@ -226,15 +226,15 @@ export default async function ResearchDetailPage({
               </div>
             )}
 
-            <div className="rounded-sm border border-amber/25 bg-amber/[0.04] p-8 sm:p-10">
+            <div className="rounded-2xl border border-amber/25 bg-amber/[0.04] p-8 sm:p-10">
               <p className="font-body text-xs font-semibold tracking-[0.3em] text-amber uppercase mb-3">Work with this thrust</p>
               <h2 className="font-display font-bold text-2xl text-foreground mb-4">Collaborate with DaintyMindz</h2>
               <p className="font-body text-base leading-7 text-foreground/60 max-w-2xl">{thrust.collaboration}</p>
               <div className="mt-7 flex flex-wrap gap-4">
-                <Link href="/contact" className="inline-flex items-center gap-2 rounded-sm bg-amber px-6 py-3 font-display text-xs font-bold tracking-widest text-graphite-deep transition-colors hover:bg-amber-light">
+                <Link href="/contact" className="inline-flex items-center gap-2 rounded-2xl bg-amber px-6 py-3 font-display text-xs font-bold tracking-widest text-graphite-deep transition-colors hover:bg-amber-light">
                   DISCUSS A COLLABORATION →
                 </Link>
-                <Link href="/careers" className="inline-flex items-center gap-2 rounded-sm border border-foreground/15 px-6 py-3 font-display text-xs font-bold tracking-widest text-foreground/70 transition-colors hover:border-amber/40 hover:text-amber">
+                <Link href="/careers" className="inline-flex items-center gap-2 rounded-2xl border border-foreground/15 px-6 py-3 font-display text-xs font-bold tracking-widest text-foreground/70 transition-colors hover:border-amber/40 hover:text-amber">
                   EXPLORE CAREER PATHS
                 </Link>
               </div>

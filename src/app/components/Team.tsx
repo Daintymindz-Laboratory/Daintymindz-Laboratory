@@ -46,7 +46,7 @@ export default function Team() {
             <Link
                 key={member.slug}
               href={`/team/${member.slug}`}
-              className={`group surface-panel border border-foreground/5 rounded-sm overflow-hidden card-hover ${
+              className={`group organic-panel overflow-hidden card-hover ${i === 0 ? "rounded-[5rem_2rem_2rem_2rem]" : i === 2 ? "rounded-[2rem_5rem_2rem_2rem]" : "rounded-[2rem_2rem_5rem_5rem]"} ${
                 inView ? "animate-fade-up" : "opacity-0"
               }`}
               style={{ animationDelay: `${300 + i * 120}ms` }}
@@ -81,7 +81,7 @@ export default function Team() {
         <div className="mt-12 text-center">
           <Link
             href="/team"
-            className="inline-flex items-center gap-2 px-8 py-3.5 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-widest rounded-sm hover:border-amber/50 hover:text-amber transition-all duration-300"
+            className="inline-flex items-center gap-2 px-8 py-3.5 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-widest rounded-2xl hover:border-amber/50 hover:text-amber transition-all duration-300"
           >
             VIEW FULL TEAM
             <span>→</span>

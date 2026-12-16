@@ -38,7 +38,7 @@ export default function Projects() {
             <Link
                 key={project.slug}
               href={`/projects/${project.slug}`}
-              className={`group surface-panel border border-foreground/5 rounded-sm overflow-hidden card-hover ${
+              className={`group organic-panel overflow-hidden card-hover ${i % 3 === 0 ? "rounded-[2rem_2rem_5rem_2rem]" : i % 3 === 1 ? "rounded-[5rem_2rem_2rem_2rem]" : "rounded-[2rem_5rem_2rem_2rem]"} ${
                 inView ? "animate-fade-up" : "opacity-0"
               }`}
               style={{ animationDelay: `${350 + i * 100}ms` }}
@@ -75,7 +75,7 @@ export default function Projects() {
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-3 py-1 text-[10px] font-body font-semibold tracking-wider uppercase border border-amber/15 text-amber/50 rounded-sm"
+                      className="px-3 py-1 text-[10px] font-body font-semibold tracking-wider uppercase border border-amber/15 text-amber/50 rounded-2xl"
                     >
                       #{tag}
                     </span>
@@ -89,7 +89,7 @@ export default function Projects() {
         <div className="mt-12 text-center">
           <Link
             href="/projects"
-            className="inline-flex items-center gap-2 px-8 py-3.5 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-widest rounded-sm hover:border-amber/50 hover:text-amber transition-all duration-300"
+            className="inline-flex items-center gap-2 px-8 py-3.5 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-widest rounded-2xl hover:border-amber/50 hover:text-amber transition-all duration-300"
           >
             VIEW ALL PROJECTS
             <span>→</span>
