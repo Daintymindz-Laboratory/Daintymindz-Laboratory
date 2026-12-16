@@ -63,7 +63,9 @@ export default function TeamPage() {
                   <h2 className="font-display font-bold text-2xl text-foreground mb-6">
                     {section.title}
                   </h2>
-                  <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-6">
+                  <div className={`grid gap-6 md:grid-cols-2 ${
+                    section.title === "Leadership" ? "xl:grid-cols-3" : "xl:grid-cols-4"
+                  }`}>
                     {section.members.map((member) => (
                       <Link
                         key={member.slug}
@@ -79,11 +81,11 @@ export default function TeamPage() {
                             className="object-cover"
                           />
                         </div>
-                        <div className="p-8">
+                        <div className="p-6 pb-8 sm:p-8 sm:pb-10">
                           <h3 className="font-display font-bold text-xl text-foreground group-hover:text-amber transition-colors">
                             {member.name}
                           </h3>
-                          <p className="mt-2 text-amber font-body text-sm tracking-[0.2em] uppercase">
+                          <p className="mt-2 font-body text-xs uppercase leading-relaxed tracking-[0.14em] text-amber sm:text-sm">
                             {member.role}
                           </p>
                           <p className="mt-1 font-body text-xs text-foreground/40 tracking-wide">
