@@ -98,7 +98,7 @@ export const team: TeamMember[] = [
       { label: "Citations", value: "1,580+" },
       { label: "h-index", value: "15" },
       { label: "i10-index", value: "22" },
-      { label: "Interns Supervised", value: "25+" },
+      { label: "Mentees Supported", value: "30+" },
     ],
     publications: [
       {
