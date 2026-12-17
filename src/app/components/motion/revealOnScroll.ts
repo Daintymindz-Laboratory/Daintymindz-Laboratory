@@ -40,10 +40,45 @@ export function revealOnScroll(
 
   let batch = 0;
   let frame = 0;
+  let scrollFrame = 0;
+  const pending = new Set(targets);
   const restore = (el: HTMLElement) => {
     el.style.opacity = "";
     el.style.transform = "";
   };
+
+  const reveal = (el: HTMLElement) => {
+    if (!pending.delete(el)) return; // once
+    const step = stagger ? Math.min(batch, STAGGER_MAX_STEPS - 1) : 0;
+    batch += 1;
+    if (!frame) {
+      frame = requestAnimationFrame(() => {
+        batch = 0;
+        frame = 0;
+      });
+    }
+
+    animate(
+      el,
+      { opacity: [0, 1], transform: [`translateY(${RISE}px)`, "translateY(0px)"] },
+      { duration: DURATION.slow, ease: EASE_OUT, delay: step * STAGGER_STEP },
+    ).then(() => restore(el));
+    if (pending.size === 0) window.removeEventListener("scroll", onScroll);
+  };
+
+  // Safety net for fast scrolls and jumps (anchor links, End key): anything
+  // that has reached the viewport, or been scrolled past, is revealed.
+  function onScroll() {
+    if (scrollFrame) return;
+    scrollFrame = requestAnimationFrame(() => {
+      scrollFrame = 0;
+      const limit = window.innerHeight * (1 - VIEW_AMOUNT);
+      pending.forEach((el) => {
+        if (el.getBoundingClientRect().top < limit) reveal(el);
+      });
+    });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
 
   const stops = targets.map((el) => {
     el.style.opacity = "0";
@@ -53,34 +88,14 @@ export function revealOnScroll(
     const height = el.getBoundingClientRect().height || 1;
     const amount = Math.min(VIEW_AMOUNT, (viewportHeight * 0.5) / height);
 
-    let shown = false;
-    return inView(
-      el,
-      () => {
-        if (shown) return; // once
-        shown = true;
-        const step = stagger ? Math.min(batch, STAGGER_MAX_STEPS - 1) : 0;
-        batch += 1;
-        if (!frame) {
-          frame = requestAnimationFrame(() => {
-            batch = 0;
-            frame = 0;
-          });
-        }
-
-        animate(
-          el,
-          { opacity: [0, 1], transform: [`translateY(${RISE}px)`, "translateY(0px)"] },
-          { duration: DURATION.slow, ease: EASE_OUT, delay: step * STAGGER_STEP },
-        ).then(() => restore(el));
-      },
-      { amount },
-    );
+    return inView(el, () => reveal(el), { amount });
   });
 
   return () => {
     stops.forEach((stop) => stop());
+    window.removeEventListener("scroll", onScroll);
     if (frame) cancelAnimationFrame(frame);
+    if (scrollFrame) cancelAnimationFrame(scrollFrame);
     targets.forEach(restore);
   };
 }
