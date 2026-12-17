@@ -1,7 +1,4 @@
-"use client";
-
-import { useRef } from "react";
-import { useInView } from "../hooks/useInView";
+import { Reveal, Stagger } from "./motion";
 
 const footprints = [
   { label: "Global hubs", value: "4" },
@@ -11,28 +8,21 @@ const footprints = [
 ];
 
 export default function About() {
-  const ref = useRef<HTMLElement>(null);
-  const inView = useInView(ref, 0.15);
-
   return (
-    <section id="lab" ref={ref} className="relative py-32 lg:py-40 overflow-hidden">
+    <section id="lab" className="relative py-32 lg:py-40 overflow-hidden">
       <div className="section-tint-vertical absolute inset-0" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
-        <div
-          className={`flex items-center gap-4 mb-16 ${
-            inView ? "animate-fade-up" : "opacity-0"
-          }`}
-        >
+        <Reveal className="flex items-center gap-4 mb-16">
           <div className="geo-diamond" />
           <span className="font-body text-xs font-semibold tracking-[0.4em] uppercase text-amber">
             The Lab
           </span>
           <div className="flex-1 h-px bg-gradient-to-r from-amber/30 to-transparent" />
-        </div>
+        </Reveal>
 
-        <div className="grid lg:grid-cols-[1.1fr_0.9fr] gap-16 lg:gap-24 items-start">
-          <div className={`${inView ? "animate-slide-left" : "opacity-0"}`}>
+        <Stagger className="grid lg:grid-cols-[1.1fr_0.9fr] gap-16 lg:gap-24 items-start">
+          <div>
             <h2 className="font-display font-extrabold text-2xl sm:text-4xl lg:text-5xl leading-[1.05] text-foreground">
               Beyond Innovation,
               <br />
@@ -41,7 +31,7 @@ export default function About() {
             <div className="mt-8 w-24 h-1 bg-amber" />
           </div>
 
-          <div className={`space-y-6 ${inView ? "animate-slide-right" : "opacity-0"}`}>
+          <div className="space-y-6">
             <p className="font-body text-base sm:text-lg leading-relaxed text-foreground/70">
               DAINTYMINDZ LAB is a future-focused research institute and innovation
               studio dedicated to <strong>Intelligence Research for Impact</strong>. We operate at
@@ -56,18 +46,13 @@ export default function About() {
               redefines the 2030–2050 technological landscape.
             </p>
           </div>
-        </div>
+        </Stagger>
 
-        <div
-          className={`mt-24 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8 ${
-            inView ? "animate-fade-up delay-400" : "opacity-0"
-          }`}
-        >
-          {footprints.map((item, i) => (
+        <Stagger className="mt-24 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8">
+          {footprints.map((item) => (
             <div
               key={item.label}
               className="organic-stat text-center p-4 sm:p-6 transition-all duration-500"
-              style={{ animationDelay: `${400 + i * 150}ms` }}
             >
               <div className="font-display font-extrabold text-xl sm:text-3xl lg:text-4xl text-amber">
                 {item.value}
@@ -77,7 +62,7 @@ export default function About() {
               </div>
             </div>
           ))}
-        </div>
+        </Stagger>
       </div>
     </section>
   );
