@@ -23,6 +23,13 @@
   --scrollbar-track: #1A1D21;
   --scrollbar-thumb: #4A5058;
   --shadow-raise: rgba(213, 156, 16, 0.1);
+
+  /* Motion tokens (mirrored in components/motion/tokens.ts) */
+  --motion-fast: 150ms;
+  --motion-base: 250ms;
+  --motion-slow: 400ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-rise: 12px;
 }
 
 [data-theme="light"] {
@@ -175,74 +182,16 @@ p {
   background: var(--amber);
 }
 
-/* Reveal animations */
+/* Entrance and ambient animations (durations and curve from the motion tokens) */
 @keyframes fadeUp {
   from {
     opacity: 0;
-    transform: translateY(40px);
+    transform: translateY(var(--motion-rise));
   }
   to {
     opacity: 1;
     transform: translateY(0);
   }
-}
-
-@keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-@keyframes slideInLeft {
-  from {
-    opacity: 0;
-    transform: translateX(-60px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-@keyframes slideInRight {
-  from {
-    opacity: 0;
-    transform: translateX(60px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-@keyframes scaleIn {
-  from {
-    opacity: 0;
-    transform: scale(0.9);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
-}
-
-@keyframes drawLine {
-  from { width: 0; }
-  to { width: 100%; }
-}
-
-@keyframes shimmer {
-  0% { background-position: -200% 0; }
-  100% { background-position: 200% 0; }
-}
-
-@keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
-}
-
-@keyframes pulse-glow {
-  0%, 100% { box-shadow: 0 0 20px rgba(213, 156, 16, 0.1); }
-  50% { box-shadow: 0 0 40px rgba(213, 156, 16, 0.25); }
 }
 
 @keyframes rotate-slow {
@@ -255,32 +204,11 @@ p {
   to { transform: translateX(-50%); }
 }
 
-.animate-fade-up {
-  animation: fadeUp 0.8s ease-out forwards;
-}
-
-.animate-fade-in {
-  animation: fadeIn 0.6s ease-out forwards;
-}
-
-.animate-slide-left {
-  animation: slideInLeft 0.8s ease-out forwards;
-}
-
-.animate-slide-right {
-  animation: slideInRight 0.8s ease-out forwards;
-}
-
-.animate-scale-in {
-  animation: scaleIn 0.6s ease-out forwards;
-}
-
-.animate-float {
-  animation: float 6s ease-in-out infinite;
-}
-
-.animate-pulse-glow {
-  animation: pulse-glow 3s ease-in-out infinite;
+/* Calm first-screen entrance. CSS keyframes, so it runs before hydration;
+   fill-mode `both` keeps content visible when animations are off. */
+.hero-enter {
+  animation: fadeUp var(--motion-slow) var(--ease-out) both;
+  animation-delay: calc(var(--enter-step, 0) * 80ms);
 }
 
 .animate-rotate-slow {
@@ -295,15 +223,20 @@ p {
   animation: marquee 30s linear infinite;
 }
 
-/* Stagger delays */
-.delay-100 { animation-delay: 100ms; }
-.delay-200 { animation-delay: 200ms; }
-.delay-300 { animation-delay: 300ms; }
-.delay-400 { animation-delay: 400ms; }
-.delay-500 { animation-delay: 500ms; }
-.delay-600 { animation-delay: 600ms; }
-.delay-700 { animation-delay: 700ms; }
-.delay-800 { animation-delay: 800ms; }
+/* Press feedback on buttons, button-styled links (.press) and cards. */
+@layer base {
+  @media (prefers-reduced-motion: no-preference) {
+    :where(button:not(:disabled), .press, .card-hover) {
+      transition-property: color, background-color, border-color, box-shadow, opacity, transform, translate, scale;
+      transition-duration: var(--motion-fast);
+      transition-timing-function: var(--ease-out);
+    }
+
+    :where(button:not(:disabled), .press, .card-hover):active {
+      scale: 0.98;
+    }
+  }
+}
 
 /* Glass morphism */
 .glass {
@@ -350,7 +283,11 @@ p {
 
 /* Card hover lift */
 .card-hover {
-  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.65s ease, border-color 0.5s ease;
+  transition:
+    transform var(--motion-slow) var(--ease-out),
+    box-shadow var(--motion-slow) var(--ease-out),
+    border-color var(--motion-base) var(--ease-out),
+    scale var(--motion-fast) var(--ease-out);
 }
 
 .card-hover:hover {
@@ -395,19 +332,6 @@ p {
   border-radius: 1.25rem;
 }
 
-/* Subtle viewport movement. Content remains visible without JavaScript. */
-.scroll-story-ready .story-section {
-  position: relative;
-  opacity: 0;
-  transform: translateY(38px) scale(0.992);
-  transition: opacity 0.9s ease, transform 1.05s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.scroll-story-ready .story-section.story-visible {
-  opacity: 1;
-  transform: translateY(0) scale(1);
-}
-
 main > section:nth-of-type(3n + 2)::before {
   content: '';
   position: absolute;
@@ -423,10 +347,8 @@ main > section:nth-of-type(3n + 2)::before {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .scroll-story-ready .story-section,
+  .hero-enter,
   .card-hover,
-  .animate-float,
-  .animate-pulse-glow,
   .animate-rotate-slow,
   .animate-rotate-slow-reverse,
   .animate-marquee {
