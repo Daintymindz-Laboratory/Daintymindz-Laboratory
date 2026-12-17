@@ -57,7 +57,7 @@ export default function ResearchVideo() {
           </p>
           <Link
             href="/services"
-            className="press hero-enter [--enter-step:3] press mt-8 inline-flex items-center justify-center rounded-2xl bg-amber px-8 py-4 font-display text-xs font-bold uppercase tracking-[0.18em] text-graphite-deep shadow-2xl shadow-black/30 transition-all hover:bg-amber-light hover:shadow-[0_0_40px_rgba(213,156,16,0.35)] sm:text-sm"
+            className="hero-enter [--enter-step:3] press mt-8 inline-flex items-center justify-center rounded-2xl bg-amber px-8 py-4 font-display text-xs font-bold uppercase tracking-[0.18em] text-graphite-deep shadow-2xl shadow-black/30 transition-all hover:bg-amber-light hover:shadow-[0_0_40px_rgba(213,156,16,0.35)] sm:text-sm"
           >
             Check Out Our Services
           </Link>
