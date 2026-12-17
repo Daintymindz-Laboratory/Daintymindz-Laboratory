@@ -4,7 +4,7 @@ import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import LinkedInSidebar from "./components/LinkedInSidebar";
-import ScrollStory from "./components/ScrollStory";
+import { MotionProvider } from "./components/motion";
 
 const displayFont = Syne({
   subsets: ["latin"],
@@ -100,11 +100,12 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="noise-overlay min-h-full flex flex-col pb-20 sm:pb-0">
-        <ScrollStory />
-        <Navbar />
-        <div className="flex-1">{children}</div>
-        <Footer />
-        <LinkedInSidebar />
+        <MotionProvider>
+          <Navbar />
+          <div className="flex-1">{children}</div>
+          <Footer />
+          <LinkedInSidebar />
+        </MotionProvider>
       </body>
     </html>
   );
