@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { galleryCategories, galleryImages } from "../data/gallery";
+import { Stagger } from "../components/motion";
 
 export const metadata: Metadata = {
   title: "Gallery | DaintyMindz Laboratory",
@@ -26,7 +27,7 @@ export default function GalleryPage() {
                 <h2 id={category.replaceAll(" ", "-")} className="font-display text-2xl font-semibold text-foreground sm:text-3xl">{category}</h2>
                 <span className="font-body text-xs tabular-nums text-foreground/45">{String(images.length).padStart(2, "0")}</span>
               </div>
-              <div className="columns-1 gap-5 sm:columns-2 lg:columns-3">
+              <Stagger className="columns-1 gap-5 sm:columns-2 lg:columns-3">
                 {images.map((image) => (
                   <figure key={image.src} className="mb-8 break-inside-avoid">
                     <div className="relative overflow-hidden rounded-[1.25rem] bg-foreground/5">
@@ -35,7 +36,7 @@ export default function GalleryPage() {
                     <figcaption className="mt-3 max-w-md font-body text-sm leading-relaxed text-foreground/60">{image.caption}</figcaption>
                   </figure>
                 ))}
-              </div>
+              </Stagger>
             </section>
           );
         })}

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { galleryImages } from "../data/gallery";
+import { Stagger } from "./motion";
 
 export default function GalleryPreview() {
   const featured = galleryImages.filter((image) => image.featured);
@@ -17,7 +18,7 @@ export default function GalleryPreview() {
           <Link href="/gallery" className="w-fit border-b border-amber pb-1 font-body text-sm font-semibold text-foreground transition-colors hover:text-amber">View the full gallery →</Link>
         </div>
 
-        <div className="grid auto-rows-[11rem] grid-cols-2 gap-3 sm:auto-rows-[15rem] lg:grid-cols-4 lg:gap-4">
+        <Stagger className="grid auto-rows-[11rem] grid-cols-2 gap-3 sm:auto-rows-[15rem] lg:grid-cols-4 lg:gap-4">
           {featured.map((image, index) => (
             <figure key={image.src} className={`group relative overflow-hidden rounded-[1.25rem] ${index === 0 ? "col-span-2 row-span-2" : index === 3 ? "row-span-2" : ""}`}>
               <Image src={image.src} alt={image.alt} fill sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw" className="object-cover transition-transform duration-700 group-hover:scale-[1.025]" />
@@ -26,7 +27,7 @@ export default function GalleryPreview() {
               </div>
             </figure>
           ))}
-        </div>
+        </Stagger>
       </div>
     </section>
   );

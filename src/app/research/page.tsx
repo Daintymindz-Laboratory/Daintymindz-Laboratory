@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { thrusts } from "../data/research";
+import { Stagger } from "../components/motion";
 
 export const metadata: Metadata = {
   title: "Research Thrusts | DAINTYMINDZ LAB",
@@ -30,7 +31,7 @@ export default function ResearchPage() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-6">
+          <Stagger className="grid md:grid-cols-2 gap-6">
             {thrusts.map((thrust) => (
               <Link
                 key={thrust.slug}
@@ -66,7 +67,7 @@ export default function ResearchPage() {
                 </div>
               </Link>
             ))}
-          </div>
+          </Stagger>
         </div>
       </section>
     </main>

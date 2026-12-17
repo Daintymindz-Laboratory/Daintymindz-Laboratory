@@ -88,7 +88,7 @@ export default function ContactPage() {
           <div className="mt-12 text-center">
             <Link
               href="/projects"
-              className="inline-block px-10 py-5 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-widest rounded-2xl hover:border-amber/50 hover:text-amber transition-all duration-300"
+              className="press inline-block px-10 py-5 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-widest rounded-2xl hover:border-amber/50 hover:text-amber transition-all duration-300"
             >
               VIEW OUR PROJECTS
             </Link>

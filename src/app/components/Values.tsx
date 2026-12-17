@@ -1,9 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import { useRef } from "react";
-import { useInView } from "../hooks/useInView";
 import { useTheme } from "../hooks/useTheme";
+import { Reveal, Stagger } from "./motion";
 
 const coreValues = [
   { letter: "D", word: "Discipline", description: "Do the right thing, even when nobody is watching." },
@@ -20,8 +19,6 @@ const coreValues = [
 ];
 
 export default function Values() {
-  const ref = useRef<HTMLElement>(null);
-  const inView = useInView(ref, 0.1);
   const { theme } = useTheme();
 
   const heroSrc =
@@ -30,15 +27,15 @@ export default function Values() {
       : "/images/daintymind/daintymind-hero.png";
 
   return (
-    <section id="daintymind" ref={ref} className="relative py-32 lg:py-40 overflow-hidden">
+    <section id="daintymind" className="relative py-32 lg:py-40 overflow-hidden">
       <div className="absolute inset-0">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-200 h-200 border border-amber/3 rounded-full" />
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-150 h-150 border border-amber/5 rounded-full" />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
-        <div className="grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-14 items-center">
-          <div className={`${inView ? "animate-slide-left" : "opacity-0"}`}>
+        <Stagger className="grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-14 items-center">
+          <div>
             <div className="flex items-center gap-4 mb-6">
               <div className="geo-diamond" />
               <span className="font-body text-xs font-semibold tracking-[0.4em] uppercase text-amber">
@@ -65,7 +62,7 @@ export default function Values() {
             </p>
           </div>
 
-          <div className={`${inView ? "animate-slide-right" : "opacity-0"}`}>
+          <div>
             <div className="surface-panel border border-foreground/5 rounded-2xl overflow-hidden card-hover">
               <Image
                 src={heroSrc}
@@ -77,29 +74,28 @@ export default function Values() {
               />
             </div>
           </div>
-        </div>
+        </Stagger>
 
-        <div className={`mt-24 ${inView ? "animate-fade-up delay-300" : "opacity-0"}`}>
-          <div className="flex items-center gap-4 mb-10">
+        <div className="mt-24">
+          <Reveal className="flex items-center gap-4 mb-10">
             <div className="geo-diamond" />
             <span className="font-body text-xs font-semibold tracking-[0.4em] uppercase text-amber">
               Our Core Values
             </span>
             <div className="flex-1 h-px bg-gradient-to-r from-amber/30 to-transparent" />
-          </div>
+          </Reveal>
 
+          <Reveal as="div">
           <h3 className="font-display font-extrabold text-xl sm:text-2xl lg:text-3xl text-foreground mb-10">
             Eleven letters. <span className="text-amber-gradient">One standard.</span>
           </h3>
+          </Reveal>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-            {coreValues.map((value, i) => (
+          <Stagger className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+            {coreValues.map((value) => (
               <div
                 key={`${value.letter}-${value.word}`}
-                className={`surface-panel border border-foreground/5 rounded-2xl p-6 card-hover ${
-                  inView ? "animate-fade-up" : "opacity-0"
-                }`}
-                style={{ animationDelay: `${350 + i * 60}ms` }}
+                className="surface-panel border border-foreground/5 rounded-2xl p-6 card-hover"
               >
                 <div className="flex items-baseline gap-3 mb-2">
                   <span className="font-display font-extrabold text-3xl text-amber">
@@ -114,7 +110,7 @@ export default function Values() {
                 </p>
               </div>
             ))}
-          </div>
+          </Stagger>
         </div>
       </div>
     </section>

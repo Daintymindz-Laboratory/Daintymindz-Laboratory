@@ -1,7 +1,9 @@
 "use client";
 
 import Script from "next/script";
+import { AnimatePresence, motion, useIsPresent } from "motion/react";
 import { useState } from "react";
+import { DURATION, EASE_OUT } from "./motion";
 import { academyUrl, linkedInWidget, socialWidgets } from "../data/linkedin";
 
 type PanelId = (typeof socialWidgets)[number]["id"] | "academy";
@@ -59,7 +61,7 @@ export default function LinkedInSidebar() {
       </nav>
 
       <div
-        className={`no-print fixed inset-y-0 right-0 z-50 w-full sm:w-[380px] surface-panel border-l border-foreground/10 shadow-2xl transition-transform duration-500 overflow-y-auto ${
+        className={`no-print fixed inset-y-0 right-0 z-50 w-full sm:w-[380px] surface-panel border-l border-foreground/10 shadow-2xl transition-transform duration-(--motion-slow) ease-(--ease-out) overflow-y-auto ${
           open ? "translate-x-0" : "translate-x-full"
         }`}
       >
@@ -125,7 +127,7 @@ export default function LinkedInSidebar() {
                 href={academyUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-7 inline-flex items-center gap-2 rounded-2xl bg-amber px-5 py-3 font-display text-xs font-bold uppercase tracking-widest text-graphite-deep transition-colors hover:bg-amber-light"
+                className="press mt-7 inline-flex items-center gap-2 rounded-2xl bg-amber px-5 py-3 font-display text-xs font-bold uppercase tracking-widest text-graphite-deep transition-colors hover:bg-amber-light"
               >
                 Visit Academy <span aria-hidden="true">↗</span>
               </a>
@@ -134,12 +136,26 @@ export default function LinkedInSidebar() {
         </div>
       </div>
 
-      {open && (
-        <div
-          onClick={() => setOpen(false)}
-          className="fixed inset-0 z-40 bg-black/30 backdrop-blur-sm sm:hidden"
-        />
-      )}
+      <AnimatePresence>
+        {open && <Backdrop onClose={() => setOpen(false)} />}
+      </AnimatePresence>
     </>
+  );
+}
+
+/** Phone backdrop behind the open panel. Stops catching taps as soon as it starts to fade out. */
+function Backdrop({ onClose }: { onClose: () => void }) {
+  const isPresent = useIsPresent();
+
+  return (
+    <motion.div
+      onClick={onClose}
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      exit={{ opacity: 0 }}
+      transition={{ duration: DURATION.base, ease: EASE_OUT }}
+      style={{ pointerEvents: isPresent ? "auto" : "none" }}
+      className="fixed inset-0 z-40 bg-black/30 backdrop-blur-sm sm:hidden"
+    />
   );
 }

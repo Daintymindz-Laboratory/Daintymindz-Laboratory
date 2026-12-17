@@ -190,7 +190,7 @@ export default async function ResearchDetailPage({
                 </p>
                 <Link
                   href="/portfolio"
-                  className="inline-flex items-center gap-2 px-8 py-3.5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-widest rounded-2xl hover:bg-amber-light transition-colors"
+                  className="press inline-flex items-center gap-2 px-8 py-3.5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-widest rounded-2xl hover:bg-amber-light transition-colors"
                 >
                   VIEW SOFTWARE PORTFOLIO →
                 </Link>
@@ -231,10 +231,10 @@ export default async function ResearchDetailPage({
               <h2 className="font-display font-bold text-2xl text-foreground mb-4">Collaborate with DaintyMindz</h2>
               <p className="font-body text-base leading-7 text-foreground/60 max-w-2xl">{thrust.collaboration}</p>
               <div className="mt-7 flex flex-wrap gap-4">
-                <Link href="/contact" className="inline-flex items-center gap-2 rounded-2xl bg-amber px-6 py-3 font-display text-xs font-bold tracking-widest text-graphite-deep transition-colors hover:bg-amber-light">
+                <Link href="/contact" className="press inline-flex items-center gap-2 rounded-2xl bg-amber px-6 py-3 font-display text-xs font-bold tracking-widest text-graphite-deep transition-colors hover:bg-amber-light">
                   DISCUSS A COLLABORATION →
                 </Link>
-                <Link href="/careers" className="inline-flex items-center gap-2 rounded-2xl border border-foreground/15 px-6 py-3 font-display text-xs font-bold tracking-widest text-foreground/70 transition-colors hover:border-amber/40 hover:text-amber">
+                <Link href="/careers" className="press inline-flex items-center gap-2 rounded-2xl border border-foreground/15 px-6 py-3 font-display text-xs font-bold tracking-widest text-foreground/70 transition-colors hover:border-amber/40 hover:text-amber">
                   EXPLORE CAREER PATHS
                 </Link>
               </div>

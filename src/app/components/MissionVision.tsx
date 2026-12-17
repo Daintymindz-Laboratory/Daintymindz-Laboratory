@@ -1,38 +1,24 @@
-"use client";
-
-import { useRef } from "react";
-import { useInView } from "../hooks/useInView";
+import { Reveal, Stagger } from "./motion";
 
 export default function MissionVision() {
-  const ref = useRef<HTMLElement>(null);
-  const inView = useInView(ref, 0.15);
-
   return (
-    <section id="mission" ref={ref} className="relative py-32 lg:py-40 overflow-hidden">
+    <section id="mission" className="relative py-32 lg:py-40 overflow-hidden">
       <div className="absolute inset-0">
         <div className="absolute top-0 left-0 w-1/2 h-full bg-gradient-to-r from-amber/[0.02] to-transparent" />
         <div className="absolute bottom-0 right-0 w-96 h-96 rounded-full bg-amber/[0.03] blur-[120px]" />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
-        <div
-          className={`flex items-center gap-4 mb-16 ${
-            inView ? "animate-fade-up" : "opacity-0"
-          }`}
-        >
+        <Reveal className="flex items-center gap-4 mb-16">
           <div className="geo-diamond" />
           <span className="font-body text-xs font-semibold tracking-[0.4em] uppercase text-amber">
             What guides DaintyMindz
           </span>
           <div className="flex-1 h-px bg-gradient-to-r from-amber/30 to-transparent" />
-        </div>
+        </Reveal>
 
-        <div className="grid items-stretch gap-6 lg:grid-cols-2 lg:gap-8">
-          <div
-            className={`organic-panel relative overflow-hidden rounded-[2.5rem_2.5rem_5rem_2.5rem] p-7 sm:p-10 lg:p-16 ${
-              inView ? "animate-slide-left" : "opacity-0"
-            }`}
-          >
+        <Stagger className="grid items-stretch gap-6 lg:grid-cols-2 lg:gap-8">
+          <div className="organic-panel relative overflow-hidden rounded-[2.5rem_2.5rem_5rem_2.5rem] p-7 sm:p-10 lg:p-16">
             <div className="absolute -right-20 -top-20 h-52 w-52 rounded-full bg-amber/8 blur-2xl" />
 
             <div className="mb-8 flex items-center gap-4">
@@ -58,11 +44,7 @@ export default function MissionVision() {
             </p>
           </div>
 
-          <div
-            className={`organic-panel organic-panel-warm relative overflow-hidden rounded-[5rem_2.5rem_2.5rem_2.5rem] p-7 sm:p-10 lg:p-16 ${
-              inView ? "animate-slide-right" : "opacity-0"
-            }`}
-          >
+          <div className="organic-panel organic-panel-warm relative overflow-hidden rounded-[5rem_2.5rem_2.5rem_2.5rem] p-7 sm:p-10 lg:p-16">
             <div className="absolute -bottom-24 -left-20 h-56 w-56 rounded-full bg-amber/10 blur-2xl" />
 
             <div className="mb-8 flex items-center gap-4">
@@ -88,7 +70,7 @@ export default function MissionVision() {
               and inspire the next generation of DaintyMinds.
             </p>
           </div>
-        </div>
+        </Stagger>
       </div>
     </section>
   );

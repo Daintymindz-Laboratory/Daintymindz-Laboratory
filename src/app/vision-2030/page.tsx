@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { team } from "../data/team";
+import { Stagger } from "../components/motion";
 
 export const metadata: Metadata = {
   title: "Vision 2030 | DaintyMindz Laboratory",
@@ -121,7 +122,7 @@ export default function Vision2030Page() {
         <div className="mx-auto max-w-6xl">
           <p className="font-body text-[10px] font-bold uppercase tracking-[0.35em] text-amber">The first five</p>
           <h2 className="mt-3 font-display text-3xl font-extrabold sm:text-5xl">People trained so far</h2>
-          <div className="mt-10 grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-5">
+          <Stagger className="mt-10 grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-5">
             {trainedPeople.map((member) => (
               <Link key={member.slug} href={`/team/${member.slug}`} className="group text-center">
                 <div className="relative mx-auto aspect-square w-full max-w-40 overflow-hidden rounded-full border border-foreground/10 bg-foreground/5 transition-colors group-hover:border-amber/60">
@@ -131,7 +132,7 @@ export default function Vision2030Page() {
                 <p className="mt-1 font-body text-[11px] leading-relaxed text-foreground/45">{member.role}</p>
               </Link>
             ))}
-          </div>
+          </Stagger>
         </div>
       </section>
 
@@ -153,7 +154,7 @@ export default function Vision2030Page() {
             <p className="mx-auto mt-3 max-w-2xl font-body text-sm leading-relaxed text-foreground/55">
               Follow our journey and explore the career pathways that contribute to Vision 2030.
             </p>
-            <Link href="/careers" className="mt-6 inline-flex rounded-2xl bg-amber px-7 py-3 font-display text-xs font-bold uppercase tracking-widest text-graphite-deep transition-colors hover:bg-amber-light">
+            <Link href="/careers" className="press mt-6 inline-flex rounded-2xl bg-amber px-7 py-3 font-display text-xs font-bold uppercase tracking-widest text-graphite-deep transition-colors hover:bg-amber-light">
               Explore careers
             </Link>
           </div>

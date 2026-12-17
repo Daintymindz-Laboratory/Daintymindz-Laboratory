@@ -1,47 +1,38 @@
-"use client";
-
 import Image from "next/image";
 import Link from "next/link";
-import { useRef } from "react";
-import { useInView } from "../hooks/useInView";
 import { projects, statusClasses } from "../data/projects";
+import { Stagger } from "./motion";
 
 export default function Projects() {
-  const ref = useRef<HTMLElement>(null);
-  const inView = useInView(ref, 0.1);
-
   return (
-    <section id="projects" ref={ref} className="relative py-32 lg:py-40 overflow-hidden">
+    <section id="projects" className="relative py-32 lg:py-40 overflow-hidden">
       <div className="section-depth absolute inset-0" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
-        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-16">
+        <Stagger className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-16">
           <div>
-            <div className={`flex items-center gap-4 mb-6 ${inView ? "animate-fade-up" : "opacity-0"}`}>
+            <div className="flex items-center gap-4 mb-6">
               <div className="geo-diamond" />
               <span className="font-body text-xs font-semibold tracking-[0.4em] uppercase text-amber">
                 Projects
               </span>
                 <div className="w-24 h-px bg-linear-to-r from-amber/30 to-transparent" />
             </div>
-            <h2 className={`font-display font-extrabold text-2xl sm:text-4xl lg:text-5xl text-foreground ${inView ? "animate-fade-up delay-200" : "opacity-0"}`}>
+            <h2 className="font-display font-extrabold text-2xl sm:text-4xl lg:text-5xl text-foreground">
               The portfolio behind our <span className="text-amber-gradient">research momentum</span>
             </h2>
           </div>
-          <p className={`max-w-xl font-body text-base sm:text-lg italic text-foreground/60 leading-relaxed ${inView ? "animate-fade-up delay-300" : "opacity-0"}`}>
+          <p className="max-w-xl font-body text-base sm:text-lg italic text-foreground/60 leading-relaxed">
             Showcasing our commitment to Intelligence Research for Impact.
           </p>
-        </div>
+        </Stagger>
 
-        <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
+        <Stagger className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
           {projects.map((project, i) => (
             <Link
                 key={project.slug}
               href={`/projects/${project.slug}`}
-              className={`group organic-panel overflow-hidden card-hover ${i % 3 === 0 ? "rounded-[2rem_2rem_5rem_2rem]" : i % 3 === 1 ? "rounded-[5rem_2rem_2rem_2rem]" : "rounded-[2rem_5rem_2rem_2rem]"} ${
-                inView ? "animate-fade-up" : "opacity-0"
-              }`}
-              style={{ animationDelay: `${350 + i * 100}ms` }}
+              className={`group organic-panel overflow-hidden card-hover ${i % 3 === 0 ? "rounded-[2rem_2rem_5rem_2rem]" : i % 3 === 1 ? "rounded-[5rem_2rem_2rem_2rem]" : "rounded-[2rem_5rem_2rem_2rem]"}`}
             >
               {project.image && (
                 <div className="relative w-full aspect-video bg-foreground/5">
@@ -84,12 +75,12 @@ export default function Projects() {
               </div>
             </Link>
           ))}
-        </div>
+        </Stagger>
 
         <div className="mt-12 text-center">
           <Link
             href="/projects"
-            className="inline-flex items-center gap-2 px-8 py-3.5 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-widest rounded-2xl hover:border-amber/50 hover:text-amber transition-all duration-300"
+            className="press inline-flex items-center gap-2 px-8 py-3.5 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-widest rounded-2xl hover:border-amber/50 hover:text-amber transition-all duration-300"
           >
             VIEW ALL PROJECTS
             <span>→</span>

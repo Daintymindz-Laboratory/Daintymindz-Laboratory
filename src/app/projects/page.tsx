@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { projects, statusClasses } from "../data/projects";
+import { Stagger } from "../components/motion";
 
 export const metadata: Metadata = {
   title: "Projects | DAINTYMINDZ LAB",
@@ -31,7 +32,7 @@ export default function ProjectsPage() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
+          <Stagger className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
             {projects.map((project) => (
               <Link
                 key={project.slug}
@@ -85,7 +86,7 @@ export default function ProjectsPage() {
                 </div>
               </Link>
             ))}
-          </div>
+          </Stagger>
         </div>
       </section>
     </main>

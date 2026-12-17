@@ -3,9 +3,11 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
+import { motion } from "motion/react";
 import Logo from "./Logo";
 import ThemeToggle from "./ThemeToggle";
 import { useTheme } from "../hooks/useTheme";
+import { DURATION, EASE_OUT, RISE } from "./motion";
 
 const navLinks = [
   { label: "Home", href: "/" },
@@ -81,7 +83,7 @@ export default function Navbar() {
               <ThemeToggle theme={theme} onToggle={toggleTheme} className="ms-auto" />
               <Link
                 href="/careers"
-                className="hidden md:flex px-6 py-2.5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-wider rounded-2xl hover:bg-amber-light transition-colors duration-300"
+                className="press hidden md:flex px-6 py-2.5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-wider rounded-2xl hover:bg-amber-light transition-colors duration-300"
               >
                 JOIN THE LAB
               </Link>
@@ -91,6 +93,8 @@ export default function Navbar() {
               onClick={() => setMobileOpen(!mobileOpen)}
               className="md:hidden relative w-8 h-8 flex flex-col justify-center items-center gap-1.5"
               aria-label="Toggle menu"
+              aria-expanded={mobileOpen}
+              aria-controls="mobile-menu"
             >
               <span
                 className={`block w-6 h-0.5 bg-foreground transition-all duration-300 ${
@@ -112,36 +116,45 @@ export default function Navbar() {
         </div>
       </nav>
 
-      <div
-        className={`mobile-overlay fixed inset-0 z-40 overflow-y-auto backdrop-blur-xl transition-opacity duration-500 md:hidden ${
-          mobileOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
-        }`}
-      >
-        <div className="flex min-h-full flex-col items-center justify-center gap-5 px-6 py-24 text-center sm:gap-8">
-          {navLinks.map((link, i) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              onClick={() => setMobileOpen(false)}
-              className={`font-display text-2xl font-bold tracking-wider transition-colors duration-300 sm:text-3xl ${
-                isActive(link.href)
-                  ? "text-amber"
-                  : "text-foreground/80 hover:text-amber"
-              }`}
-              style={{ animationDelay: `${i * 100}ms` }}
-            >
-              {link.label}
-            </Link>
-          ))}
-          <Link
-            href="/careers"
-            onClick={() => setMobileOpen(false)}
-            className="mt-2 px-8 py-3.5 bg-amber text-graphite-deep font-display font-bold text-base tracking-wider rounded-2xl sm:mt-4 sm:px-10 sm:py-4 sm:text-lg"
+      {/* Menus animate open and close instantly, so a quick reopen is never swallowed. */}
+      {mobileOpen && (
+        <motion.div
+          id="mobile-menu"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: DURATION.base, ease: EASE_OUT }}
+          className="mobile-overlay fixed inset-0 z-40 overflow-y-auto backdrop-blur-xl md:hidden"
+        >
+          <motion.div
+            initial={{ y: RISE }}
+            animate={{ y: 0 }}
+            transition={{ duration: DURATION.slow, ease: EASE_OUT }}
+            className="flex min-h-full flex-col items-center justify-center gap-5 px-6 py-24 text-center sm:gap-8"
           >
-            JOIN THE LAB
-          </Link>
-        </div>
-      </div>
+            {navLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                onClick={() => setMobileOpen(false)}
+                className={`font-display text-2xl font-bold tracking-wider transition-colors duration-300 sm:text-3xl ${
+                  isActive(link.href)
+                    ? "text-amber"
+                    : "text-foreground/80 hover:text-amber"
+                }`}
+              >
+                {link.label}
+              </Link>
+            ))}
+            <Link
+              href="/careers"
+              onClick={() => setMobileOpen(false)}
+              className="press mt-2 px-8 py-3.5 bg-amber text-graphite-deep font-display font-bold text-base tracking-wider rounded-2xl sm:mt-4 sm:px-10 sm:py-4 sm:text-lg"
+            >
+              JOIN THE LAB
+            </Link>
+          </motion.div>
+        </motion.div>
+      )}
     </>
   );
 }

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { applicationSteps, researchAssociatePaths } from "../data/careers";
 import CareerLadder from "../components/CareerLadder";
+import { Stagger } from "../components/motion";
 
 export const metadata: Metadata = {
   title: "Careers | DAINTYMINDZ LAB",
@@ -35,7 +36,7 @@ export default function CareersPage() {
             </p>
             <a
               href="mailto:careers@daintymindz.com?subject=Career%20Enquiry"
-              className="mt-5 inline-flex items-center gap-2 rounded-2xl border border-amber/35 px-5 py-3 font-display text-xs font-bold uppercase tracking-wider text-amber transition-colors hover:bg-amber hover:text-graphite-deep"
+              className="press mt-5 inline-flex items-center gap-2 rounded-2xl border border-amber/35 px-5 py-3 font-display text-xs font-bold uppercase tracking-wider text-amber transition-colors hover:bg-amber hover:text-graphite-deep"
             >
               Email careers@daintymindz.com <span aria-hidden="true">↗</span>
             </a>
@@ -109,7 +110,7 @@ export default function CareersPage() {
               </h2>
             </div>
 
-            <div className="mt-9 grid gap-6 md:grid-cols-2">
+            <Stagger className="mt-9 grid gap-6 md:grid-cols-2">
               {researchAssociatePaths.map((path) => (
                 <article key={path.title} className="surface-panel rounded-2xl border border-foreground/5 p-7 sm:p-8">
                   <div className="flex items-start justify-between gap-5">
@@ -128,7 +129,7 @@ export default function CareersPage() {
                   </div>
                 </article>
               ))}
-            </div>
+            </Stagger>
           </section>
 
           <section className="mt-20">
@@ -189,7 +190,7 @@ export default function CareersPage() {
           <section className="mt-20">
             <p className="font-body text-xs font-semibold uppercase tracking-[0.3em] text-amber">How applications work</p>
             <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground sm:text-4xl">A clear path when roles open</h2>
-            <div className="mt-9 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+            <Stagger className="mt-9 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
               {applicationSteps.map((step) => (
                 <article key={step.number} className="border-t border-amber/40 pt-5">
                   <span className="font-display text-sm font-bold text-amber">{step.number}</span>
@@ -197,7 +198,7 @@ export default function CareersPage() {
                   <p className="mt-3 font-body text-sm leading-7 text-foreground/55">{step.description}</p>
                 </article>
               ))}
-            </div>
+            </Stagger>
             <p className="mt-8 font-body text-sm leading-7 text-foreground/55">
               Questions about employment opportunities can be sent to{" "}
               <a className="font-semibold text-amber hover:text-amber-light" href="mailto:careers@daintymindz.com?subject=Career%20Enquiry">

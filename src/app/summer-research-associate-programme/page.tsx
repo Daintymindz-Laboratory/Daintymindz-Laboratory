@@ -99,7 +99,7 @@ export default function SummerResearchAssociateProgrammePage() {
             </div>
             <a
               href="mailto:careers@daintymindz.com?subject=2027%20Summer%20Research%20Associate%20Programme"
-              className="mt-5 inline-flex shrink-0 items-center gap-2 rounded-2xl border border-amber/35 px-5 py-3 font-display text-xs font-bold uppercase tracking-wider text-amber transition-colors hover:bg-amber hover:text-graphite-deep sm:mt-0"
+              className="press mt-5 inline-flex shrink-0 items-center gap-2 rounded-2xl border border-amber/35 px-5 py-3 font-display text-xs font-bold uppercase tracking-wider text-amber transition-colors hover:bg-amber hover:text-graphite-deep sm:mt-0"
             >
               Ask about 2027 <span aria-hidden="true">↗</span>
             </a>
