@@ -98,7 +98,7 @@ export default async function ProjectDetailPage({
                     href={project.doiUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 bg-amber text-graphite-deep font-display font-bold text-sm tracking-wider rounded-2xl hover:bg-amber-light transition-colors"
+                    className="press inline-flex items-center gap-2 px-6 py-3 bg-amber text-graphite-deep font-display font-bold text-sm tracking-wider rounded-2xl hover:bg-amber-light transition-colors"
                   >
                     View Dataset →
                   </a>
@@ -108,7 +108,7 @@ export default async function ProjectDetailPage({
                     href={project.zenodoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-wider rounded-2xl hover:border-amber/50 hover:text-amber transition-colors"
+                    className="press inline-flex items-center gap-2 px-6 py-3 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-wider rounded-2xl hover:border-amber/50 hover:text-amber transition-colors"
                   >
                     View on Zenodo →
                   </a>
@@ -118,7 +118,7 @@ export default async function ProjectDetailPage({
                     href={project.ieeeUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-wider rounded-2xl hover:border-amber/50 hover:text-amber transition-colors"
+                    className="press inline-flex items-center gap-2 px-6 py-3 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-wider rounded-2xl hover:border-amber/50 hover:text-amber transition-colors"
                   >
                     View on IEEE DataPort →
                   </a>
@@ -128,7 +128,7 @@ export default async function ProjectDetailPage({
                     href={project.paperUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 bg-amber text-graphite-deep font-display font-bold text-sm tracking-wider rounded-2xl hover:bg-amber-light transition-colors"
+                    className="press inline-flex items-center gap-2 px-6 py-3 bg-amber text-graphite-deep font-display font-bold text-sm tracking-wider rounded-2xl hover:bg-amber-light transition-colors"
                   >
                     Read the Paper →
                   </a>
@@ -138,7 +138,7 @@ export default async function ProjectDetailPage({
                     href={project.posterUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-wider rounded-2xl hover:border-amber/50 hover:text-amber transition-colors"
+                    className="press inline-flex items-center gap-2 px-6 py-3 border border-foreground/15 text-foreground/70 font-display font-semibold text-sm tracking-wider rounded-2xl hover:border-amber/50 hover:text-amber transition-colors"
                   >
                     View the Poster →
                   </a>

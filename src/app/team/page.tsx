@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { MembershipType, team } from "../data/team";
+import { Stagger } from "../components/motion";
 
 export const metadata: Metadata = {
   title: "Global Team | DAINTYMINDZ LAB",
@@ -63,7 +64,7 @@ export default function TeamPage() {
                   <h2 className="font-display font-bold text-2xl text-foreground mb-6">
                     {section.title}
                   </h2>
-                  <div className={`grid gap-6 md:grid-cols-2 ${
+                  <Stagger className={`grid gap-6 md:grid-cols-2 ${
                     section.title === "Leadership" ? "xl:grid-cols-3" : "xl:grid-cols-4"
                   }`}>
                     {section.members.map((member) => (
@@ -97,7 +98,7 @@ export default function TeamPage() {
                         </div>
                       </Link>
                     ))}
-                  </div>
+                  </Stagger>
                 </div>
               );
             })}

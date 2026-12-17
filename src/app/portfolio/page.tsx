@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { portfolioProducts } from "../data/portfolio";
 import PortfolioCarousel from "../components/PortfolioCarousel";
 import PrintButton from "../components/PrintButton";
+import { Stagger } from "../components/motion";
 
 export const metadata: Metadata = {
   title: "Software Portfolio | DAINTYMINDZ LAB",
@@ -36,7 +37,7 @@ export default function PortfolioPage() {
             <PrintButton />
           </div>
 
-          <div className="space-y-16 print:space-y-8">
+          <Stagger className="space-y-16 print:space-y-8">
             {portfolioProducts.map((product) => (
               <article
                 key={product.slug}
@@ -80,7 +81,7 @@ export default function PortfolioPage() {
                 </div>
               </article>
             ))}
-          </div>
+          </Stagger>
 
           <div className="mt-16 text-center surface-panel border border-amber/20 rounded-2xl p-10 no-print">
             <h2 className="font-display font-bold text-2xl text-foreground mb-4">
@@ -93,7 +94,7 @@ export default function PortfolioPage() {
             </p>
             <a
               href="mailto:info@daintymindz.com"
-              className="inline-flex items-center gap-2 px-8 py-3.5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-widest rounded-2xl hover:bg-amber-light transition-colors"
+              className="press inline-flex items-center gap-2 px-8 py-3.5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-widest rounded-2xl hover:bg-amber-light transition-colors"
             >
               EMAIL info@daintymindz.com
             </a>

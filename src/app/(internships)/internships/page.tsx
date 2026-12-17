@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { PROGRAM_INFO, TRACKS } from "../internship-data";
+import { Stagger } from "../../components/motion";
 
 export const metadata: Metadata = {
   title: "Internships | DAINTYMINDZ LAB",
@@ -192,7 +193,7 @@ export default function InternshipsPage() {
         Choose Your Track
       </h2>
 
-      <div className="grid md:grid-cols-2 gap-6 mb-14">
+      <Stagger className="grid md:grid-cols-2 gap-6 mb-14">
         {TRACKS.map((track) => (
           <Link
             key={track.slug}
@@ -225,7 +226,7 @@ export default function InternshipsPage() {
             </div>
           </Link>
         ))}
-      </div>
+      </Stagger>
 
       {/* Who should apply */}
       <div className="surface-panel border border-foreground/5 rounded-2xl p-8 mb-10">

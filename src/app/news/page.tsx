@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import NewsCarousel from "../components/NewsCarousel";
 import { milestones } from "../data/news";
+import { Stagger } from "../components/motion";
 
 export const metadata: Metadata = {
   title: "News & Milestones | DAINTYMINDZ LAB",
@@ -38,7 +39,7 @@ export default function NewsPage() {
           <div className="relative mx-auto mt-20 max-w-5xl lg:mt-28">
             <div className="absolute bottom-0 left-[7px] top-0 w-px bg-linear-to-b from-amber/70 via-amber/20 to-transparent md:left-1/2" />
 
-            <div className="space-y-12 lg:space-y-16">
+            <Stagger className="space-y-12 lg:space-y-16">
               {newestMilestones.map((milestone, index) => (
                 <article
                   key={`${milestone.date}-${milestone.title}`}
@@ -98,7 +99,7 @@ export default function NewsPage() {
                               href={link.url}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center gap-2 rounded-2xl border border-amber/35 px-4 py-2.5 font-display text-xs font-bold uppercase tracking-wider text-amber transition-colors hover:bg-amber hover:text-graphite-deep"
+                              className="press inline-flex items-center gap-2 rounded-2xl border border-amber/35 px-4 py-2.5 font-display text-xs font-bold uppercase tracking-wider text-amber transition-colors hover:bg-amber hover:text-graphite-deep"
                             >
                               {link.label} <span aria-hidden="true">↗</span>
                             </a>
@@ -131,7 +132,7 @@ export default function NewsPage() {
                   </div>
                 </article>
               ))}
-            </div>
+            </Stagger>
           </div>
 
           <div className="mx-auto mt-20 max-w-3xl border-t border-foreground/8 pt-10 text-center">
@@ -140,7 +141,7 @@ export default function NewsPage() {
             </p>
             <Link
               href="/contact"
-              className="mt-7 inline-flex items-center gap-2 rounded-2xl bg-amber px-7 py-3.5 font-display text-sm font-bold tracking-wider text-graphite-deep transition-colors hover:bg-amber-light"
+              className="press mt-7 inline-flex items-center gap-2 rounded-2xl bg-amber px-7 py-3.5 font-display text-sm font-bold tracking-wider text-graphite-deep transition-colors hover:bg-amber-light"
             >
               BUILD WITH US <span aria-hidden="true">→</span>
             </Link>

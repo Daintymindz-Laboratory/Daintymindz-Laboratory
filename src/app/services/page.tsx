@@ -7,6 +7,7 @@ import {
   HOW_IT_WORKS,
   PRICING_OPTIONS,
 } from "../data/services";
+import { Stagger } from "../components/motion";
 
 export const metadata: Metadata = {
   title: "Research Services | DAINTYMINDZ LAB",
@@ -56,7 +57,7 @@ export default function ServicesPage() {
           <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-6">
             <a
               href="mailto:info@daintymindz.com"
-              className="group relative inline-flex items-center gap-3 px-10 py-5 bg-amber text-graphite-deep font-display font-bold text-base tracking-widest rounded-2xl hover:shadow-[0_0_60px_rgba(213,156,16,0.3)] transition-all duration-300"
+              className="press group relative inline-flex items-center gap-3 px-10 py-5 bg-amber text-graphite-deep font-display font-bold text-base tracking-widest rounded-2xl hover:shadow-[0_0_60px_rgba(213,156,16,0.3)] transition-all duration-300"
             >
               <span>TALK TO THE LAB</span>
               <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
@@ -68,7 +69,7 @@ export default function ServicesPage() {
             </span>
           </div>
 
-          <div className="mt-20 grid grid-cols-2 sm:grid-cols-5 gap-4 sm:gap-8">
+          <Stagger className="mt-20 grid grid-cols-2 sm:grid-cols-5 gap-4 sm:gap-8">
             {SERVICE_STATS.map((stat) => (
               <div key={stat.label} className="text-center">
                 <div className="font-display font-extrabold text-2xl sm:text-4xl text-amber">
@@ -79,7 +80,7 @@ export default function ServicesPage() {
                 </div>
               </div>
             ))}
-          </div>
+          </Stagger>
         </div>
       </section>
 
@@ -95,7 +96,7 @@ export default function ServicesPage() {
             <div className="flex-1 h-px bg-gradient-to-r from-amber/30 to-transparent" />
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <Stagger className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {SERVICE_CATEGORIES.map((category) => (
               <div
                 key={category.title}
@@ -119,7 +120,7 @@ export default function ServicesPage() {
                 </ul>
               </div>
             ))}
-          </div>
+          </Stagger>
         </div>
       </section>
 
@@ -227,7 +228,7 @@ export default function ServicesPage() {
             </p>
             <a
               href="mailto:info@daintymindz.com"
-              className="mt-8 inline-flex items-center gap-3 px-10 py-5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-widest rounded-2xl hover:bg-amber-light transition-colors duration-300"
+              className="press mt-8 inline-flex items-center gap-3 px-10 py-5 bg-amber text-graphite-deep font-display font-bold text-sm tracking-widest rounded-2xl hover:bg-amber-light transition-colors duration-300"
             >
               ASK ABOUT DATA CURATION
               <span>→</span>
@@ -287,7 +288,7 @@ export default function ServicesPage() {
           <div className="text-center">
             <a
               href="mailto:info@daintymindz.com"
-              className="group relative inline-flex items-center gap-3 px-12 py-6 bg-amber text-graphite-deep font-display font-bold text-lg tracking-widest rounded-2xl hover:shadow-[0_0_60px_rgba(213,156,16,0.3)] transition-all duration-300"
+              className="press group relative inline-flex items-center gap-3 px-12 py-6 bg-amber text-graphite-deep font-display font-bold text-lg tracking-widest rounded-2xl hover:shadow-[0_0_60px_rgba(213,156,16,0.3)] transition-all duration-300"
             >
               <span>EMAIL THE LAB</span>
               <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
